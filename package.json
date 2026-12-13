@@ -7,14 +7,22 @@
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test:unit": "node tests/localization.test.mjs",
+    "test:proposals": "node tests/proposals.test.mjs",
+    "test:packs": "node tests/packs.test.mjs",
+    "test:eval": "node tests/evaluation.test.mjs",
+    "test:e2e": "node tests/frontend-e2e.mjs",
+    "test:regression": "node tests/regression-6dir.mjs",
+    "benchmark": "node tests/run-benchmark.mjs",
+    "test": "node tests/offline-directions.mjs"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "module",
   "dependencies": {
-    "@huggingface/transformers": "^4.3.2"
+    "@huggingface/transformers": "^4.3.2",
+    "onnxruntime-web": "1.31.0-dev.20260914-8d85527a0"
   },
   "devDependencies": {
     "vite": "^8.4.2"

@@ -1,0 +1,170 @@
+{
+  "exportKind": "locallingo-proposal-preview-draft",
+  "note": "Rendered deterministically from draft template + customer_01.json with model inference disabled and requireApproved=false (no fabricated human sign-off).",
+  "templateId": "annual_maintenance",
+  "schemaVersion": 1,
+  "locale": "ml",
+  "proposalId": "DEMO-P-001",
+  "customerId": "DEMO-C-001",
+  "currency": "INR",
+  "title": "സൗരോർജ നിലയത്തിന്റെ വാർഷിക പരിപാലന നിർദേശം",
+  "resolvedVariables": {
+    "customerName": "Demo Customer 01",
+    "proposalId": "DEMO-P-001",
+    "siteId": "DEMO-PV-1001",
+    "capacity": "5.5",
+    "category": "ഗാർഹിക",
+    "mounting": "മേൽക്കൂരയിൽ സ്ഥാപിച്ചത്",
+    "frequency": "ആറ് മാസത്തിലൊരിക്കൽ",
+    "batteryCapacity": "0",
+    "validUntil": "2027 ജനുവരി 11",
+    "discount": "0"
+  },
+  "blocks": [
+    {
+      "id": "recipient",
+      "type": "text",
+      "visible": true,
+      "text": "സ്വീകർത്താവ്: Demo Customer 01. സേവന നിർദേശത്തിന്റെ റഫറൻസ് നമ്പർ: DEMO-P-001."
+    },
+    {
+      "id": "intro",
+      "type": "text",
+      "visible": true,
+      "text": "DEMO-PV-1001-ാം സൈറ്റിലെ 5.5 kWp ഗാർഹിക സൌരോർജ്ജ നിലയത്തിന്റെ നിശ്ചിത അറ്റകുറ്റപ്പണികൾ ഞങ്ങൾ നിർദ്ദേശിക്കുന്നു."
+    },
+    {
+      "id": "schedule",
+      "type": "text",
+      "visible": true,
+      "text": "സേവന ഇടവേള: ആറ് മാസത്തിലൊരിക്കൽ."
+    },
+    {
+      "id": "services",
+      "type": "serviceTable",
+      "visible": true,
+      "heading": "നിർദേശിക്കുന്ന സേവനങ്ങൾ",
+      "columns": [
+        {
+          "id": "serviceId",
+          "label": "സേവനം",
+          "type": "enum"
+        },
+        {
+          "id": "quantity",
+          "label": "എണ്ണം",
+          "type": "number"
+        },
+        {
+          "id": "unitPrice",
+          "label": "യൂണിറ്റ് നിരക്ക്",
+          "type": "currency"
+        },
+        {
+          "id": "lineTotal",
+          "label": "സേവനത്തിന്റെ ആകെ തുക",
+          "type": "currency"
+        }
+      ],
+      "rows": [
+        {
+          "raw": {
+            "serviceId": "panel_cleaning",
+            "quantity": 2,
+            "unitPrice": 1200,
+            "lineTotal": 2400
+          },
+          "cells": {
+            "serviceId": "സോളാർ പാനൽ ശുചീകരണം",
+            "quantity": "2",
+            "unitPrice": "₹1,200.00",
+            "lineTotal": "₹2,400.00"
+          }
+        },
+        {
+          "raw": {
+            "serviceId": "inverter_inspection",
+            "quantity": 1,
+            "unitPrice": 900,
+            "lineTotal": 900
+          },
+          "cells": {
+            "serviceId": "ഇൻവെർട്ടർ പരിശോധന",
+            "quantity": "1",
+            "unitPrice": "₹900.00",
+            "lineTotal": "₹900.00"
+          }
+        },
+        {
+          "raw": {
+            "serviceId": "electrical_test",
+            "quantity": 1,
+            "unitPrice": 650,
+            "lineTotal": 650
+          },
+          "cells": {
+            "serviceId": "വൈദ്യുത സുരക്ഷാ പരിശോധന",
+            "quantity": "1",
+            "unitPrice": "₹650.00",
+            "lineTotal": "₹650.00"
+          }
+        }
+      ],
+      "excludedRows": []
+    },
+    {
+      "id": "totals",
+      "type": "totals",
+      "visible": true,
+      "items": [
+        {
+          "key": "subtotal",
+          "label": "കിഴിവിനും നികുതിക്കും മുമ്പുള്ള തുക",
+          "value": 3950,
+          "formatted": "₹3,950.00"
+        },
+        {
+          "key": "discount",
+          "label": "കിഴിവ്",
+          "value": 0,
+          "formatted": "₹0.00"
+        },
+        {
+          "key": "tax",
+          "label": "നികുതി",
+          "value": 0,
+          "formatted": "₹0.00"
+        },
+        {
+          "key": "total",
+          "label": "ആകെ നൽകേണ്ട തുക",
+          "value": 3950,
+          "formatted": "₹3,950.00"
+        }
+      ]
+    },
+    {
+      "id": "validity",
+      "type": "text",
+      "visible": true,
+      "text": "ഈ ഓഫർ 2027 ജനുവരി 11 വരെ സാധുതയുള്ളതാണ്."
+    }
+  ],
+  "totals": {
+    "numeric": {
+      "subtotal": 3950,
+      "discount": 0,
+      "taxableAmount": 3950,
+      "tax": 0,
+      "total": 3950
+    },
+    "formatted": {
+      "subtotal": "₹3,950.00",
+      "discount": "₹0.00",
+      "tax": "₹0.00",
+      "total": "₹3,950.00"
+    }
+  },
+  "warnings": [],
+  "modelRequired": false
+}

@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "templateId": "performance_service",
+  "sourceLocale": "en",
+  "title": "Solar performance improvement proposal",
+  "variables": {
+    "customerName": {
+      "type": "literal",
+      "source": "customerName"
+    },
+    "proposalId": {
+      "type": "literal",
+      "source": "proposalId"
+    },
+    "siteId": {
+      "type": "literal",
+      "source": "siteId"
+    },
+    "capacity": {
+      "type": "number",
+      "source": "plantCapacityKWp"
+    },
+    "category": {
+      "type": "enum",
+      "source": "plantCategory",
+      "dictionary": "plantCategory"
+    },
+    "mounting": {
+      "type": "enum",
+      "source": "mountingType",
+      "dictionary": "mountingType"
+    },
+    "frequency": {
+      "type": "enum",
+      "source": "serviceFrequency",
+      "dictionary": "serviceFrequency"
+    },
+    "batteryCapacity": {
+      "type": "number",
+      "source": "batteryCapacityKWh"
+    },
+    "validUntil": {
+      "type": "date",
+      "source": "validUntil"
+    },
+    "discount": {
+      "type": "number",
+      "source": "discountPercent"
+    }
+  },
+  "blocks": [
+    {
+      "id": "recipient",
+      "type": "text",
+      "sourceText": "Prepared for {{customerName}}. Proposal reference: {{proposalId}}."
+    },
+    {
+      "id": "intro",
+      "type": "text",
+      "sourceText": "Our service plan for {{customerName}} covers performance review and preventive maintenance of the {{capacity}} kWp system."
+    },
+    {
+      "id": "mount",
+      "type": "text",
+      "sourceText": "Mounting type: {{mounting}}. Plant category: {{category}}."
+    },
+    {
+      "id": "services",
+      "type": "serviceTable",
+      "sourceText": "Proposed services",
+      "repeatFrom": "services",
+      "columns": [
+        {
+          "id": "serviceId",
+          "sourceText": "Service",
+          "type": "enum",
+          "dictionary": "serviceId"
+        },
+        {
+          "id": "quantity",
+          "sourceText": "Quantity",
+          "type": "number"
+        },
+        {
+          "id": "unitPrice",
+          "sourceText": "Unit price",
+          "type": "currency"
+        },
+        {
+          "id": "lineTotal",
+          "sourceText": "Line total",
+          "type": "currency",
+          "calculated": true
+        }
+      ]
+    },
+    {
+      "id": "battery",
+      "type": "conditionalText",
+      "sourceText": "The installed battery has a rated capacity of {{batteryCapacity}} kWh.",
+      "visibleWhen": {
+        "field": "hasBattery",
+        "equals": true
+      }
+    },
+    {
+      "id": "totals",
+      "type": "totals",
+      "labels": {
+        "subtotal": "Subtotal",
+        "discount": "Discount",
+        "tax": "Tax",
+        "total": "Total proposal value"
+      }
+    },
+    {
+      "id": "validity",
+      "type": "text",
+      "sourceText": "This offer is valid until {{validUntil}}."
+    }
+  ]
+}

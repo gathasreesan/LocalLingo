@@ -1,0 +1,11 @@
+{
+  "locale": "sw",
+  "translations": {
+    "plantCategory": {
+      "residential": "Makazi",
+      "commercial": "Biashara",
+      "industrial": "Viwanda"
+    }
+  },
+  "note": "Illustrative seed; missing entries must be translated and reviewed."
+}

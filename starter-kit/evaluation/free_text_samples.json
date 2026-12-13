@@ -1,0 +1,147 @@
+{
+  "note": "Five fictional public sample sets. Each language file is an independent input; parallel examples are illustrative, not exact-match answer keys. Pass only source text, language pair and context to the engine, never another language file or expectedChecks. Native-language review recommended. Judges will use unrelated unseen text, new values and new contexts.",
+  "samples": [
+    {
+      "id": "T01",
+      "title": "Solar performance",
+      "context": {
+        "domain": "solar",
+        "protectedTerms": [
+          "INV-03",
+          "20%",
+          "125.4 kWh"
+        ]
+      },
+      "files": {
+        "en": "texts/T01_en.txt",
+        "ml": "texts/T01_ml.txt",
+        "hi": "texts/T01_hi.txt",
+        "ta": "texts/T01_ta.txt",
+        "sw": "texts/T01_sw.txt"
+      },
+      "directions": "en -> any installed regional language; each installed regional language -> en",
+      "expectedChecks": [
+        "generation refers to electrical energy",
+        "decrease, not increase",
+        "less than expected",
+        "check alternatives; do not assert cause"
+      ]
+    },
+    {
+      "id": "T02",
+      "title": "Battery and safety",
+      "context": {
+        "domain": "battery_management",
+        "protectedTerms": [
+          "SOC",
+          "85%",
+          "20%",
+          "-2.5 kW",
+          "039"
+        ]
+      },
+      "files": {
+        "en": "texts/T02_en.txt",
+        "ml": "texts/T02_ml.txt",
+        "hi": "texts/T02_hi.txt",
+        "ta": "texts/T02_ta.txt",
+        "sw": "texts/T02_sw.txt"
+      },
+      "directions": "en -> any installed regional language; each installed regional language -> en",
+      "expectedChecks": [
+        "SOC decreases from 85 to 20",
+        "negative sign",
+        "grid export not import",
+        "alarm active",
+        "prohibition until fault resolved"
+      ]
+    },
+    {
+      "id": "T03",
+      "title": "Service billing",
+      "context": {
+        "domain": "billing",
+        "protectedTerms": [
+          "7.5%",
+          "INR 12500",
+          "31 January 2027"
+        ]
+      },
+      "files": {
+        "en": "texts/T03_en.txt",
+        "ml": "texts/T03_ml.txt",
+        "hi": "texts/T03_hi.txt",
+        "ta": "texts/T03_ta.txt",
+        "sw": "texts/T03_sw.txt"
+      },
+      "directions": "en -> any installed regional language; each installed regional language -> en",
+      "expectedChecks": [
+        "charge means fee",
+        "discount applies to service subtotal only",
+        "date meaning",
+        "do not change frequency"
+      ]
+    },
+    {
+      "id": "T04",
+      "title": "Context contrast",
+      "context": {
+        "domain": "solar",
+        "protectedTerms": []
+      },
+      "files": {
+        "en": "texts/T04_en.txt",
+        "ml": "texts/T04_ml.txt",
+        "hi": "texts/T04_hi.txt",
+        "ta": "texts/T04_ta.txt",
+        "sw": "texts/T04_sw.txt"
+      },
+      "directions": "en -> any installed regional language; each installed regional language -> en",
+      "expectedChecks": [
+        "solar sense under solar context",
+        "thread or cord under sewing context",
+        "neutral or warning when ambiguous",
+        "no added technical facts"
+      ],
+      "alternateContexts": [
+        {
+          "domain": "solar",
+          "hint": "photovoltaic equipment"
+        },
+        {
+          "domain": "general",
+          "hint": "sewing instructions"
+        },
+        {
+          "domain": "general"
+        }
+      ],
+      "note": "Use the identical English text with each context. Regional inputs are solar-context examples; the sewing translation must be generated independently."
+    },
+    {
+      "id": "T05",
+      "title": "General logistics",
+      "context": {
+        "domain": "general",
+        "protectedTerms": [
+          "4:30 PM"
+        ]
+      },
+      "files": {
+        "en": "texts/T05_en.txt",
+        "ml": "texts/T05_ml.txt",
+        "hi": "texts/T05_hi.txt",
+        "ta": "texts/T05_ta.txt",
+        "sw": "texts/T05_sw.txt"
+      },
+      "directions": "en -> any installed regional language; each installed regional language -> en",
+      "expectedChecks": [
+        "conditional after time",
+        "sealed package",
+        "reception",
+        "negation until confirmation",
+        "next morning"
+      ]
+    }
+  ]
+}

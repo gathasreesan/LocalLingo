@@ -1,0 +1,537 @@
+{
+  "schemaVersion": 1,
+  "baseLocale": "en",
+  "extensibleLocales": [
+    "ta",
+    "sw"
+  ],
+  "packs": [
+    {
+      "locale": "ml",
+      "name": "Malayalam (ml) <-> English (en)",
+      "baseLocale": "en",
+      "version": "1.1.0",
+      "license": "Apache-2.0 + MIT",
+      "directions": [
+        "en-ml",
+        "ml-en"
+      ],
+      "dependencies": [
+        "ort-wasm-runtime",
+        "indictrans2-en-indic-int8",
+        "indictrans2-indic-en-int8"
+      ],
+      "optionalDependencies": [
+        "opus-mt-en-ml",
+        "opus-mt-ml-en",
+        "indictrans2-indic-indic-int8"
+      ],
+      "dictionaries": [
+        {
+          "role": "categories",
+          "path": "/starter-kit/packs/ml/categories.json",
+          "size": 296,
+          "sha256": "77c645892ccf823e6e05b02165d30d652e17cf99dab3e7f5c19645aedbce2210"
+        },
+        {
+          "role": "glossary",
+          "path": "/starter-kit/packs/ml/glossary.json",
+          "size": 8607,
+          "sha256": "b1a9bf30826e98a8c75ab325e0f20a833b157de34ad17c5d9faf8a1acbaa85da"
+        }
+      ]
+    },
+    {
+      "locale": "hi",
+      "name": "Hindi (hi) <-> English (en)",
+      "baseLocale": "en",
+      "version": "1.1.0",
+      "license": "Apache-2.0 + MIT",
+      "directions": [
+        "en-hi",
+        "hi-en"
+      ],
+      "dependencies": [
+        "ort-wasm-runtime",
+        "indictrans2-en-indic-int8",
+        "indictrans2-indic-en-int8"
+      ],
+      "optionalDependencies": [
+        "opus-mt-en-hi",
+        "opus-mt-hi-en",
+        "indictrans2-indic-indic-int8"
+      ],
+      "dictionaries": [
+        {
+          "role": "categories",
+          "path": "/starter-kit/packs/hi/categories.json",
+          "size": 299,
+          "sha256": "401224fd8e18fcb4a145e0c25335b7052434fb93ff6d341f113b53ac11402c71"
+        },
+        {
+          "role": "glossary",
+          "path": "/starter-kit/packs/hi/glossary.json",
+          "size": 8607,
+          "sha256": "8f3af4128e9f078760b30fd2ac36acd0069e5e5f8a0966826eeced19c14e6343"
+        }
+      ]
+    }
+  ],
+  "assets": [
+    {
+      "id": "ort-wasm-runtime",
+      "type": "runtime",
+      "shared": true,
+      "version": "1.31.0-dev.20260914-8d85527a0",
+      "license": "MIT",
+      "files": [
+        {
+          "path": "/ort/ort-wasm-simd-threaded.asyncify.mjs",
+          "size": 53057,
+          "sha256": "0966b6105cd936744498aa60df7a22cbd47af3374dbc64a9ab561c08a71e3611"
+        },
+        {
+          "path": "/ort/ort-wasm-simd-threaded.asyncify.wasm",
+          "size": 26861777,
+          "sha256": "49871f5a4409519797e127440868a6d1923339d9185907f301a5b2a1d90af082"
+        }
+      ]
+    },
+    {
+      "id": "opus-mt-en-ml",
+      "type": "model",
+      "shared": false,
+      "direction": "en-ml",
+      "version": "f46c4b34a8b83c8e825de869de16e30fd1029a32",
+      "sourceRepo": "akm9191/opus-mt-en-ml-int8-onnx",
+      "upstreamRepo": "Helsinki-NLP/opus-mt-en-ml",
+      "license": "Apache-2.0",
+      "files": [
+        {
+          "path": "/models/opus-mt-en-ml/LICENSE",
+          "size": 11358,
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        },
+        {
+          "path": "/models/opus-mt-en-ml/config.json",
+          "size": 1391,
+          "sha256": "5fc9dab47f3453afa6d064e13433b4e836a3a71cbf4da84db8ec29486cd08949"
+        },
+        {
+          "path": "/models/opus-mt-en-ml/generation_config.json",
+          "size": 293,
+          "sha256": "52ba02de828ff23c5ab50e1fe864893f0593cf44d41f307db252574b15671139"
+        },
+        {
+          "path": "/models/opus-mt-en-ml/tokenizer.json",
+          "size": 1022410,
+          "sha256": "f129181a0e41b62c67b44e5d0bcb4585e9a6edfa5748f2043e5fada2e6e27068"
+        },
+        {
+          "path": "/models/opus-mt-en-ml/tokenizer_config.json",
+          "size": 255,
+          "sha256": "2545a8b47296ea97f76d8b8e68d4b234c34ecf09051631d2e18e98c91527d6c0"
+        },
+        {
+          "path": "/models/opus-mt-en-ml/onnx/encoder_model_quantized.onnx",
+          "size": 32271107,
+          "sha256": "43276f6a5e69efa0377b82adc9dff0ae018be340c4f4a179b6cd74e0d66f5365"
+        },
+        {
+          "path": "/models/opus-mt-en-ml/onnx/decoder_model_merged_quantized.onnx",
+          "size": 51980871,
+          "sha256": "ed69a7e5e7461fb3029c1aadc254fedaee9abdc1c5a462002b51dcbce2740be1"
+        }
+      ]
+    },
+    {
+      "id": "opus-mt-ml-en",
+      "type": "model",
+      "shared": false,
+      "direction": "ml-en",
+      "version": "a4972fdae7bb7b5b9cbb5fae0d33a8fdb5bb46d9",
+      "sourceRepo": "akm9191/opus-mt-ml-en-int8-onnx",
+      "upstreamRepo": "Helsinki-NLP/opus-mt-ml-en",
+      "license": "Apache-2.0",
+      "files": [
+        {
+          "path": "/models/opus-mt-ml-en/LICENSE",
+          "size": 11358,
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        },
+        {
+          "path": "/models/opus-mt-ml-en/config.json",
+          "size": 1411,
+          "sha256": "4236081dbe19136fb0012e1fea8438a746f65f370a241ac23975a2b710e4d201"
+        },
+        {
+          "path": "/models/opus-mt-ml-en/generation_config.json",
+          "size": 293,
+          "sha256": "6e5e1f68ad55e171ae26f1bd846b979e7968c381ae30aee06ff159b651f31e15"
+        },
+        {
+          "path": "/models/opus-mt-ml-en/tokenizer.json",
+          "size": 2813202,
+          "sha256": "226f75b77037988b21a1ce42cb0a2e48b0775da05ddb79f0d20b8bb69e48d753"
+        },
+        {
+          "path": "/models/opus-mt-ml-en/tokenizer_config.json",
+          "size": 255,
+          "sha256": "f38f1703b3472c50916b7a738df645b7dc80fa91a5a61364de326f0f7687cdfc"
+        },
+        {
+          "path": "/models/opus-mt-ml-en/onnx/encoder_model_quantized.onnx",
+          "size": 52015363,
+          "sha256": "228f1f57391b0d687c09e1a02012e9cb0f880e8c683049add4ddcfde50a15090"
+        },
+        {
+          "path": "/models/opus-mt-ml-en/onnx/decoder_model_merged_quantized.onnx",
+          "size": 91816450,
+          "sha256": "a370df0fb7f493961bef644d0853dbb0df5da5954a2744f6d2c8b58485d6ae5d"
+        }
+      ]
+    },
+    {
+      "id": "opus-mt-en-hi",
+      "type": "model",
+      "shared": false,
+      "direction": "en-hi",
+      "version": "7aad72006a1588a9c3485ed6203aed99eebbc872",
+      "sourceRepo": "Xenova/opus-mt-en-hi",
+      "upstreamRepo": "Helsinki-NLP/opus-mt-en-hi",
+      "license": "Apache-2.0",
+      "files": [
+        {
+          "path": "/models/opus-mt-en-hi/LICENSE",
+          "size": 11358,
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        },
+        {
+          "path": "/models/opus-mt-en-hi/config.json",
+          "size": 1389,
+          "sha256": "2f7015bbf571018afd1a365d1ade99a648bc89edf3146be93ec0e23cbffd6302"
+        },
+        {
+          "path": "/models/opus-mt-en-hi/generation_config.json",
+          "size": 293,
+          "sha256": "d5ed4557b625766a952b6840deb40ec48fb7fb7e3a26014fa5f677e78bed0404"
+        },
+        {
+          "path": "/models/opus-mt-en-hi/special_tokens_map.json",
+          "size": 74,
+          "sha256": "5e4d1f5e759d74cb1c2fe1d165cfc62b5237aa904de759380cd6f43042eec723"
+        },
+        {
+          "path": "/models/opus-mt-en-hi/tokenizer.json",
+          "size": 6679560,
+          "sha256": "f493d2d245a353cf9cb3d7f92ef60fd8d65f88efc91d73a1e22ee0f714a68928"
+        },
+        {
+          "path": "/models/opus-mt-en-hi/tokenizer_config.json",
+          "size": 282,
+          "sha256": "afb1524d71a7f14b031f41bd0e72c994b48a447c95ac565aba3fdb1f2707ebfe"
+        },
+        {
+          "path": "/models/opus-mt-en-hi/onnx/encoder_model_quantized.onnx",
+          "size": 51337630,
+          "sha256": "3045cd6eaf06db96cff853204d6f0ffeb0c5af238a4f5a87a19fcaa94f7493c4"
+        },
+        {
+          "path": "/models/opus-mt-en-hi/onnx/decoder_model_merged_quantized.onnx",
+          "size": 58638488,
+          "sha256": "8baba43a14b15ca4543d30ab36e7d34f2e516fb9af7e0b83b77a5e6a6f66d198"
+        }
+      ]
+    },
+    {
+      "id": "opus-mt-hi-en",
+      "type": "model",
+      "shared": false,
+      "direction": "hi-en",
+      "version": "99853100ed9d932987a6816e8cf7b1b6742a6116",
+      "sourceRepo": "Xenova/opus-mt-hi-en",
+      "upstreamRepo": "Helsinki-NLP/opus-mt-hi-en",
+      "license": "Apache-2.0",
+      "files": [
+        {
+          "path": "/models/opus-mt-hi-en/LICENSE",
+          "size": 11358,
+          "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+        },
+        {
+          "path": "/models/opus-mt-hi-en/config.json",
+          "size": 1376,
+          "sha256": "871af963159a6d00721312fc21782633a389461b6dab23c76cd7c0e68236764d"
+        },
+        {
+          "path": "/models/opus-mt-hi-en/generation_config.json",
+          "size": 293,
+          "sha256": "be22547557d41d19e39168d15ff37b0ed4accc2c2875f9ab7172df10ac558b95"
+        },
+        {
+          "path": "/models/opus-mt-hi-en/special_tokens_map.json",
+          "size": 74,
+          "sha256": "5e4d1f5e759d74cb1c2fe1d165cfc62b5237aa904de759380cd6f43042eec723"
+        },
+        {
+          "path": "/models/opus-mt-hi-en/tokenizer.json",
+          "size": 6578153,
+          "sha256": "bcf130f7fd0c371040618d74b6f19cf252d73c6734443676016302e4b94d78bb"
+        },
+        {
+          "path": "/models/opus-mt-hi-en/tokenizer_config.json",
+          "size": 280,
+          "sha256": "c70075dfbc0b9811f62f81f6220eeb7b9733d263018087bf4ddee9d92eb2e14f"
+        },
+        {
+          "path": "/models/opus-mt-hi-en/onnx/encoder_model_quantized.onnx",
+          "size": 50916254,
+          "sha256": "dc5a1b084a83019bbb9798809dea5f2d16cc30a9a257238ec93120b3c2892ebf"
+        },
+        {
+          "path": "/models/opus-mt-hi-en/onnx/decoder_model_merged_quantized.onnx",
+          "size": 58213820,
+          "sha256": "52655659006c8ce742cc761282d49b3be4e73bfbf080f1b6a546aa96170d5813"
+        }
+      ]
+    },
+    {
+      "id": "indictrans2-en-indic-int8",
+      "type": "model",
+      "engineFamily": "indictrans2",
+      "shared": true,
+      "directions": [
+        "en-ml",
+        "en-hi"
+      ],
+      "version": "1eaa43a3fb76f382f1b22c76e56f6ab4926ad68b",
+      "sourceRepo": "hari31416/indictrans2-en-indic-dist-200M-ONNX-int8",
+      "upstreamRepo": "ai4bharat/indictrans2-en-indic-dist-200M",
+      "license": "MIT",
+      "files": [
+        {
+          "path": "/models/indictrans2-en-indic-int8/README.md",
+          "size": 8342,
+          "sha256": "026492b5e577c36de7f30ec0fbca5058934ff448cd85c3f17a6dc71f28af951d"
+        },
+        {
+          "path": "/models/indictrans2-en-indic-int8/config.json",
+          "size": 1371,
+          "sha256": "1429519f3b36f8bab631ed632b328a3422c19c4225c825dcde27c545746f475e"
+        },
+        {
+          "path": "/models/indictrans2-en-indic-int8/decoder_model.onnx",
+          "size": 2037502,
+          "sha256": "58c0fafb7ba0f343acba8643a386fab08143d49ef24472cefaecc87080f44e75"
+        },
+        {
+          "path": "/models/indictrans2-en-indic-int8/decoder_shared.onnx.data",
+          "size": 203048944,
+          "sha256": "902314746ac629ae2ff584709c03eecdb0b3f7be4fb70ce0ff1bfbe66f14e574"
+        },
+        {
+          "path": "/models/indictrans2-en-indic-int8/decoder_with_past_model.onnx",
+          "size": 1850479,
+          "sha256": "a2e9a87ff7563f5fc87fe8102188be37fb66771cf30970e649ca67be7f895497"
+        },
+        {
+          "path": "/models/indictrans2-en-indic-int8/encoder_model.onnx",
+          "size": 831399,
+          "sha256": "87c3d6c6fbc48d9d7081927f3bd59915d5443a06cb63460e0d3705bae74de5a9"
+        },
+        {
+          "path": "/models/indictrans2-en-indic-int8/encoder_model.onnx.data",
+          "size": 73791488,
+          "sha256": "71a4d119514411a3cb3f9d76d2d88d5c4eac7c8e907397d62d5b29e2468a0c16"
+        },
+        {
+          "path": "/models/indictrans2-en-indic-int8/generation_config.json",
+          "size": 163,
+          "sha256": "6c8b29ae72e680d5a2d9e849567f6f556d3f4e9bbd42434964a646f49b556972"
+        },
+        {
+          "path": "/models/indictrans2-en-indic-int8/special_tokens_map.json",
+          "size": 96,
+          "sha256": "9046da57c270c8e74d0f38832b4adce269c9d914ef21d2a0925e7772152dd793"
+        },
+        {
+          "path": "/models/indictrans2-en-indic-int8/tokenizer_config.json",
+          "size": 1106,
+          "sha256": "283f76ffdd7e553ec7f108ad8eeb0124052db4bdadd924b3c291c591c8dd6625"
+        },
+        {
+          "path": "/models/indictrans2-en-indic-int8/tokenizer_meta.json",
+          "size": 70,
+          "sha256": "9f18574a040d815695f98ac53e7d8ca18ae38b90a339eb59301690fccfc62437"
+        },
+        {
+          "path": "/models/indictrans2-en-indic-int8/tokenizer_src.json",
+          "size": 3906621,
+          "sha256": "ac1930c411028ba3a7929f35bc7f62d2e5e837ca24150b661de4f4606469eeca"
+        },
+        {
+          "path": "/models/indictrans2-en-indic-int8/tokenizer_tgt.json",
+          "size": 23869629,
+          "sha256": "51b05cd37636765e158146534d54452be558df32c6ab06ba4caeecdd0266a580"
+        }
+      ]
+    },
+    {
+      "id": "indictrans2-indic-en-int8",
+      "type": "model",
+      "engineFamily": "indictrans2",
+      "shared": true,
+      "directions": [
+        "ml-en",
+        "hi-en"
+      ],
+      "version": "a7ecdc0ba73148c6e1d051ca372332471d8aff4f",
+      "sourceRepo": "hari31416/indictrans2-indic-en-dist-200M-ONNX-int8",
+      "upstreamRepo": "ai4bharat/indictrans2-indic-en-dist-200M",
+      "license": "MIT",
+      "files": [
+        {
+          "path": "/models/indictrans2-indic-en-int8/README.md",
+          "size": 6788,
+          "sha256": "99bb2de620785621f2d9e5cc5b940244e14d9de99c1d96d6f41a86a0c762e44b"
+        },
+        {
+          "path": "/models/indictrans2-indic-en-int8/config.json",
+          "size": 1370,
+          "sha256": "7268e8cc0fb12d2791d5380595eb44039d03a2066c995f99a1bcc9da8d1100a6"
+        },
+        {
+          "path": "/models/indictrans2-indic-en-int8/decoder_model.onnx",
+          "size": 1585382,
+          "sha256": "845cdbaf0ee97d3c8ddff249a2e2d6e475d7ae1781157fcc6d0d651405bb8dd6"
+        },
+        {
+          "path": "/models/indictrans2-indic-en-int8/decoder_shared.onnx.data",
+          "size": 110052040,
+          "sha256": "abe939ce4d60bcbb9744790640188686c8af084083eb50d63bdbb7266a325d9a"
+        },
+        {
+          "path": "/models/indictrans2-indic-en-int8/decoder_with_past_model.onnx",
+          "size": 1398395,
+          "sha256": "bcc818db56bc681fab2d50ca31b99dbcb5f82abbce4dccc92946edf5906fa86e"
+        },
+        {
+          "path": "/models/indictrans2-indic-en-int8/encoder_model.onnx",
+          "size": 831436,
+          "sha256": "79dd1c3d9f90f8bbd48effcc2d150616ac3a97525c8081481f14cd5095567ca6"
+        },
+        {
+          "path": "/models/indictrans2-indic-en-int8/encoder_model.onnx.data",
+          "size": 120068096,
+          "sha256": "6c402df00dfc45a69607e0231e1e5fd884508b19ca664836c94dd61bfa1ba137"
+        },
+        {
+          "path": "/models/indictrans2-indic-en-int8/generation_config.json",
+          "size": 163,
+          "sha256": "6c8b29ae72e680d5a2d9e849567f6f556d3f4e9bbd42434964a646f49b556972"
+        },
+        {
+          "path": "/models/indictrans2-indic-en-int8/tokenizer_config.json",
+          "size": 1105,
+          "sha256": "b0c7ac8aeb57d54d079494ce726563cc37398e698086104bd06b5aa5b69a775d"
+        },
+        {
+          "path": "/models/indictrans2-indic-en-int8/tokenizer_meta.json",
+          "size": 70,
+          "sha256": "3e4a3e3131ae95cfd8a84d0de5ca1b00a06752fcebae44b3e641c909166d7d1d"
+        },
+        {
+          "path": "/models/indictrans2-indic-en-int8/tokenizer_src.json",
+          "size": 23876630,
+          "sha256": "d15ba1265a61b3b66122aab74e888442093a2c711f51b0f9896108661e1d346c"
+        },
+        {
+          "path": "/models/indictrans2-indic-en-int8/tokenizer_tgt.json",
+          "size": 3899748,
+          "sha256": "053e948b03403ad9adc43a08e7e5c5d83854fffeddf1aae85e3ca82258698575"
+        }
+      ]
+    },
+    {
+      "id": "indictrans2-indic-indic-int8",
+      "type": "model",
+      "engineFamily": "indictrans2",
+      "shared": true,
+      "directions": [
+        "ml-hi",
+        "hi-ml"
+      ],
+      "version": "b04956dee2f2a3e06e44bf09f8d654a6b81af99a",
+      "sourceRepo": "hari31416/indictrans2-indic-indic-dist-320M-ONNX-int8",
+      "upstreamRepo": "ai4bharat/indictrans2-indic-indic-dist-320M",
+      "license": "MIT",
+      "files": [
+        {
+          "path": "/models/indictrans2-indic-indic-int8/README.md",
+          "size": 8907,
+          "sha256": "e413bda06d1614913f6525dcabe2b2c73f8d4adcdb741448285d879fb0ded3be"
+        },
+        {
+          "path": "/models/indictrans2-indic-indic-int8/config.json",
+          "size": 1382,
+          "sha256": "26b4ea9e28ec600085f3b872506c31e61edac3b0523158806cf61c41332d6323"
+        },
+        {
+          "path": "/models/indictrans2-indic-indic-int8/decoder_model.onnx",
+          "size": 2037642,
+          "sha256": "33f6dd13aff20d67cb659cc534b918f947c75691c7ee54a5494406f757923092"
+        },
+        {
+          "path": "/models/indictrans2-indic-indic-int8/decoder_shared.onnx.data",
+          "size": 203048944,
+          "sha256": "5b35423deb71577d1bb95d7abb702042bdf5724846e8b21a8cb9f6757c54dfd7"
+        },
+        {
+          "path": "/models/indictrans2-indic-indic-int8/decoder_with_past_model.onnx",
+          "size": 1850619,
+          "sha256": "0f1f620993308f01f23460a60d534e3bd92e73d8d6e74141bcdb7ecbaaf86abb"
+        },
+        {
+          "path": "/models/indictrans2-indic-indic-int8/encoder_model.onnx",
+          "size": 831435,
+          "sha256": "0b965dfef8d5ba16603a9fbcc9d326acf6438e2768c52f6816004d9956e15810"
+        },
+        {
+          "path": "/models/indictrans2-indic-indic-int8/encoder_model.onnx.data",
+          "size": 120068096,
+          "sha256": "914b82d0a08240d8cc133034a0958733ffc4d98b13a69111029ed8a85a9c159b"
+        },
+        {
+          "path": "/models/indictrans2-indic-indic-int8/generation_config.json",
+          "size": 168,
+          "sha256": "8eed3ca41af1a8bcfc433db9444d8967d3fdf500239ad70adda780b701d2f3b2"
+        },
+        {
+          "path": "/models/indictrans2-indic-indic-int8/special_tokens_map.json",
+          "size": 96,
+          "sha256": "9046da57c270c8e74d0f38832b4adce269c9d914ef21d2a0925e7772152dd793"
+        },
+        {
+          "path": "/models/indictrans2-indic-indic-int8/tokenizer_config.json",
+          "size": 1109,
+          "sha256": "a6bccdb273564be33d9a648af19e89e44b7011716f72c45071b0e93a012f518b"
+        },
+        {
+          "path": "/models/indictrans2-indic-indic-int8/tokenizer_meta.json",
+          "size": 71,
+          "sha256": "6835ed2487318967fcc5669e153e5fcf138e3b73026130c8921fe59b7e3597c1"
+        },
+        {
+          "path": "/models/indictrans2-indic-indic-int8/tokenizer_src.json",
+          "size": 23876630,
+          "sha256": "d15ba1265a61b3b66122aab74e888442093a2c711f51b0f9896108661e1d346c"
+        },
+        {
+          "path": "/models/indictrans2-indic-indic-int8/tokenizer_tgt.json",
+          "size": 23869629,
+          "sha256": "51b05cd37636765e158146534d54452be558df32c6ab06ba4caeecdd0266a580"
+        }
+      ]
+    }
+  ]
+}

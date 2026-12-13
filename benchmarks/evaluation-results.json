@@ -1,0 +1,3379 @@
+{
+  "generatedAt": "2026-12-13T11:37:14.893Z",
+  "engineFamily": "indictrans2",
+  "ortRuntimeBytes": 26914834,
+  "directions": [
+    "en-ml",
+    "ml-en",
+    "en-hi",
+    "hi-en",
+    "ml-hi",
+    "hi-ml"
+  ],
+  "isolateColdStart": true,
+  "metricSpec": {
+    "metric": "chrF++",
+    "charNgramOrder": 6,
+    "wordNgramOrder": 2,
+    "beta": 2,
+    "scale": "0-100",
+    "description": "Uniform arithmetic mean of character 1..6-gram F2 and word 1..2-gram F2 scores over normalized UTF-8 strings."
+  },
+  "externalRequestsCount": 0,
+  "consoleErrors": [],
+  "environment": {
+    "methodology": {
+      "dataset": "starter-kit/evaluation/free_text_samples.json (T01-T05) + optional_chunks.json",
+      "directions": [
+        "en-ml",
+        "ml-en",
+        "en-hi",
+        "hi-en",
+        "ml-hi",
+        "hi-ml"
+      ],
+      "coldWarmProtocol": "engine.unloadAll() executed before each (direction, mode) pass so T01 measures cold model load and T02-T05 measure warm inference under matched conditions.",
+      "memoryProtocol": "JS Heap via CDP Runtime.getHeapUsage(); WASM linear memory via WeakRef-tracked WebAssembly.Memory/instantiate hook in benchmark harness; Process memory recorded as unavailable under Windows sandbox restrictions.",
+      "referenceIsolation": "Reference files never passed to engine.translate(); scored post-inference only. T04 sewing/neutral contexts scored without solar reference."
+    },
+    "hardware": {
+      "cpuModel": "13th Gen Intel(R) Core(TM) i7-1355U",
+      "logicalCores": 12,
+      "totalRamGiB": 15.72,
+      "platform": "win32 10.0.26300 (x64)",
+      "browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+      "hardwareConcurrency": 12
+    },
+    "memory": {
+      "baselineJsHeapUsedBytes": 4836980,
+      "peakJsHeapUsedBytes": 74346112,
+      "peakWasmLinearBytes": 637009920,
+      "baselineProcessWorkingSetBytes": null,
+      "peakProcessWorkingSetBytes": null,
+      "baselineProcessPrivateBytes": null,
+      "peakProcessPrivateBytes": null,
+      "processMemoryNote": "Unavailable under Windows sandbox restrictions (CIM/process-tree inspection blocked)",
+      "samples": [
+        {
+          "label": "idle-before-models",
+          "jsHeapUsedBytes": 4836980,
+          "jsHeapTotalBytes": 7077888,
+          "wasmLinearBytes": 0,
+          "wasmInstanceCount": 0,
+          "processWorkingSetBytes": null,
+          "processPrivateBytes": null,
+          "processMemoryStatus": "Unavailable under Windows sandbox restrictions (CIM/process-tree inspection blocked)"
+        },
+        {
+          "label": "post-en-ml",
+          "jsHeapUsedBytes": 53280076,
+          "jsHeapTotalBytes": 60829696,
+          "wasmLinearBytes": 535953408,
+          "wasmInstanceCount": 1,
+          "processWorkingSetBytes": null,
+          "processPrivateBytes": null,
+          "processMemoryStatus": null
+        },
+        {
+          "label": "post-ml-en",
+          "jsHeapUsedBytes": 54899928,
+          "jsHeapTotalBytes": 122957824,
+          "wasmLinearBytes": 535953408,
+          "wasmInstanceCount": 1,
+          "processWorkingSetBytes": null,
+          "processPrivateBytes": null,
+          "processMemoryStatus": null
+        },
+        {
+          "label": "post-en-hi",
+          "jsHeapUsedBytes": 54240408,
+          "jsHeapTotalBytes": 89927680,
+          "wasmLinearBytes": 535953408,
+          "wasmInstanceCount": 1,
+          "processWorkingSetBytes": null,
+          "processPrivateBytes": null,
+          "processMemoryStatus": null
+        },
+        {
+          "label": "post-hi-en",
+          "jsHeapUsedBytes": 55805444,
+          "jsHeapTotalBytes": 122695680,
+          "wasmLinearBytes": 535953408,
+          "wasmInstanceCount": 1,
+          "processWorkingSetBytes": null,
+          "processPrivateBytes": null,
+          "processMemoryStatus": null
+        },
+        {
+          "label": "post-ml-hi",
+          "jsHeapUsedBytes": 72195672,
+          "jsHeapTotalBytes": 76660736,
+          "wasmLinearBytes": 637009920,
+          "wasmInstanceCount": 1,
+          "processWorkingSetBytes": null,
+          "processPrivateBytes": null,
+          "processMemoryStatus": null
+        },
+        {
+          "label": "post-hi-ml",
+          "jsHeapUsedBytes": 74346112,
+          "jsHeapTotalBytes": 125157376,
+          "wasmLinearBytes": 637009920,
+          "wasmInstanceCount": 1,
+          "processWorkingSetBytes": null,
+          "processPrivateBytes": null,
+          "processMemoryStatus": "Unavailable under Windows sandbox restrictions (CIM/process-tree inspection blocked)"
+        },
+        {
+          "label": "post-unloadAll",
+          "jsHeapUsedBytes": 53957892,
+          "jsHeapTotalBytes": 58994688,
+          "wasmLinearBytes": 637009920,
+          "wasmInstanceCount": 1,
+          "processWorkingSetBytes": null,
+          "processPrivateBytes": null,
+          "processMemoryStatus": null
+        }
+      ]
+    }
+  },
+  "aggregates": {
+    "en-ml": {
+      "engineFamily": "indictrans2",
+      "modelId": "indictrans2-en-indic-int8",
+      "modelSizeBytes": 309347210,
+      "ortRuntimeBytes": 26914834,
+      "baseline": {
+        "sampleCount": 5,
+        "warmSampleCount": 4,
+        "coldLoadMs": 12206.4,
+        "coldTotalMs": 15799.4,
+        "warmMeanInferenceMs": 2120.1,
+        "warmMedianTotalMs": 2373.95,
+        "warmP95TotalMs": 2853.8,
+        "meanTotalMs": 4856.1,
+        "semantic": {
+          "meanChrF": 61.57,
+          "meanChrFPlusPlus": 55.1,
+          "meanGlossaryAccuracy": 29.16
+        },
+        "structural": {
+          "passRate": 20,
+          "integrityFailuresCount": 4,
+          "meanPlaceholderPreservation": 100,
+          "meanNumericIntegrity": 24,
+          "meanSignedUnitPreservation": 40,
+          "negationPassRate": 100,
+          "energyFlowPassRate": 100
+        }
+      },
+      "enhanced": {
+        "sampleCount": 5,
+        "warmSampleCount": 4,
+        "coldLoadMs": 9201.5,
+        "coldTotalMs": 12366.4,
+        "warmMeanInferenceMs": 1974,
+        "warmMedianTotalMs": 2237.75,
+        "warmP95TotalMs": 2442.7,
+        "meanTotalMs": 4052.52,
+        "semantic": {
+          "meanChrF": 62,
+          "meanChrFPlusPlus": 57.28,
+          "meanGlossaryAccuracy": 70.84
+        },
+        "structural": {
+          "passRate": 100,
+          "integrityFailuresCount": 0,
+          "meanPlaceholderPreservation": 100,
+          "meanNumericIntegrity": 100,
+          "meanSignedUnitPreservation": 100,
+          "negationPassRate": 100,
+          "energyFlowPassRate": 100
+        }
+      }
+    },
+    "ml-en": {
+      "engineFamily": "indictrans2",
+      "modelId": "indictrans2-indic-en-int8",
+      "modelSizeBytes": 261721223,
+      "ortRuntimeBytes": 26914834,
+      "baseline": {
+        "sampleCount": 5,
+        "warmSampleCount": 4,
+        "coldLoadMs": 7475.7,
+        "coldTotalMs": 9066.9,
+        "warmMeanInferenceMs": 1335.57,
+        "warmMedianTotalMs": 1535.05,
+        "warmP95TotalMs": 1843.5,
+        "meanTotalMs": 2881.94,
+        "semantic": {
+          "meanChrF": 69.26,
+          "meanChrFPlusPlus": 68.12,
+          "meanGlossaryAccuracy": 100
+        },
+        "structural": {
+          "passRate": 40,
+          "integrityFailuresCount": 3,
+          "meanPlaceholderPreservation": 100,
+          "meanNumericIntegrity": 65.33,
+          "meanSignedUnitPreservation": 76.67,
+          "negationPassRate": 100,
+          "energyFlowPassRate": 100
+        }
+      },
+      "enhanced": {
+        "sampleCount": 5,
+        "warmSampleCount": 4,
+        "coldLoadMs": 6519.5,
+        "coldTotalMs": 8105.9,
+        "warmMeanInferenceMs": 1237.85,
+        "warmMedianTotalMs": 1334.25,
+        "warmP95TotalMs": 1846.4,
+        "meanTotalMs": 2613.4,
+        "semantic": {
+          "meanChrF": 66.5,
+          "meanChrFPlusPlus": 65.61,
+          "meanGlossaryAccuracy": 100
+        },
+        "structural": {
+          "passRate": 100,
+          "integrityFailuresCount": 0,
+          "meanPlaceholderPreservation": 100,
+          "meanNumericIntegrity": 100,
+          "meanSignedUnitPreservation": 100,
+          "negationPassRate": 100,
+          "energyFlowPassRate": 100
+        }
+      }
+    },
+    "en-hi": {
+      "engineFamily": "indictrans2",
+      "modelId": "indictrans2-en-indic-int8",
+      "modelSizeBytes": 309347210,
+      "ortRuntimeBytes": 26914834,
+      "baseline": {
+        "sampleCount": 5,
+        "warmSampleCount": 4,
+        "coldLoadMs": 9179.2,
+        "coldTotalMs": 11665.2,
+        "warmMeanInferenceMs": 1804.88,
+        "warmMedianTotalMs": 1997.55,
+        "warmP95TotalMs": 2570.9,
+        "meanTotalMs": 3777,
+        "semantic": {
+          "meanChrF": 49.19,
+          "meanChrFPlusPlus": 47.69,
+          "meanGlossaryAccuracy": 16.66
+        },
+        "structural": {
+          "passRate": 20,
+          "integrityFailuresCount": 4,
+          "meanPlaceholderPreservation": 100,
+          "meanNumericIntegrity": 24,
+          "meanSignedUnitPreservation": 40,
+          "negationPassRate": 100,
+          "energyFlowPassRate": 100
+        }
+      },
+      "enhanced": {
+        "sampleCount": 5,
+        "warmSampleCount": 4,
+        "coldLoadMs": 9198.6,
+        "coldTotalMs": 11227.5,
+        "warmMeanInferenceMs": 1689.13,
+        "warmMedianTotalMs": 1760.5,
+        "warmP95TotalMs": 2208.6,
+        "meanTotalMs": 3596.88,
+        "semantic": {
+          "meanChrF": 58.46,
+          "meanChrFPlusPlus": 57.28,
+          "meanGlossaryAccuracy": 58.34
+        },
+        "structural": {
+          "passRate": 100,
+          "integrityFailuresCount": 0,
+          "meanPlaceholderPreservation": 100,
+          "meanNumericIntegrity": 100,
+          "meanSignedUnitPreservation": 100,
+          "negationPassRate": 100,
+          "energyFlowPassRate": 100
+        }
+      }
+    },
+    "hi-en": {
+      "engineFamily": "indictrans2",
+      "modelId": "indictrans2-indic-en-int8",
+      "modelSizeBytes": 261721223,
+      "ortRuntimeBytes": 26914834,
+      "baseline": {
+        "sampleCount": 5,
+        "warmSampleCount": 4,
+        "coldLoadMs": 6820.3,
+        "coldTotalMs": 8164.8,
+        "warmMeanInferenceMs": 1210.95,
+        "warmMedianTotalMs": 1404.6,
+        "warmP95TotalMs": 1629.4,
+        "meanTotalMs": 2601.76,
+        "semantic": {
+          "meanChrF": 67.95,
+          "meanChrFPlusPlus": 67.08,
+          "meanGlossaryAccuracy": 55.56
+        },
+        "structural": {
+          "passRate": 40,
+          "integrityFailuresCount": 3,
+          "meanPlaceholderPreservation": 100,
+          "meanNumericIntegrity": 65.33,
+          "meanSignedUnitPreservation": 76.67,
+          "negationPassRate": 100,
+          "energyFlowPassRate": 100
+        }
+      },
+      "enhanced": {
+        "sampleCount": 5,
+        "warmSampleCount": 4,
+        "coldLoadMs": 6915.1,
+        "coldTotalMs": 8230.2,
+        "warmMeanInferenceMs": 1135.8,
+        "warmMedianTotalMs": 1284.45,
+        "warmP95TotalMs": 1535.4,
+        "meanTotalMs": 2554.68,
+        "semantic": {
+          "meanChrF": 67.36,
+          "meanChrFPlusPlus": 66.93,
+          "meanGlossaryAccuracy": 55.56
+        },
+        "structural": {
+          "passRate": 100,
+          "integrityFailuresCount": 0,
+          "meanPlaceholderPreservation": 100,
+          "meanNumericIntegrity": 100,
+          "meanSignedUnitPreservation": 100,
+          "negationPassRate": 100,
+          "energyFlowPassRate": 100
+        }
+      }
+    },
+    "ml-hi": {
+      "engineFamily": "indictrans2",
+      "modelId": "indictrans2-indic-indic-int8",
+      "modelSizeBytes": 375594728,
+      "ortRuntimeBytes": 26914834,
+      "baseline": {
+        "sampleCount": 5,
+        "warmSampleCount": 4,
+        "coldLoadMs": 11225.8,
+        "coldTotalMs": 14552.1,
+        "warmMeanInferenceMs": 2027.25,
+        "warmMedianTotalMs": 2213.55,
+        "warmP95TotalMs": 2973.5,
+        "meanTotalMs": 4532.24,
+        "semantic": {
+          "meanChrF": 44.43,
+          "meanChrFPlusPlus": 43.16,
+          "meanGlossaryAccuracy": 16.66
+        },
+        "structural": {
+          "passRate": 20,
+          "integrityFailuresCount": 4,
+          "meanPlaceholderPreservation": 100,
+          "meanNumericIntegrity": 38.67,
+          "meanSignedUnitPreservation": 63.33,
+          "negationPassRate": 100,
+          "energyFlowPassRate": 100
+        }
+      },
+      "enhanced": {
+        "sampleCount": 5,
+        "warmSampleCount": 4,
+        "coldLoadMs": 11682.5,
+        "coldTotalMs": 13970.6,
+        "warmMeanInferenceMs": 1858.45,
+        "warmMedianTotalMs": 1930.35,
+        "warmP95TotalMs": 2900.7,
+        "meanTotalMs": 4280.92,
+        "semantic": {
+          "meanChrF": 50.55,
+          "meanChrFPlusPlus": 49.44,
+          "meanGlossaryAccuracy": 83.34
+        },
+        "structural": {
+          "passRate": 100,
+          "integrityFailuresCount": 0,
+          "meanPlaceholderPreservation": 100,
+          "meanNumericIntegrity": 100,
+          "meanSignedUnitPreservation": 100,
+          "negationPassRate": 100,
+          "energyFlowPassRate": 100
+        }
+      }
+    },
+    "hi-ml": {
+      "engineFamily": "indictrans2",
+      "modelId": "indictrans2-indic-indic-int8",
+      "modelSizeBytes": 375594728,
+      "ortRuntimeBytes": 26914834,
+      "baseline": {
+        "sampleCount": 5,
+        "warmSampleCount": 4,
+        "coldLoadMs": 11063.3,
+        "coldTotalMs": 14297.1,
+        "warmMeanInferenceMs": 2095.6,
+        "warmMedianTotalMs": 2290.1,
+        "warmP95TotalMs": 2814.2,
+        "meanTotalMs": 4535.98,
+        "semantic": {
+          "meanChrF": 59.45,
+          "meanChrFPlusPlus": 53.24,
+          "meanGlossaryAccuracy": 11.11
+        },
+        "structural": {
+          "passRate": 20,
+          "integrityFailuresCount": 4,
+          "meanPlaceholderPreservation": 100,
+          "meanNumericIntegrity": 45.33,
+          "meanSignedUnitPreservation": 83.33,
+          "negationPassRate": 100,
+          "energyFlowPassRate": 100
+        }
+      },
+      "enhanced": {
+        "sampleCount": 5,
+        "warmSampleCount": 4,
+        "coldLoadMs": 9710.4,
+        "coldTotalMs": 12697,
+        "warmMeanInferenceMs": 1930.25,
+        "warmMedianTotalMs": 2170.85,
+        "warmP95TotalMs": 2434,
+        "meanTotalMs": 4083.66,
+        "semantic": {
+          "meanChrF": 63.95,
+          "meanChrFPlusPlus": 59.05,
+          "meanGlossaryAccuracy": 55.56
+        },
+        "structural": {
+          "passRate": 100,
+          "integrityFailuresCount": 0,
+          "meanPlaceholderPreservation": 100,
+          "meanNumericIntegrity": 100,
+          "meanSignedUnitPreservation": 100,
+          "negationPassRate": 100,
+          "energyFlowPassRate": 100
+        }
+      }
+    }
+  },
+  "latencyProfile": {
+    "en-ml": {
+      "shortCount": 5,
+      "multiSentenceCount": 2,
+      "coldInitMs": 10573.4,
+      "coldTotalMs": 11180.6,
+      "warmMedianTotalMs": 610.6,
+      "warmP95TotalMs": 3567.2,
+      "warmMeanTotalMs": 1061.16,
+      "structuralPassCount": 7,
+      "runs": [
+        {
+          "id": "S1",
+          "kind": "short",
+          "totalMs": 610.6,
+          "inferenceMs": 610.5,
+          "valid": true
+        },
+        {
+          "id": "S2",
+          "kind": "short",
+          "totalMs": 634.1,
+          "inferenceMs": 633.9,
+          "valid": true
+        },
+        {
+          "id": "S3",
+          "kind": "short",
+          "totalMs": 421.9,
+          "inferenceMs": 421.8,
+          "valid": true
+        },
+        {
+          "id": "S4",
+          "kind": "short",
+          "totalMs": 341,
+          "inferenceMs": 341,
+          "valid": true
+        },
+        {
+          "id": "S5",
+          "kind": "short",
+          "totalMs": 266.3,
+          "inferenceMs": 266.2,
+          "valid": true
+        },
+        {
+          "id": "M1",
+          "kind": "multi",
+          "totalMs": 1587,
+          "inferenceMs": 1586.9,
+          "valid": true
+        },
+        {
+          "id": "M2",
+          "kind": "multi",
+          "totalMs": 3567.2,
+          "inferenceMs": 3567.2,
+          "valid": true
+        }
+      ]
+    },
+    "ml-en": {
+      "shortCount": 5,
+      "multiSentenceCount": 2,
+      "coldInitMs": 15631.2,
+      "coldTotalMs": 16290.4,
+      "warmMedianTotalMs": 668.3,
+      "warmP95TotalMs": 1828.5,
+      "warmMeanTotalMs": 951.74,
+      "structuralPassCount": 7,
+      "runs": [
+        {
+          "id": "S1",
+          "kind": "short",
+          "totalMs": 668.3,
+          "inferenceMs": 668.1,
+          "valid": true
+        },
+        {
+          "id": "S2",
+          "kind": "short",
+          "totalMs": 685.6,
+          "inferenceMs": 685.2,
+          "valid": true
+        },
+        {
+          "id": "S3",
+          "kind": "short",
+          "totalMs": 600.3,
+          "inferenceMs": 600.1,
+          "valid": true
+        },
+        {
+          "id": "S4",
+          "kind": "short",
+          "totalMs": 640.2,
+          "inferenceMs": 640,
+          "valid": true
+        },
+        {
+          "id": "S5",
+          "kind": "short",
+          "totalMs": 540.5,
+          "inferenceMs": 540.3,
+          "valid": true
+        },
+        {
+          "id": "M1",
+          "kind": "multi",
+          "totalMs": 1698.8,
+          "inferenceMs": 1698.6,
+          "valid": true
+        },
+        {
+          "id": "M2",
+          "kind": "multi",
+          "totalMs": 1828.5,
+          "inferenceMs": 1828.3,
+          "valid": true
+        }
+      ]
+    },
+    "en-hi": {
+      "shortCount": 5,
+      "multiSentenceCount": 2,
+      "coldInitMs": 20849.4,
+      "coldTotalMs": 22104.3,
+      "warmMedianTotalMs": 1207.4,
+      "warmP95TotalMs": 3221.1,
+      "warmMeanTotalMs": 1589.69,
+      "structuralPassCount": 6,
+      "runs": [
+        {
+          "id": "S1",
+          "kind": "short",
+          "totalMs": 1241,
+          "inferenceMs": 1240.6,
+          "valid": true
+        },
+        {
+          "id": "S2",
+          "kind": "short",
+          "totalMs": 1207.4,
+          "inferenceMs": 1207.2,
+          "valid": true
+        },
+        {
+          "id": "S3",
+          "kind": "short",
+          "totalMs": 1043.3,
+          "inferenceMs": 1043.2,
+          "valid": true
+        },
+        {
+          "id": "S4",
+          "kind": "short",
+          "totalMs": 882.1,
+          "inferenceMs": 882,
+          "valid": true
+        },
+        {
+          "id": "S5",
+          "kind": "short",
+          "totalMs": 701.2,
+          "inferenceMs": 701,
+          "valid": true
+        },
+        {
+          "id": "M1",
+          "kind": "multi",
+          "totalMs": 2831.7,
+          "inferenceMs": 2831.4,
+          "valid": true
+        },
+        {
+          "id": "M2",
+          "kind": "multi",
+          "totalMs": 3221.1,
+          "inferenceMs": 3221,
+          "valid": false
+        }
+      ]
+    },
+    "hi-en": {
+      "shortCount": 5,
+      "multiSentenceCount": 2,
+      "coldInitMs": 14466.4,
+      "coldTotalMs": 15095.5,
+      "warmMedianTotalMs": 624.8,
+      "warmP95TotalMs": 1893.3,
+      "warmMeanTotalMs": 930.51,
+      "structuralPassCount": 7,
+      "runs": [
+        {
+          "id": "S1",
+          "kind": "short",
+          "totalMs": 624.8,
+          "inferenceMs": 624.7,
+          "valid": true
+        },
+        {
+          "id": "S2",
+          "kind": "short",
+          "totalMs": 637.2,
+          "inferenceMs": 637,
+          "valid": true
+        },
+        {
+          "id": "S3",
+          "kind": "short",
+          "totalMs": 508.1,
+          "inferenceMs": 508,
+          "valid": true
+        },
+        {
+          "id": "S4",
+          "kind": "short",
+          "totalMs": 579,
+          "inferenceMs": 578.8,
+          "valid": true
+        },
+        {
+          "id": "S5",
+          "kind": "short",
+          "totalMs": 448.9,
+          "inferenceMs": 448.8,
+          "valid": true
+        },
+        {
+          "id": "M1",
+          "kind": "multi",
+          "totalMs": 1822.3,
+          "inferenceMs": 1822.2,
+          "valid": true
+        },
+        {
+          "id": "M2",
+          "kind": "multi",
+          "totalMs": 1893.3,
+          "inferenceMs": 1893.2,
+          "valid": true
+        }
+      ]
+    }
+  },
+  "sampleResults": [
+    {
+      "direction": "en-ml",
+      "sampleId": "T01",
+      "mode": "baseline",
+      "contextLabel": "context-off",
+      "domain": "none",
+      "engineFamily": "indictrans2",
+      "modelId": "indictrans2-en-indic-int8",
+      "sourceText": "Why did electricity generation from inverter INV-03 decrease by 20% today? The plant generated 125.4 kWh less than expected. Check whether the solar string is faulty or the inverter was offline.",
+      "referenceText": "INV-03 ഇൻവെർട്ടറിന്റെ വൈദ്യുതി ഉൽപ്പാദനം ഇന്ന് 20% കുറഞ്ഞത് എന്തുകൊണ്ടാണ്? പ്രതീക്ഷിച്ചതിനേക്കാൾ 125.4 kWh കുറവാണ് പ്ലാന്റ് ഉൽപ്പാദിപ്പിച്ചത്. സോളാർ സ്ട്രിംഗിൽ തകരാറുണ്ടോ അല്ലെങ്കിൽ ഇൻവെർട്ടർ ഓഫ്‌ലൈനായിരുന്നോ എന്ന് പരിശോധിക്കുക.",
+      "outputText": "എന്തുകൊണ്ടാണ് ഇൻവെർട്ടർ ഐഎൻവി-03-ൽ നിന്നുള്ള വൈദ്യുതി ഉൽപ്പാദനം ഇന്ന് 20 ശതമാനം കുറച്ചത്? പ്രതീക്ഷിച്ചതിലും 125.4 കിലോവാട്ട് കുറവ് മാത്രമാണ് പ്ലാന്റ് ഉൽപ്പാദിപ്പിച്ചത്. സോളാർ സ്ട്രിംഗ് തകരാറിലാണോ അതോ ഇൻവെർട്ടർ ഓഫ്ലൈനിൽ ആയിരുന്നോ എന്ന് പരിശോധിക്കുക.",
+      "coldLoad": true,
+      "loadMs": 12206.4,
+      "inferenceMs": 3592.6,
+      "totalMs": 15799.4,
+      "warnings": [
+        "Protected value \"INV-03\" missing from translated output.",
+        "Protected value \"20%\" missing from translated output.",
+        "Protected value \"125.4 kWh\" missing from translated output.",
+        "Structural integrity check failed.",
+        "Check the value and unit for 125.4kWh."
+      ],
+      "semantic": {
+        "chrf": 66.9,
+        "chrfPlusPlus": 59.77,
+        "glossaryAccuracy": 33.33,
+        "glossaryMatched": 1,
+        "glossaryApplicable": 3
+      },
+      "structural": {
+        "passed": false,
+        "placeholderPreservation": 100,
+        "numericIntegrity": 0,
+        "signedUnitPreservation": 0,
+        "negationConsistent": true,
+        "energyFlowConsistent": true,
+        "missingItems": [
+          "INV-03",
+          "20%",
+          "125.4 kWh"
+        ],
+        "integrityFailures": [
+          "Missing values/IDs: INV-03, 20%, 125.4 kWh",
+          "Altered/missing signed units: 20%, 125.4 kWh",
+          "Missing protectedTerms: INV-03, 20%, 125.4 kWh"
+        ]
+      }
+    },
+    {
+      "direction": "en-ml",
+      "sampleId": "T02",
+      "mode": "baseline",
+      "contextLabel": "context-off",
+      "domain": "none",
+      "engineFamily": "indictrans2",
+      "modelId": "indictrans2-en-indic-int8",
+      "sourceText": "Battery SOC fell from 85% to 20%. The meter showed -2.5 kW during grid export. Alarm 039 is still active. Do not restart the equipment until the insulation fault is resolved.",
+      "referenceText": "ബാറ്ററിയുടെ SOC 85% ൽ നിന്ന് 20% ആയി കുറഞ്ഞു. ഗ്രിഡിലേക്ക് വൈദ്യുതി കയറ്റുമതി ചെയ്തപ്പോൾ മീറ്ററിൽ -2.5 kW രേഖപ്പെടുത്തി. അലാറം 039 ഇപ്പോഴും സജീവമാണ്. ഇൻസുലേഷൻ തകരാർ പരിഹരിക്കുന്നതുവരെ ഉപകരണം പുനരാരംഭിക്കരുത്.",
+      "outputText": "ബാറ്ററി എസ്. ഒ. സി 85 ശതമാനത്തിൽ നിന്ന് 20 ശതമാനമായി കുറഞ്ഞു. ഗ്രിഡ് കയറ്റുമതിയുടെ സമയത്ത് മീറ്റർ-2.5 കിലോവാട്ട് കാണിച്ചു. അലാരം 039 ഇപ്പോഴും സജീവമാണ്. ഇൻസുലേഷൻ തകരാർ പരിഹരിക്കുന്നതുവരെ ഉപകരണങ്ങൾ പുനരാരംഭിക്കരുത്.",
+      "coldLoad": false,
+      "loadMs": 0,
+      "inferenceMs": 2853.6,
+      "totalMs": 2853.8,
+      "warnings": [
+        "Protected value \"85%\" missing from translated output.",
+        "Protected value \"20%\" missing from translated output.",
+        "Protected value \"-2.5 kW\" missing from translated output.",
+        "Structural integrity check failed.",
+        "Check the value and unit for 85%.",
+        "Check the value and unit for 20%."
+      ],
+      "semantic": {
+        "chrf": 62.25,
+        "chrfPlusPlus": 54,
+        "glossaryAccuracy": 25,
+        "glossaryMatched": 1,
+        "glossaryApplicable": 4
+      },
+      "structural": {
+        "passed": false,
+        "placeholderPreservation": 100,
+        "numericIntegrity": 20,
+        "signedUnitPreservation": 0,
+        "negationConsistent": true,
+        "energyFlowConsistent": true,
+        "missingItems": [
+          "SOC",
+          "85%",
+          "20%",
+          "-2.5 kW"
+        ],
+        "integrityFailures": [
+          "Missing values/IDs: SOC, 85%, 20%, -2.5 kW",
+          "Altered/missing signed units: 85%, 20%, -2.5 kW",
+          "Missing protectedTerms: SOC, 85%, 20%, -2.5 kW"
+        ]
+      }
+    },
+    {
+      "direction": "en-ml",
+      "sampleId": "T03",
+      "mode": "baseline",
+      "contextLabel": "context-off",
+      "domain": "none",
+      "engineFamily": "indictrans2",
+      "modelId": "indictrans2-en-indic-int8",
+      "sourceText": "The service charge is INR 12500. Apply the 7.5% discount to the service subtotal, not to the tax amount. The quotation is valid until 31 January 2027. Do not change the agreed service frequency.",
+      "referenceText": "സേവന നിരക്ക് INR 12500 ആണ്. 7.5% കിഴിവ് സേവനങ്ങളുടെ ഉപമൊത്ത തുകയ്ക്ക് ബാധകമാക്കുക, നികുതി തുകയ്ക്കല്ല. ക്വട്ടേഷൻ 31 January 2027 വരെ സാധുവാണ്. സമ്മതിച്ച സേവന ഇടവേള മാറ്റരുത്.",
+      "outputText": "12500 രൂപയാണ് സർവീസ് ചാർജ്. 7. 5 ശതമാനം കിഴിവ് സേവന സബ് ടോട്ടലിലേക്ക് ബാധകമാക്കുക, നികുതി തുകയല്ല. 2027 ജനുവരി 31 വരെ ഈ ഉദ്ധരണിക്ക് സാധുതയുണ്ട്. അംഗീകരിച്ച സേവന ആവൃത്തി മാറ്റരുത്.",
+      "coldLoad": false,
+      "loadMs": 0,
+      "inferenceMs": 2443.9,
+      "totalMs": 2444.1,
+      "warnings": [
+        "Protected value \"INR 12500\" missing from translated output.",
+        "Protected value \"7.5%\" missing from translated output.",
+        "Negation or prohibition in source may have been dropped or altered.",
+        "Protected value \"31 January 2027\" missing from translated output.",
+        "Structural integrity check failed."
+      ],
+      "semantic": {
+        "chrf": 43.54,
+        "chrfPlusPlus": 38.87,
+        "glossaryAccuracy": null,
+        "glossaryMatched": 0,
+        "glossaryApplicable": 0
+      },
+      "structural": {
+        "passed": false,
+        "placeholderPreservation": 100,
+        "numericIntegrity": 0,
+        "signedUnitPreservation": 0,
+        "negationConsistent": true,
+        "energyFlowConsistent": true,
+        "missingItems": [
+          "INR 12500",
+          "7.5%",
+          "31 January 2027"
+        ],
+        "integrityFailures": [
+          "Missing values/IDs: INR 12500, 7.5%, 31 January 2027",
+          "Altered/missing signed units: 7.5%",
+          "Missing protectedTerms: 7.5%, INR 12500, 31 January 2027"
+        ]
+      }
+    },
+    {
+      "direction": "en-ml",
+      "sampleId": "T04",
+      "mode": "baseline",
+      "contextLabel": "context-off",
+      "domain": "none",
+      "engineFamily": "indictrans2",
+      "modelId": "indictrans2-en-indic-int8",
+      "sourceText": "The string is damaged. Inspect it before continuing.",
+      "referenceText": "സോളാർ സ്ട്രിംഗിൽ കേടുപാടുണ്ട്. തുടരുന്നതിന് മുമ്പ് അത് പരിശോധിക്കുക.",
+      "outputText": "ചരടിന് കേടുപാടുകൾ സംഭവിച്ചിട്ടുണ്ട്. തുടരുന്നതിന് മുമ്പ് അത് പരിശോധിക്കുക.",
+      "coldLoad": false,
+      "loadMs": 0,
+      "inferenceMs": 879.3,
+      "totalMs": 879.4,
+      "warnings": [],
+      "semantic": {
+        "chrf": 74.24,
+        "chrfPlusPlus": 69.07,
+        "glossaryAccuracy": null,
+        "glossaryMatched": 0,
+        "glossaryApplicable": 0
+      },
+      "structural": {
+        "passed": true,
+        "placeholderPreservation": 100,
+        "numericIntegrity": 100,
+        "signedUnitPreservation": 100,
+        "negationConsistent": true,
+        "energyFlowConsistent": true,
+        "missingItems": [],
+        "integrityFailures": []
+      }
+    },
+    {
+      "direction": "en-ml",
+      "sampleId": "T05",
+      "mode": "baseline",
+      "contextLabel": "context-off",
+      "domain": "none",
+      "engineFamily": "indictrans2",
+      "modelId": "indictrans2-en-indic-int8",
+      "sourceText": "If the delivery arrives after 4:30 PM, leave the sealed package with reception. Do not open it before the recipient confirms. The recipient will collect it the next morning.",
+      "referenceText": "ഡെലിവറി 4:30 PM കഴിഞ്ഞ് എത്തിയാൽ സീൽ ചെയ്ത പാക്കറ്റ് റിസപ്ഷനിൽ ഏൽപ്പിക്കുക. സ്വീകർത്താവ് സ്ഥിരീകരിക്കുന്നതിന് മുമ്പ് അത് തുറക്കരുത്. അടുത്ത ദിവസം രാവിലെ സ്വീകർത്താവ് അത് വാങ്ങും.",
+      "outputText": "വൈകുന്നേരം 4:30 ന് ശേഷം ഡെലിവറി എത്തുകയാണെങ്കിൽ, സീൽ ചെയ്ത പാക്കേജ് റിസപ്ഷനോടൊപ്പം ഉപേക്ഷിക്കുക. സ്വീകർത്താവ് സ്ഥിരീകരിക്കുന്നതിനുമുമ്പ് അത് തുറക്കരുത്. സ്വീകർത്താവ് പിറ്റേന്ന് രാവിലെ അത് ശേഖരിക്കും.",
+      "coldLoad": false,
+      "loadMs": 0,
+      "inferenceMs": 2303.6,
+      "totalMs": 2303.8,
+      "warnings": [
+        "Protected value \"4:30 PM\" missing from translated output.",
+        "Structural integrity check failed."
+      ],
+      "semantic": {
+        "chrf": 60.93,
+        "chrfPlusPlus": 53.8,
+        "glossaryAccuracy": null,
+        "glossaryMatched": 0,
+        "glossaryApplicable": 0
+      },
+      "structural": {
+        "passed": false,
+        "placeholderPreservation": 100,
+        "numericIntegrity": 0,
+        "signedUnitPreservation": 100,
+        "negationConsistent": true,
+        "energyFlowConsistent": true,
+        "missingItems": [
+          "4:30 PM"
+        ],
+        "integrityFailures": [
+          "Missing values/IDs: 4:30 PM",
+          "Missing protectedTerms: 4:30 PM"
+        ]
+      }
+    },
+    {
+      "direction": "en-ml",
+      "sampleId": "T01",
+      "mode": "enhanced",
+      "contextLabel": "context-on",
+      "domain": "solar",
+      "engineFamily": "indictrans2",
+      "modelId": "indictrans2-en-indic-int8",
+      "sourceText": "Why did electricity generation from inverter INV-03 decrease by 20% today? The plant generated 125.4 kWh less than expected. Check whether the solar string is faulty or the inverter was offline.",
+      "referenceText": "INV-03 ഇൻവെർട്ടറിന്റെ വൈദ്യുതി ഉൽപ്പാദനം ഇന്ന് 20% കുറഞ്ഞത് എന്തുകൊണ്ടാണ്? പ്രതീക്ഷിച്ചതിനേക്കാൾ 125.4 kWh കുറവാണ് പ്ലാന്റ് ഉൽപ്പാദിപ്പിച്ചത്. സോളാർ സ്ട്രിംഗിൽ തകരാറുണ്ടോ അല്ലെങ്കിൽ ഇൻവെർട്ടർ ഓഫ്‌ലൈനായിരുന്നോ എന്ന് പരിശോധിക്കുക.",
+      "outputText": "എന്തുകൊണ്ടാണ് ഇൻവെർട്ടർ INV-03ൽ നിന്നുള്ള വൈദ്യുതി ഉൽപ്പാദനം ഇന്ന് 20% ആയി കുറച്ചത്? പ്രതീക്ഷിച്ചതിലും 125.4 kWh ശതമാനം കുറവ് മാത്രമാണ് സൌരോർജ്ജ നിലയത്തിൻ്റെ ഉൽപ്പാദനം. സോളാർ സ്ട്രിംഗ് തകരാറിലാണോ അതോ ഇൻവെർട്ടർ ഓഫ്ലൈനിൽ ആയിരുന്നോ എന്ന് പരിശോധിക്കുക.",
+      "coldLoad": true,
+      "loadMs": 9201.5,
+      "inferenceMs": 3164.9,
+      "totalMs": 12366.4,
+      "warnings": [
+        "Check change amount (by) versus target (to) for 20% (change → target).",
+        "Technical glossary term(s) unverified in output: solar string."
+      ],
+      "disambiguations": [
+        {
+          "term": "plant",
+          "domain": "solar",
+          "hint": "",
+          "sense": "power generation installation",
+          "rewrittenTo": "solar power plant"
+        }
+      ],
+      "appliedTerms": [],
+      "segmentedFallback": false,
+      "semantic": {
+        "chrf": 61.05,
+        "chrfPlusPlus": 55.22,
+        "glossaryAccuracy": 66.67,
+        "glossaryMatched": 2,
+        "glossaryApplicable": 3
+      },
+      "structural": {
+        "passed": true,
+        "placeholderPreservation": 100,
+        "numericIntegrity": 100,
+        "signedUnitPreservation": 100,
+        "negationConsistent": true,
+        "energyFlowConsistent": true,
+        "missingItems": [],
+        "integrityFailures": []
+      }
+    },
+    {
+      "direction": "en-ml",
+      "sampleId": "T02",
+      "mode": "enhanced",
+      "contextLabel": "context-on",
+      "domain": "battery_management",
+      "engineFamily": "indictrans2",
+      "modelId": "indictrans2-en-indic-int8",
+      "sourceText": "Battery SOC fell from 85% to 20%. The meter showed -2.5 kW during grid export. Alarm 039 is still active. Do not restart the equipment until the insulation fault is resolved.",
+      "referenceText": "ബാറ്ററിയുടെ SOC 85% ൽ നിന്ന് 20% ആയി കുറഞ്ഞു. ഗ്രിഡിലേക്ക് വൈദ്യുതി കയറ്റുമതി ചെയ്തപ്പോൾ മീറ്ററിൽ -2.5 kW രേഖപ്പെടുത്തി. അലാറം 039 ഇപ്പോഴും സജീവമാണ്. ഇൻസുലേഷൻ തകരാർ പരിഹരിക്കുന്നതുവരെ ഉപകരണം പുനരാരംഭിക്കരുത്.",
+      "outputText": "ബാറ്ററി SOC 85%ൽ നിന്ന് 20% ആയി കുറഞ്ഞു. ഗ്രിഡ് കയറ്റുമതിയുടെ സമയത്ത് മീറ്റർ -2.5 kW കാണിച്ചു. 039 എന്ന അലാറം ഇപ്പോഴും സജീവമാണ്. ഇൻസുലേഷൻ തകരാർ പരിഹരിക്കുന്നതുവരെ ഉപകരണങ്ങൾ പുനരാരംഭിക്കരുത്.",
+      "coldLoad": false,
+      "loadMs": 0,
+      "inferenceMs": 2442.7,
+      "totalMs": 2442.7,
+      "warnings": [
+        "Technical glossary term(s) unverified in output: grid export."
+      ],
+      "disambiguations": [],
+      "appliedTerms": [],
+      "segmentedFallback": false,
+      "semantic": {
+        "chrf": 67.65,
+        "chrfPlusPlus": 63.02,
+        "glossaryAccuracy": 75,
+        "glossaryMatched": 3,
+        "glossaryApplicable": 4
+      },
+      "structural": {
+        "passed": true,
+        "placeholderPreservation": 100,
+        "numericIntegrity": 100,
+        "signedUnitPreservation": 100,
+        "negationConsistent": true,
+        "energyFlowConsistent": true,
+        "missingItems": [],
+        "integrityFailures": []
+      }
+    },
+    {
+      "direction": "en-ml",
+      "sampleId": "T03",
+      "mode": "enhanced",
+      "contextLabel": "context-on",
+      "domain": "billing",
+      "engineFamily": "indictrans2",
+      "modelId": "indictrans2-en-indic-int8",
+      "sourceText": "The service charge is INR 12500. Apply the 7.5% discount to the service subtotal, not to the tax amount. The quotation is valid until 31 January 2027. Do not change the agreed service frequency.",
+      "referenceText": "സേവന നിരക്ക് INR 12500 ആണ്. 7.5% കിഴിവ് സേവനങ്ങളുടെ ഉപമൊത്ത തുകയ്ക്ക് ബാധകമാക്കുക, നികുതി തുകയ്ക്കല്ല. ക്വട്ടേഷൻ 31 January 2027 വരെ സാധുവാണ്. സമ്മതിച്ച സേവന ഇടവേള മാറ്റരുത്.",
+      "outputText": "INR 12500 രൂപയാണ് സർവീസ് ചാർജ്. 7.5% കിഴിവ് സേവന സബ് ടോട്ടലിലേക്ക് ബാധകമാക്കുക, നികുതി തുകയല്ല. 31 January 2027 വരെ ഈ ഉദ്ധരണിയുടെ സാധുതയുണ്ട്. അംഗീകരിച്ച സേവന ആവൃത്തി മാറ്റരുത്.",
+      "coldLoad": false,
+      "loadMs": 0,
+      "inferenceMs": 2293.7,
+      "totalMs": 2293.8,
+      "warnings": [
+        "Negation or prohibition in source may have been dropped or altered.",
+        "Structural integrity check failed."
+      ],
+      "disambiguations": [],
+      "appliedTerms": [],
+      "segmentedFallback": false,
+      "semantic": {
+        "chrf": 53.98,
+        "chrfPlusPlus": 51.49,
+        "glossaryAccuracy": null,
+        "glossaryMatched": 0,
+        "glossaryApplicable": 0
+      },
+      "structural": {
+        "passed": true,
+        "placeholderPreservation": 100,
+        "numericIntegrity": 100,
+        "signedUnitPreservation": 100,
+        "negationConsistent": true,
+        "energyFlowConsistent": true,
+        "missingItems": [],
+        "integrityFailures": []
+      }
+    },
+    {
+      "direction": "en-ml",
+      "sampleId": "T04",
+      "mode": "enhanced",
+      "contextLabel": "solar",
+      "domain": "solar",
+      "engineFamily": "indictrans2",
+      "modelId": "indictrans2-en-indic-int8",
+      "sourceText": "The string is damaged. Inspect it before continuing.",
+      "referenceText": "സോളാർ സ്ട്രിംഗിൽ കേടുപാടുണ്ട്. തുടരുന്നതിന് മുമ്പ് അത് പരിശോധിക്കുക.",
+      "outputText": "പിവി മൊഡ്യൂൾ സ്ട്രിംഗ് കേടായി. തുടരുന്നതിന് മുമ്പ് അത് പരിശോധിക്കുക.",
+      "coldLoad": false,
+      "loadMs": 0,
+      "inferenceMs": 977.9,
+      "totalMs": 978,
+      "warnings": [],
+      "disambiguations": [
+        {
+          "term": "string",
+          "domain": "solar",
+          "hint": "photovoltaic equipment",
+          "sense": "series-connected PV modules",
+          "rewrittenTo": "PV module string"
+        }
+      ],
+      "appliedTerms": [],
+      "segmentedFallback": false,
+      "semantic": {
+        "chrf": 66.95,
+        "chrfPlusPlus": 63.21,
+        "glossaryAccuracy": null,
+        "glossaryMatched": 0,
+        "glossaryApplicable": 0
+      },
+      "structural": {
+        "passed": true,
+        "placeholderPreservation": 100,
+        "numericIntegrity": 100,
+        "signedUnitPreservation": 100,
+        "negationConsistent": true,
+        "energyFlowConsistent": true,
+        "missingItems": [],
+        "integrityFailures": []
+      }
+    },
+    {
+      "direction": "en-ml",
+      "sampleId": "T04",
+      "mode": "enhanced",
+      "contextLabel": "sewing",
+      "domain": "general",
+      "hint": "sewing instructions",
+      "engineFamily": "indictrans2",
+      "modelId": "indictrans2-en-indic-int8",
+      "sourceText": "The string is damaged. Inspect it before continuing.",
+      "referenceText": null,
+      "outputText": "നൂൽക്കല്ലിന് കേടുപാടുകൾ സംഭവിച്ചിട്ടുണ്ട്. തുടരുന്നതിന് മുമ്പ് അത് പരിശോധിക്കുക.",
+      "coldLoad": false,
+      "loadMs": 0,
+      "inferenceMs": 996.7,
+      "totalMs": 996.8,
+      "warnings": [],
+      "disambiguations": [
+        {
+          "term": "string",
+          "domain": "general",
+          "hint": "sewing instructions",
+          "sense": "thread or cord",
+          "rewrittenTo": "thread cord"
+        }
+      ],
+      "semantic": {
+        "chrf": null,
+        "chrfPlusPlus": null,
+        "glossaryAccuracy": null,
+        "glossaryMatched": 0,
+        "glossaryApplicable": 0
+      },
+      "structural": {
+        "passed": true,
+        "placeholderPreservation": 100,
+        "numericIntegrity": 100,
+        "signedUnitPreservation": 100,
+        "negationConsistent": true,
+        "energyFlowConsistent": true,
+        "missingItems": [],
+        "integrityFailures": []
+      }
+    },
+    {
+      "direction": "en-ml",
+      "sampleId": "T04",
+      "mode": "enhanced",
+      "contextLabel": "neutral",
+      "domain": "general",
+      "hint": "",
+      "engineFamily": "indictrans2",
+      "modelId": "indictrans2-en-indic-int8",
+      "sourceText": "The string is damaged. Inspect it before continuing.",
+      "referenceText": null,
+      "outputText": "ചരടിന് കേടുപാടുകൾ സംഭവിച്ചിട്ടുണ്ട്. തുടരുന്നതിന് മുമ്പ് അത് പരിശോധിക്കുക.",
+      "coldLoad": false,
+      "loadMs": 0,
+      "inferenceMs": 846.6,
+      "totalMs": 846.6,
+      "warnings": [
+        "Ambiguous term \"string\" encountered under general context without sense hint; kept neutral."
+      ],
+      "disambiguations": [],
+      "semantic": {
+        "chrf": null,
+        "chrfPlusPlus": null,
+        "glossaryAccuracy": null,
+        "glossaryMatched": 0,
+        "glossaryApplicable": 0
+      },
+      "structural": {
+        "passed": true,
+        "placeholderPreservation": 100,
+        "numericIntegrity": 100,
+        "signedUnitPreservation": 100,
+        "negationConsistent": true,
+        "energyFlowConsistent": true,
+        "missingItems": [],
+        "integrityFailures": []
+      }
+    },
+    {
+      "direction": "en-ml",
+      "sampleId": "T05",
+      "mode": "enhanced",
+      "contextLabel": "context-on",
+      "domain": "general",
+      "engineFamily": "indictrans2",
+      "modelId": "indictrans2-en-indic-int8",
+      "sourceText": "If the delivery arrives after 4:30 PM, leave the sealed package with reception. Do not open it before the recipient confirms. The recipient will collect it the next morning.",
+      "referenceText": "ഡെലിവറി 4:30 PM കഴിഞ്ഞ് എത്തിയാൽ സീൽ ചെയ്ത പാക്കറ്റ് റിസപ്ഷനിൽ ഏൽപ്പിക്കുക. സ്വീകർത്താവ് സ്ഥിരീകരിക്കുന്നതിന് മുമ്പ് അത് തുറക്കരുത്. അടുത്ത ദിവസം രാവിലെ സ്വീകർത്താവ് അത് വാങ്ങും.",
+      "outputText": "4:30 PMന് ശേഷം ഡെലിവറി എത്തുകയാണെങ്കിൽ, സീൽ ചെയ്ത പാക്കേജ് സ്വീകരണത്തോടൊപ്പം ഉപേക്ഷിക്കുക. സ്വീകർത്താവ് സ്ഥിരീകരിക്കുന്നതിനുമുമ്പ് അത് തുറക്കരുത്. സ്വീകർത്താവ് പിറ്റേന്ന് രാവിലെ അത് ശേഖരിക്കും.",
+      "coldLoad": false,
+      "loadMs": 0,
+      "inferenceMs": 2181.7,
+      "totalMs": 2181.7,
+      "warnings": [],
+      "disambiguations": [],
+      "appliedTerms": [],
+      "segmentedFallback": false,
+      "semantic": {
+        "chrf": 60.36,
+        "chrfPlusPlus": 53.45,
+        "glossaryAccuracy": null,
+        "glossaryMatched": 0,
+        "glossaryApplicable": 0
+      },
+      "structural": {
+        "passed": true,
+        "placeholderPreservation": 100,
+        "numericIntegrity": 100,
+        "signedUnitPreservation": 100,
+        "negationConsistent": true,
+        "energyFlowConsistent": true,
+        "missingItems": [],
+        "integrityFailures": []
+      }
+    },
+    {
+      "direction": "ml-en",
+      "sampleId": "T01",
+      "mode": "baseline",
+      "contextLabel": "context-off",
+      "domain": "none",
+      "engineFamily": "indictrans2",
+      "modelId": "indictrans2-indic-en-int8",
+      "sourceText": "INV-03 ഇൻവെർട്ടറിന്റെ വൈദ്യുതി ഉൽപ്പാദനം ഇന്ന് 20% കുറഞ്ഞത് എന്തുകൊണ്ടാണ്? പ്രതീക്ഷിച്ചതിനേക്കാൾ 125.4 kWh കുറവാണ് പ്ലാന്റ് ഉൽപ്പാദിപ്പിച്ചത്. സോളാർ സ്ട്രിംഗിൽ തകരാറുണ്ടോ അല്ലെങ്കിൽ ഇൻവെർട്ടർ ഓഫ്‌ലൈനായിരുന്നോ എന്ന് പരിശോധിക്കുക.",
+      "referenceText": "Why did electricity generation from inverter INV-03 decrease by 20% today? The plant generated 125.4 kWh less than expected. Check whether the solar string is faulty or the inverter was offline.",
+      "outputText": "Why is the power output of the INV-03 inverter down 20 percent today? The plant produced 125.4 kWh less than expected. Check to see if the solar string is malfunctioning or if the inverter was offline.",
+      "coldLoad": true,
+      "loadMs": 7475.7,
+      "inferenceMs": 1591.2,
+      "totalMs": 9066.9,
+      "warnings": [
+        "Protected value \"20%\" missing from translated output.",
+        "Structural integrity check failed."
+      ],
+      "semantic": {
+        "chrf": 58.32,
+        "chrfPlusPlus": 57.54,
+        "glossaryAccuracy": 100,
+        "glossaryMatched": 3,
+        "glossaryApplicable": 3
+      },
+      "structural": {
+        "passed": false,
+        "placeholderPreservation": 100,
+        "numericIntegrity": 66.67,
+        "signedUnitPreservation": 50,
+        "negationConsistent": true,
+        "energyFlowConsistent": true,
+        "missingItems": [
+          "20%"
+        ],
+        "integrityFailures": [
+          "Missing values/IDs: 20%",
+          "Altered/missing signed units: 20%",
+          "Missing protectedTerms: 20%"
+        ]
+      }
+    },
+    {
+      "direction": "ml-en",
+      "sampleId": "T02",
+      "mode": "baseline",
+      "contextLabel": "context-off",
+      "domain": "none",
+      "engineFamily": "indictrans2",
+      "modelId": "indictrans2-indic-en-int8",
+      "sourceText": "ബാറ്ററിയുടെ SOC 85% ൽ നിന്ന് 20% ആയി കുറഞ്ഞു. ഗ്രിഡിലേക്ക് വൈദ്യുതി കയറ്റുമതി ചെയ്തപ്പോൾ മീറ്ററിൽ -2.5 kW രേഖപ്പെടുത്തി. അലാറം 039 ഇപ്പോഴും സജീവമാണ്. ഇൻസുലേഷൻ തകരാർ പരിഹരിക്കുന്നതുവരെ ഉപകരണം പുനരാരംഭിക്കരുത്.",
+      "referenceText": "Battery SOC fell from 85% to 20%. The meter showed -2.5 kW during grid export. Alarm 039 is still active. Do not restart the equipment until the insulation fault is resolved.",
+      "outputText": "The battery's SOC has dropped from 85 percent to 20 percent. When power was exported to the grid, it was recorded at -2.5 kW per meter. Alarm 039 is still active. Do not restart the device until the insulation fault is fixed.",
+      "coldLoad": false,
+      "loadMs": 0,
+      "inferenceMs": 1843.4,
+      "totalMs": 1843.5,
+      "warnings": [
+        "Protected value \"85%\" missing from translated output.",
+        "Protected value \"20%\" missing from translated output.",
+        "Structural integrity check failed."
+      ],
+      "semantic": {
+        "chrf": 57.9,
+        "chrfPlusPlus": 57.02,
+        "glossaryAccuracy": 100,
+        "glossaryMatched": 3,
+        "glossaryApplicable": 3
+      },
+      "structural": {
+        "passed": false,
+        "placeholderPreservation": 100,
+        "numericIntegrity": 60,
+        "signedUnitPreservation": 33.33,
+        "negationConsistent": true,
+        "energyFlowConsistent": true,
+        "missingItems": [
+          "85%",
+          "20%"
+        ],
+        "integrityFailures": [
+          "Missing values/IDs: 85%, 20%",
+          "Altered/missing signed units: 85%, 20%",
+          "Missing protectedTerms: 85%, 20%"
+        ]
+      }
+    },
+    {
+      "direction": "ml-en",
+      "sampleId": "T03",
+      "mode": "baseline",
+      "contextLabel": "context-off",
+      "domain": "none",
+      "engineFamily": "indictrans2",
+      "modelId": "indictrans2-indic-en-int8",
+      "sourceText": "സേവന നിരക്ക് INR 12500 ആണ്. 7.5% കിഴിവ് സേവനങ്ങളുടെ ഉപമൊത്ത തുകയ്ക്ക് ബാധകമാക്കുക, നികുതി തുകയ്ക്കല്ല. ക്വട്ടേഷൻ 31 January 2027 വരെ സാധുവാണ്. സമ്മതിച്ച സേവന ഇടവേള മാറ്റരുത്.",
+      "referenceText": "The service charge is INR 12500. Apply the 7.5% discount to the service subtotal, not to the tax amount. The quotation is valid until 31 January 2027. Do not change the agreed service frequency.",
+      "outputText": "The service rate is INR 12500. Apply the 7.5% discount to the sub-all amount of services, not the tax amount. The quotation is valid until 31 January 2027. Do not change the agreed service interval.",
+      "coldLoad": false,
+      "loadMs": 0,
+      "inferenceMs": 1478.8,
+      "totalMs": 1478.8,
+      "warnings": [],
+      "semantic": {
+        "chrf": 81.74,
+        "chrfPlusPlus": 81.46,
+        "glossaryAccuracy": null,
+        "glossaryMatched": 0,
+        "glossaryApplicable": 0
+      },
+      "structural": {
+        "passed": true,
+        "placeholderPreservation": 100,
+        "numericIntegrity": 100,
+        "signedUnitPreservation": 100,
+        "negationConsistent": true,
+        "energyFlowConsistent": true,
+        "missingItems": [],
+        "integrityFailures": []
+      }
+    },
+    {
+      "direction": "ml-en",
+      "sampleId": "T04",
+      "mode": "baseline",
+      "contextLabel": "context-off",
+      "domain": "none",
+      "engineFamily": "indictrans2",
+      "modelId": "indictrans2-indic-en-int8",
+      "sourceText": "സോളാർ സ്ട്രിംഗിൽ കേടുപാടുണ്ട്. തുടരുന്നതിന് മുമ്പ് അത് പരിശോധിക്കുക.",
+      "referenceText": "The string is damaged. Inspect it before continuing.",
+      "outputText": "The solar string is damaged. Check it before continuing.",
+      "coldLoad": false,
+      "loadMs": 0,
+      "inferenceMs": 429.1,
+      "totalMs": 429.2,
+      "warnings": [],
+      "semantic": {
+        "chrf": 74.24,
+        "chrfPlusPlus": 73.3,
+        "glossaryAccuracy": null,
+        "glossaryMatched": 0,
+        "glossaryApplicable": 0
+      },
+      "structural": {
+        "passed": true,
+        "placeholderPreservation": 100,
+        "numericIntegrity": 100,
+        "signedUnitPreservation": 100,
+        "negationConsistent": true,
+        "energyFlowConsistent": true,
+        "missingItems": [],
+        "integrityFailures": []
+      }
+    },
+    {
+      "direction": "ml-en",
+      "sampleId": "T05",
+      "mode": "baseline",
+      "contextLabel": "context-off",
+      "domain": "none",
+      "engineFamily": "indictrans2",
+      "modelId": "indictrans2-indic-en-int8",
+      "sourceText": "ഡെലിവറി 4:30 PM കഴിഞ്ഞ് എത്തിയാൽ സീൽ ചെയ്ത പാക്കറ്റ് റിസപ്ഷനിൽ ഏൽപ്പിക്കുക. സ്വീകർത്താവ് സ്ഥിരീകരിക്കുന്നതിന് മുമ്പ് അത് തുറക്കരുത്. അടുത്ത ദിവസം രാവിലെ സ്വീകർത്താവ് അത് വാങ്ങും.",
+      "referenceText": "If the delivery arrives after 4:30 PM, leave the sealed package with reception. Do not open it before the recipient confirms. The recipient will collect it the next morning.",
+      "outputText": "If delivery arrives after 4: 30 p.m., hand the sealed packet over to the reception. Don't open it before the recipient confirms it. The recipient will purchase it the next morning.",
+      "coldLoad": false,
+      "loadMs": 0,
+      "inferenceMs": 1591,
+      "totalMs": 1591.3,
+      "warnings": [
+        "Protected value \"4:30 PM\" missing from translated output.",
+        "Structural integrity check failed."
+      ],
+      "semantic": {
+        "chrf": 74.09,
+        "chrfPlusPlus": 71.3,
+        "glossaryAccuracy": null,
+        "glossaryMatched": 0,
+        "glossaryApplicable": 0
+      },
+      "structural": {
+        "passed": false,
+        "placeholderPreservation": 100,
+        "numericIntegrity": 0,
+        "signedUnitPreservation": 100,
+        "negationConsistent": true,
+        "energyFlowConsistent": true,
+        "missingItems": [
+          "4:30 PM"
+        ],
+        "integrityFailures": [
+          "Missing values/IDs: 4:30 PM",
+          "Missing protectedTerms: 4:30 PM"
+        ]
+      }
+    },
+    {
+      "direction": "ml-en",
+      "sampleId": "T01",
+      "mode": "enhanced",
+      "contextLabel": "context-on",
+      "domain": "solar",
+      "engineFamily": "indictrans2",
+      "modelId": "indictrans2-indic-en-int8",
+      "sourceText": "INV-03 ഇൻവെർട്ടറിന്റെ വൈദ്യുതി ഉൽപ്പാദനം ഇന്ന് 20% കുറഞ്ഞത് എന്തുകൊണ്ടാണ്? പ്രതീക്ഷിച്ചതിനേക്കാൾ 125.4 kWh കുറവാണ് പ്ലാന്റ് ഉൽപ്പാദിപ്പിച്ചത്. സോളാർ സ്ട്രിംഗിൽ തകരാറുണ്ടോ അല്ലെങ്കിൽ ഇൻവെർട്ടർ ഓഫ്‌ലൈനായിരുന്നോ എന്ന് പരിശോധിക്കുക.",
+      "referenceText": "Why did electricity generation from inverter INV-03 decrease by 20% today? The plant generated 125.4 kWh less than expected. Check whether the solar string is faulty or the inverter was offline.",
+      "outputText": "Why is the power output of the INV-03 inverter 20% less today? The plant produced 125.4 kWh fewer than expected. Check to see if the solar string is malfunctioning or if the inverter was offline.",
+      "coldLoad": true,
+      "loadMs": 6519.5,
+      "inferenceMs": 1586.4,
+      "totalMs": 8105.9,
+      "warnings": [],
+      "disambiguations": [],
+      "appliedTerms": [],
+      "segmentedFallback": false,
+      "semantic": {
+        "chrf": 56.59,
+        "chrfPlusPlus": 55.92,
+        "glossaryAccuracy": 100,
+        "glossaryMatched": 3,
+        "glossaryApplicable": 3
+      },
+      "structural": {
+        "passed": true,
+        "placeholderPreservation": 100,
+        "numericIntegrity": 100,
+        "signedUnitPreservation": 100,
+        "negationConsistent": true,
+        "energyFlowConsistent": true,
+        "missingItems": [],
+        "integrityFailures": []
+      }
+    },
+    {
+      "direction": "ml-en",
+      "sampleId": "T02",
+      "mode": "enhanced",
+      "contextLabel": "context-on",
+      "domain": "battery_management",
+      "engineFamily": "indictrans2",
+      "modelId": "indictrans2-indic-en-int8",
+      "sourceText": "ബാറ്ററിയുടെ SOC 85% ൽ നിന്ന് 20% ആയി കുറഞ്ഞു. ഗ്രിഡിലേക്ക് വൈദ്യുതി കയറ്റുമതി ചെയ്തപ്പോൾ മീറ്ററിൽ -2.5 kW രേഖപ്പെടുത്തി. അലാറം 039 ഇപ്പോഴും സജീവമാണ്. ഇൻസുലേഷൻ തകരാർ പരിഹരിക്കുന്നതുവരെ ഉപകരണം പുനരാരംഭിക്കരുത്.",
+      "referenceText": "Battery SOC fell from 85% to 20%. The meter showed -2.5 kW during grid export. Alarm 039 is still active. Do not restart the equipment until the insulation fault is resolved.",
+      "outputText": "The battery's SOC has been reduced from 85% to 20%. When electricity was exported to the grid, it was recorded at -2.5 kW in metres. Alarm 039 is still active. Do not restart the device until the insulation fault is fixed.",
+      "coldLoad": false,
+      "loadMs": 0,
+      "inferenceMs": 1837.1,
+      "totalMs": 1846.4,
+      "warnings": [],
+      "disambiguations": [],
+      "appliedTerms": [],
+      "segmentedFallback": false,
+      "semantic": {
+        "chrf": 61.08,
+        "chrfPlusPlus": 60.98,
+        "glossaryAccuracy": 100,
+        "glossaryMatched": 3,
+        "glossaryApplicable": 3
+      },
+      "structural": {
+        "passed": true,
+        "placeholderPreservation": 100,
+        "numericIntegrity": 100,
+        "signedUnitPreservation": 100,
+        "negationConsistent": true,
+        "energyFlowConsistent": true,
+        "missingItems": [],
+        "integrityFailures": []
+      }
+    },
+    {
+      "direction": "ml-en",
+      "sampleId": "T03",
+      "mode": "enhanced",
+      "contextLabel": "context-on",
+      "domain": "billing",
+      "engineFamily": "indictrans2",
+      "modelId": "indictrans2-indic-en-int8",
+      "sourceText": "സേവന നിരക്ക് INR 12500 ആണ്. 7.5% കിഴിവ് സേവനങ്ങളുടെ ഉപമൊത്ത തുകയ്ക്ക് ബാധകമാക്കുക, നികുതി തുകയ്ക്കല്ല. ക്വട്ടേഷൻ 31 January 2027 വരെ സാധുവാണ്. സമ്മതിച്ച സേവന ഇടവേള മാറ്റരുത്.",
+      "referenceText": "The service charge is INR 12500. Apply the 7.5% discount to the service subtotal, not to the tax amount. The quotation is valid until 31 January 2027. Do not change the agreed service frequency.",
+      "outputText": "The service rate is INR 12500. 7.5% Apply the deduction to the sub-all amount of services, not the tax amount. The quotation is valid up to 31 January 2027. Do not change the agreed service interval.",
+      "coldLoad": false,
+      "loadMs": 0,
+      "inferenceMs": 1464.2,
+      "totalMs": 1464.4,
+      "warnings": [],
+      "disambiguations": [],
+      "appliedTerms": [],
+      "segmentedFallback": false,
+      "semantic": {
+        "chrf": 70.25,
+        "chrfPlusPlus": 70.19,
+        "glossaryAccuracy": null,
+        "glossaryMatched": 0,
+        "glossaryApplicable": 0
+      },
+      "structural": {
+        "passed": true,
+        "placeholderPreservation": 100,
+        "numericIntegrity": 100,
+        "signedUnitPreservation": 100,
+        "negationConsistent": true,
+        "energyFlowConsistent": true,
+        "missingItems": [],
+        "integrityFailures": []
+      }
+    },
+    {
+      "direction": "ml-en",
+      "sampleId": "T04",
+      "mode": "enhanced",
+      "contextLabel": "context-on",
+      "domain": "solar",
+      "engineFamily": "indictrans2",
+      "modelId": "indictrans2-indic-en-int8",
+      "sourceText": "സോളാർ സ്ട്രിംഗിൽ കേടുപാടുണ്ട്. തുടരുന്നതിന് മുമ്പ് അത് പരിശോധിക്കുക.",
+      "referenceText": "The string is damaged. Inspect it before continuing.",
+      "outputText": "The solar string is damaged. Check it before continuing.",
+      "coldLoad": false,
+      "loadMs": 0,
+      "inferenceMs": 446.1,
+      "totalMs": 446.2,
+      "warnings": [],
+      "disambiguations": [],
+      "appliedTerms": [],
+      "segmentedFallback": false,
+      "semantic": {
+        "chrf": 74.24,
+        "chrfPlusPlus": 73.3,
+        "glossaryAccuracy": null,
+        "glossaryMatched": 0,
+        "glossaryApplicable": 0
+      },
+      "structural": {
+        "passed": true,
+        "placeholderPreservation": 100,
+        "numericIntegrity": 100,
+        "signedUnitPreservation": 100,
+        "negationConsistent": true,
+        "energyFlowConsistent": true,
+        "missingItems": [],
+        "integrityFailures": []
+      }
+    },
+    {
+      "direction": "ml-en",
+      "sampleId": "T05",
+      "mode": "enhanced",
+      "contextLabel": "context-on",
+      "domain": "general",
+      "engineFamily": "indictrans2",
+      "modelId": "indictrans2-indic-en-int8",
+      "sourceText": "ഡെലിവറി 4:30 PM കഴിഞ്ഞ് എത്തിയാൽ സീൽ ചെയ്ത പാക്കറ്റ് റിസപ്ഷനിൽ ഏൽപ്പിക്കുക. സ്വീകർത്താവ് സ്ഥിരീകരിക്കുന്നതിന് മുമ്പ് അത് തുറക്കരുത്. അടുത്ത ദിവസം രാവിലെ സ്വീകർത്താവ് അത് വാങ്ങും.",
+      "referenceText": "If the delivery arrives after 4:30 PM, leave the sealed package with reception. Do not open it before the recipient confirms. The recipient will collect it the next morning.",
+      "outputText": "If you arrive after delivery 4:30 PM, hand the sealed packet over to the reception. Don't open it before the recipient confirms it. The recipient will purchase it the next morning.",
+      "coldLoad": false,
+      "loadMs": 0,
+      "inferenceMs": 1204,
+      "totalMs": 1204.1,
+      "warnings": [],
+      "disambiguations": [],
+      "appliedTerms": [],
+      "segmentedFallback": false,
+      "semantic": {
+        "chrf": 70.33,
+        "chrfPlusPlus": 67.64,
+        "glossaryAccuracy": null,
+        "glossaryMatched": 0,
+        "glossaryApplicable": 0
+      },
+      "structural": {
+        "passed": true,
+        "placeholderPreservation": 100,
+        "numericIntegrity": 100,
+        "signedUnitPreservation": 100,
+        "negationConsistent": true,
+        "energyFlowConsistent": true,
+        "missingItems": [],
+        "integrityFailures": []
+      }
+    },
+    {
+      "direction": "en-hi",
+      "sampleId": "T01",
+      "mode": "baseline",
+      "contextLabel": "context-off",
+      "domain": "none",
+      "engineFamily": "indictrans2",
+      "modelId": "indictrans2-en-indic-int8",
+      "sourceText": "Why did electricity generation from inverter INV-03 decrease by 20% today? The plant generated 125.4 kWh less than expected. Check whether the solar string is faulty or the inverter was offline.",
+      "referenceText": "इन्वर्टर INV-03 से आज बिजली का उत्पादन 20% क्यों घटा? संयंत्र ने अपेक्षा से 125.4 kWh कम ऊर्जा उत्पन्न की। जाँचें कि सोलर स्ट्रिंग में खराबी थी या इन्वर्टर ऑफलाइन था।",
+      "outputText": "इन्वर्टर आई. एन. वी.-03 से बिजली उत्पादन में आज 20 प्रतिशत की कमी क्यों आई? संयंत्र ने उम्मीद से 125.4 किलोवाट घंटे कम उत्पादन किया। जाँच करें कि क्या सौर तार दोषपूर्ण है या इन्वर्टर ऑफ़लाइन था।",
+      "coldLoad": true,
+      "loadMs": 9179.2,
+      "inferenceMs": 2486,
+      "totalMs": 11665.2,
+      "warnings": [
+        "Protected value \"INV-03\" missing from translated output.",
+        "Protected value \"20%\" missing from translated output.",
+        "Protected value \"125.4 kWh\" missing from translated output.",
+        "Structural integrity check failed.",
+        "Check the value and unit for 125.4kWh.",
+        "Threshold comparison (\"below/less than\") unverified in translated output."
+      ],
+      "semantic": {
+        "chrf": 42.14,
+        "chrfPlusPlus": 39.89,
+        "glossaryAccuracy": 33.33,
+        "glossaryMatched": 1,
+        "glossaryApplicable": 3
+      },
+      "structural": {
+        "passed": false,
+        "placeholderPreservation": 100,
+        "numericIntegrity": 0,
+        "signedUnitPreservation": 0,
+        "negationConsistent": true,
+        "energyFlowConsistent": true,
+        "missingItems": [
+          "INV-03",
+          "20%",
+          "125.4 kWh"
+        ],
+        "integrityFailures": [
+          "Missing values/IDs: INV-03, 20%, 125.4 kWh",
+          "Altered/missing signed units: 20%, 125.4 kWh",
+          "Missing protectedTerms: INV-03, 20%, 125.4 kWh"
+        ]
+      }
+    },
+    {
+      "direction": "en-hi",
+      "sampleId": "T02",
+      "mode": "baseline",
+      "contextLabel": "context-off",
+      "domain": "none",
+      "engineFamily": "indictrans2",
+      "modelId": "indictrans2-en-indic-int8",
+      "sourceText": "Battery SOC fell from 85% to 20%. The meter showed -2.5 kW during grid export. Alarm 039 is still active. Do not restart the equipment until the insulation fault is resolved.",
+      "referenceText": "बैटरी का SOC 85% से घटकर 20% हो गया। ग्रिड में बिजली निर्यात करते समय मीटर ने -2.5 kW दिखाया। अलार्म 039 अभी भी सक्रिय है। इंसुलेशन की खराबी दूर होने तक उपकरण को दोबारा चालू न करें।",
+      "outputText": "बैटरी एसओसी 85 प्रतिशत से गिरकर 20 प्रतिशत हो गई। ग्रिड निर्यात के दौरान मीटर-2.5 किलोवाट दिखा। अलार्म 039 अभी भी सक्रिय है। जब तक इन्सुलेशन फॉल्ट का समाधान नहीं हो जाता, तब तक उपकरण को फिर से शुरू न करें।",
+      "coldLoad": false,
+      "loadMs": 0,
+      "inferenceMs": 2570.8,
+      "totalMs": 2570.9,
+      "warnings": [
+        "Protected value \"85%\" missing from translated output.",
+        "Protected value \"20%\" missing from translated output.",
+        "Protected value \"-2.5 kW\" missing from translated output.",
+        "Structural integrity check failed."
+      ],
+      "semantic": {
+        "chrf": 43.58,
+        "chrfPlusPlus": 40.96,
+        "glossaryAccuracy": 0,
+        "glossaryMatched": 0,
+        "glossaryApplicable": 4
+      },
+      "structural": {
+        "passed": false,
+        "placeholderPreservation": 100,
+        "numericIntegrity": 20,
+        "signedUnitPreservation": 0,
+        "negationConsistent": true,
+        "energyFlowConsistent": true,
+        "missingItems": [
+          "SOC",
+          "85%",
+          "20%",
+          "-2.5 kW"
+        ],
+        "integrityFailures": [
+          "Missing values/IDs: SOC, 85%, 20%, -2.5 kW",
+          "Altered/missing signed units: 85%, 20%, -2.5 kW",
+          "Missing protectedTerms: SOC, 85%, 20%, -2.5 kW"
+        ]
+      }
+    },
+    {
+      "direction": "en-hi",
+      "sampleId": "T03",
+      "mode": "baseline",
+      "contextLabel": "context-off",
+      "domain": "none",
+      "engineFamily": "indictrans2",
+      "modelId": "indictrans2-en-indic-int8",
+      "sourceText": "The service charge is INR 12500. Apply the 7.5% discount to the service subtotal, not to the tax amount. The quotation is valid until 31 January 2027. Do not change the agreed service frequency.",
+      "referenceText": "सेवा शुल्क INR 12500 है। 7.5% की छूट सेवा के उप-योग पर लागू करें, कर की राशि पर नहीं। कोटेशन 31 January 2027 तक मान्य है। तय की गई सेवा आवृत्ति न बदलें।",
+      "outputText": "सेवा शुल्क 12500 रुपये है। सेवा उप-राशि पर 7.5 प्रतिशत की छूट लागू करें, न कि कर राशि पर। उद्धरण 31 जनवरी 2027 तक वैध है। सहमत सेवा आवृत्ति को न बदलें।",
+      "coldLoad": false,
+      "loadMs": 0,
+      "inferenceMs": 2001.6,
+      "totalMs": 2001.7,
+      "warnings": [
+        "Protected value \"INR 12500\" missing from translated output.",
+        "Protected value \"7.5%\" missing from translated output.",
+        "Protected value \"31 January 2027\" missing from translated output.",
+        "Structural integrity check failed."
+      ],
+      "semantic": {
+        "chrf": 40.41,
+        "chrfPlusPlus": 41.11,
+        "glossaryAccuracy": null,
+        "glossaryMatched": 0,
+        "glossaryApplicable": 0
+      },
+      "structural": {
+        "passed": false,
+        "placeholderPreservation": 100,
+        "numericIntegrity": 0,
+        "signedUnitPreservation": 0,
+        "negationConsistent": true,
+        "energyFlowConsistent": true,
+        "missingItems": [
+          "INR 12500",
+          "7.5%",
+          "31 January 2027"
+        ],
+        "integrityFailures": [
+          "Missing values/IDs: INR 12500, 7.5%, 31 January 2027",
+          "Altered/missing signed units: 7.5%",
+          "Missing protectedTerms: 7.5%, INR 12500, 31 January 2027"
+        ]
+      }
+    },
+    {
+      "direction": "en-hi",
+      "sampleId": "T04",
+      "mode": "baseline",
+      "contextLabel": "context-off",
+      "domain": "none",
+      "engineFamily": "indictrans2",
+      "modelId": "indictrans2-en-indic-int8",
+      "sourceText": "The string is damaged. Inspect it before continuing.",
+      "referenceText": "सोलर स्ट्रिंग क्षतिग्रस्त है। आगे बढ़ने से पहले उसकी जाँच करें।",
+      "outputText": "तार क्षतिग्रस्त हो गया है। आगे बढ़ने से पहले इसका निरीक्षण करें।",
+      "coldLoad": false,
+      "loadMs": 0,
+      "inferenceMs": 653.7,
+      "totalMs": 653.8,
+      "warnings": [],
+      "semantic": {
+        "chrf": 55.34,
+        "chrfPlusPlus": 54.22,
+        "glossaryAccuracy": null,
+        "glossaryMatched": 0,
+        "glossaryApplicable": 0
+      },
+      "structural": {
+        "passed": true,
+        "placeholderPreservation": 100,
+        "numericIntegrity": 100,
+        "signedUnitPreservation": 100,
+        "negationConsistent": true,
+        "energyFlowConsistent": true,
+        "missingItems": [],
+        "integrityFailures": []
+      }
+    },
+    {
+      "direction": "en-hi",
+      "sampleId": "T05",
+      "mode": "baseline",
+      "contextLabel": "context-off",
+      "domain": "none",
+      "engineFamily": "indictrans2",
+      "modelId": "indictrans2-en-indic-int8",
+      "sourceText": "If the delivery arrives after 4:30 PM, leave the sealed package with reception. Do not open it before the recipient confirms. The recipient will collect it the next morning.",
+      "referenceText": "यदि डिलीवरी 4:30 PM के बाद पहुँचे, तो सीलबंद पैकेट रिसेप्शन पर छोड़ दें। प्राप्तकर्ता की पुष्टि से पहले उसे न खोलें। प्राप्तकर्ता अगली सुबह उसे ले जाएगा।",
+      "outputText": "यदि डिलीवरी शाम 4:30 बजे के बाद आती है, तो सीलबंद पैकेज को स्वागत के साथ छोड़ दें। प्राप्तकर्ता की पुष्टि होने से पहले इसे न खोलें। प्राप्तकर्ता अगली सुबह इसे एकत्र करेगा।",
+      "coldLoad": false,
+      "loadMs": 0,
+      "inferenceMs": 1993.4,
+      "totalMs": 1993.4,
+      "warnings": [
+        "Protected value \"4:30 PM\" missing from translated output.",
+        "Structural integrity check failed."
+      ],
+      "semantic": {
+        "chrf": 64.46,
+        "chrfPlusPlus": 62.28,
+        "glossaryAccuracy": null,
+        "glossaryMatched": 0,
+        "glossaryApplicable": 0
+      },
+      "structural": {
+        "passed": false,
+        "placeholderPreservation": 100,
+        "numericIntegrity": 0,
+        "signedUnitPreservation": 100,
+        "negationConsistent": true,
+        "energyFlowConsistent": true,
+        "missingItems": [
+          "4:30 PM"
+        ],
+        "integrityFailures": [
+          "Missing values/IDs: 4:30 PM",
+          "Missing protectedTerms: 4:30 PM"
+        ]
+      }
+    },
+    {
+      "direction": "en-hi",
+      "sampleId": "T01",
+      "mode": "enhanced",
+      "contextLabel": "context-on",
+      "domain": "solar",
+      "engineFamily": "indictrans2",
+      "modelId": "indictrans2-en-indic-int8",
+      "sourceText": "Why did electricity generation from inverter INV-03 decrease by 20% today? The plant generated 125.4 kWh less than expected. Check whether the solar string is faulty or the inverter was offline.",
+      "referenceText": "इन्वर्टर INV-03 से आज बिजली का उत्पादन 20% क्यों घटा? संयंत्र ने अपेक्षा से 125.4 kWh कम ऊर्जा उत्पन्न की। जाँचें कि सोलर स्ट्रिंग में खराबी थी या इन्वर्टर ऑफलाइन था।",
+      "outputText": "इन्वर्टर INV-03 से बिजली उत्पादन में आज 20% की कमी क्यों आई? सौर ऊर्जा संयंत्र ने उम्मीद से 125.4 kWh कम उत्पादन किया। जाँच करें कि क्या सौर तार दोषपूर्ण है या इन्वर्टर ऑफ़लाइन था।",
+      "coldLoad": true,
+      "loadMs": 9198.6,
+      "inferenceMs": 2028.9,
+      "totalMs": 11227.5,
+      "warnings": [
+        "Technical glossary term(s) unverified in output: solar string."
+      ],
+      "disambiguations": [
+        {
+          "term": "plant",
+          "domain": "solar",
+          "hint": "",
+          "sense": "power generation installation",
+          "rewrittenTo": "solar power plant"
+        }
+      ],
+      "appliedTerms": [],
+      "segmentedFallback": false,
+      "semantic": {
+        "chrf": 50.9,
+        "chrfPlusPlus": 49.7,
+        "glossaryAccuracy": 66.67,
+        "glossaryMatched": 2,
+        "glossaryApplicable": 3
+      },
+      "structural": {
+        "passed": true,
+        "placeholderPreservation": 100,
+        "numericIntegrity": 100,
+        "signedUnitPreservation": 100,
+        "negationConsistent": true,
+        "energyFlowConsistent": true,
+        "missingItems": [],
+        "integrityFailures": []
+      }
+    },
+    {
+      "direction": "en-hi",
+      "sampleId": "T02",
+      "mode": "enhanced",
+      "contextLabel": "context-on",
+      "domain": "battery_management",
+      "engineFamily": "indictrans2",
+      "modelId": "indictrans2-en-indic-int8",
+      "sourceText": "Battery SOC fell from 85% to 20%. The meter showed -2.5 kW during grid export. Alarm 039 is still active. Do not restart the equipment until the insulation fault is resolved.",
+      "referenceText": "बैटरी का SOC 85% से घटकर 20% हो गया। ग्रिड में बिजली निर्यात करते समय मीटर ने -2.5 kW दिखाया। अलार्म 039 अभी भी सक्रिय है। इंसुलेशन की खराबी दूर होने तक उपकरण को दोबारा चालू न करें।",
+      "outputText": "बैटरी SOC 85% से गिरकर 20% हो गई। ग्रिड निर्यात के दौरान मीटर -2.5 kW दिखा। अलार्म 039 अभी भी सक्रिय है। जब तक इन्सुलेशन फॉल्ट का समाधान नहीं हो जाता, तब तक उपकरण को फिर से शुरू न करें।",
+      "coldLoad": false,
+      "loadMs": 0,
+      "inferenceMs": 2208.5,
+      "totalMs": 2208.6,
+      "warnings": [
+        "Technical glossary term(s) unverified in output: grid export.",
+        "Technical glossary term(s) unverified in output: insulation fault."
+      ],
+      "disambiguations": [],
+      "appliedTerms": [],
+      "segmentedFallback": false,
+      "semantic": {
+        "chrf": 52.28,
+        "chrfPlusPlus": 51.06,
+        "glossaryAccuracy": 50,
+        "glossaryMatched": 2,
+        "glossaryApplicable": 4
+      },
+      "structural": {
+        "passed": true,
+        "placeholderPreservation": 100,
+        "numericIntegrity": 100,
+        "signedUnitPreservation": 100,
+        "negationConsistent": true,
+        "energyFlowConsistent": true,
+        "missingItems": [],
+        "integrityFailures": []
+      }
+    },
+    {
+      "direction": "en-hi",
+      "sampleId": "T03",
+      "mode": "enhanced",
+      "contextLabel": "context-on",
+      "domain": "billing",
+      "engineFamily": "indictrans2",
+      "modelId": "indictrans2-en-indic-int8",
+      "sourceText": "The service charge is INR 12500. Apply the 7.5% discount to the service subtotal, not to the tax amount. The quotation is valid until 31 January 2027. Do not change the agreed service frequency.",
+      "referenceText": "सेवा शुल्क INR 12500 है। 7.5% की छूट सेवा के उप-योग पर लागू करें, कर की राशि पर नहीं। कोटेशन 31 January 2027 तक मान्य है। तय की गई सेवा आवृत्ति न बदलें।",
+      "outputText": "सेवा शुल्क INR 12500 है। सेवा उप-कुल पर 7.5% की छूट लागू करें, न कि कर राशि पर। उद्धरण 31 January 2027 तक वैध है। सहमत सेवा आवृत्ति को न बदलें।",
+      "coldLoad": false,
+      "loadMs": 0,
+      "inferenceMs": 1760.2,
+      "totalMs": 1760.3,
+      "warnings": [],
+      "disambiguations": [],
+      "appliedTerms": [],
+      "segmentedFallback": false,
+      "semantic": {
+        "chrf": 56.61,
+        "chrfPlusPlus": 57.13,
+        "glossaryAccuracy": null,
+        "glossaryMatched": 0,
+        "glossaryApplicable": 0
+      },
+      "structural": {
+        "passed": true,
+        "placeholderPreservation": 100,
+        "numericIntegrity": 100,
+        "signedUnitPreservation": 100,
+        "negationConsistent": true,
+        "energyFlowConsistent": true,
+        "missingItems": [],
+        "integrityFailures": []
+      }
+    },
+    {
+      "direction": "en-hi",
+      "sampleId": "T04",
+      "mode": "enhanced",
+      "contextLabel": "solar",
+      "domain": "solar",
+      "engineFamily": "indictrans2",
+      "modelId": "indictrans2-en-indic-int8",
+      "sourceText": "The string is damaged. Inspect it before continuing.",
+      "referenceText": "सोलर स्ट्रिंग क्षतिग्रस्त है। आगे बढ़ने से पहले उसकी जाँच करें।",
+      "outputText": "पी. वी. मॉड्यूल स्ट्रिंग क्षतिग्रस्त हो गई है। आगे बढ़ने से पहले इसका निरीक्षण करें।",
+      "coldLoad": false,
+      "loadMs": 0,
+      "inferenceMs": 1027.2,
+      "totalMs": 1027.3,
+      "warnings": [],
+      "disambiguations": [
+        {
+          "term": "string",
+          "domain": "solar",
+          "hint": "photovoltaic equipment",
+          "sense": "series-connected PV modules",
+          "rewrittenTo": "PV module string"
+        }
+      ],
+      "appliedTerms": [],
+      "segmentedFallback": false,
+      "semantic": {
+        "chrf": 65.84,
+        "chrfPlusPlus": 63.64,
+        "glossaryAccuracy": null,
+        "glossaryMatched": 0,
+        "glossaryApplicable": 0
+      },
+      "structural": {
+        "passed": true,
+        "placeholderPreservation": 100,
+        "numericIntegrity": 100,
+        "signedUnitPreservation": 100,
+        "negationConsistent": true,
+        "energyFlowConsistent": true,
+        "missingItems": [],
+        "integrityFailures": []
+      }
+    },
+    {
+      "direction": "en-hi",
+      "sampleId": "T04",
+      "mode": "enhanced",
+      "contextLabel": "sewing",
+      "domain": "general",
+      "hint": "sewing instructions",
+      "engineFamily": "indictrans2",
+      "modelId": "indictrans2-en-indic-int8",
+      "sourceText": "The string is damaged. Inspect it before continuing.",
+      "referenceText": null,
+      "outputText": "धागे की डोर क्षतिग्रस्त हो गई है। आगे बढ़ने से पहले इसका निरीक्षण करें।",
+      "coldLoad": false,
+      "loadMs": 0,
+      "inferenceMs": 772.9,
+      "totalMs": 773,
+      "warnings": [],
+      "disambiguations": [
+        {
+          "term": "string",
+          "domain": "general",
+          "hint": "sewing instructions",
+          "sense": "thread or cord",
+          "rewrittenTo": "thread cord"
+        }
+      ],
+      "semantic": {
+        "chrf": null,
+        "chrfPlusPlus": null,
+        "glossaryAccuracy": null,
+        "glossaryMatched": 0,
+        "glossaryApplicable": 0
+      },
+      "structural": {
+        "passed": true,
+        "placeholderPreservation": 100,
+        "numericIntegrity": 100,
+        "signedUnitPreservation": 100,
+        "negationConsistent": true,
+        "energyFlowConsistent": true,
+        "missingItems": [],
+        "integrityFailures": []
+      }
+    },
+    {
+      "direction": "en-hi",
+      "sampleId": "T04",
+      "mode": "enhanced",
+      "contextLabel": "neutral",
+      "domain": "general",
+      "hint": "",
+      "engineFamily": "indictrans2",
+      "modelId": "indictrans2-en-indic-int8",
+      "sourceText": "The string is damaged. Inspect it before continuing.",
+      "referenceText": null,
+      "outputText": "तार क्षतिग्रस्त हो गया है। आगे बढ़ने से पहले इसका निरीक्षण करें।",
+      "coldLoad": false,
+      "loadMs": 0,
+      "inferenceMs": 676.7,
+      "totalMs": 676.8,
+      "warnings": [
+        "Ambiguous term \"string\" encountered under general context without sense hint; kept neutral."
+      ],
+      "disambiguations": [],
+      "semantic": {
+        "chrf": null,
+        "chrfPlusPlus": null,
+        "glossaryAccuracy": null,
+        "glossaryMatched": 0,
+        "glossaryApplicable": 0
+      },
+      "structural": {
+        "passed": true,
+        "placeholderPreservation": 100,
+        "numericIntegrity": 100,
+        "signedUnitPreservation": 100,
+        "negationConsistent": true,
+        "energyFlowConsistent": true,
+        "missingItems": [],
+        "integrityFailures": []
+      }
+    },
+    {
+      "direction": "en-hi",
+      "sampleId": "T05",
+      "mode": "enhanced",
+      "contextLabel": "context-on",
+      "domain": "general",
+      "engineFamily": "indictrans2",
+      "modelId": "indictrans2-en-indic-int8",
+      "sourceText": "If the delivery arrives after 4:30 PM, leave the sealed package with reception. Do not open it before the recipient confirms. The recipient will collect it the next morning.",
+      "referenceText": "यदि डिलीवरी 4:30 PM के बाद पहुँचे, तो सीलबंद पैकेट रिसेप्शन पर छोड़ दें। प्राप्तकर्ता की पुष्टि से पहले उसे न खोलें। प्राप्तकर्ता अगली सुबह उसे ले जाएगा।",
+      "outputText": "यदि डिलीवरी 4:30 PM के बाद आती है, तो मुहरबंद पैकेज को स्वागत के साथ छोड़ दें। प्राप्तकर्ता की पुष्टि होने से पहले इसे न खोलें। प्राप्तकर्ता अगली सुबह इसे एकत्र करेगा।",
+      "coldLoad": false,
+      "loadMs": 0,
+      "inferenceMs": 1760.6,
+      "totalMs": 1760.7,
+      "warnings": [],
+      "disambiguations": [],
+      "appliedTerms": [],
+      "segmentedFallback": false,
+      "semantic": {
+        "chrf": 66.65,
+        "chrfPlusPlus": 64.88,
+        "glossaryAccuracy": null,
+        "glossaryMatched": 0,
+        "glossaryApplicable": 0
+      },
+      "structural": {
+        "passed": true,
+        "placeholderPreservation": 100,
+        "numericIntegrity": 100,
+        "signedUnitPreservation": 100,
+        "negationConsistent": true,
+        "energyFlowConsistent": true,
+        "missingItems": [],
+        "integrityFailures": []
+      }
+    },
+    {
+      "direction": "hi-en",
+      "sampleId": "T01",
+      "mode": "baseline",
+      "contextLabel": "context-off",
+      "domain": "none",
+      "engineFamily": "indictrans2",
+      "modelId": "indictrans2-indic-en-int8",
+      "sourceText": "इन्वर्टर INV-03 से आज बिजली का उत्पादन 20% क्यों घटा? संयंत्र ने अपेक्षा से 125.4 kWh कम ऊर्जा उत्पन्न की। जाँचें कि सोलर स्ट्रिंग में खराबी थी या इन्वर्टर ऑफलाइन था।",
+      "referenceText": "Why did electricity generation from inverter INV-03 decrease by 20% today? The plant generated 125.4 kWh less than expected. Check whether the solar string is faulty or the inverter was offline.",
+      "outputText": "Why did the inverter INV-03 reduce power generation by 20 percent today? The plant generated 125.4 kWh less energy than expected. Check if the solar string was malfunctioning or the inverter was offline.",
+      "coldLoad": true,
+      "loadMs": 6820.3,
+      "inferenceMs": 1344.5,
+      "totalMs": 8164.8,
+      "warnings": [
+        "Protected value \"20%\" missing from translated output.",
+        "Structural integrity check failed."
+      ],
+      "semantic": {
+        "chrf": 68.62,
+        "chrfPlusPlus": 67.88,
+        "glossaryAccuracy": 100,
+        "glossaryMatched": 3,
+        "glossaryApplicable": 3
+      },
+      "structural": {
+        "passed": false,
+        "placeholderPreservation": 100,
+        "numericIntegrity": 66.67,
+        "signedUnitPreservation": 50,
+        "negationConsistent": true,
+        "energyFlowConsistent": true,
+        "missingItems": [
+          "20%"
+        ],
+        "integrityFailures": [
+          "Missing values/IDs: 20%",
+          "Altered/missing signed units: 20%",
+          "Missing protectedTerms: 20%"
+        ]
+      }
+    },
+    {
+      "direction": "hi-en",
+      "sampleId": "T02",
+      "mode": "baseline",
+      "contextLabel": "context-off",
+      "domain": "none",
+      "engineFamily": "indictrans2",
+      "modelId": "indictrans2-indic-en-int8",
+      "sourceText": "बैटरी का SOC 85% से घटकर 20% हो गया। ग्रिड में बिजली निर्यात करते समय मीटर ने -2.5 kW दिखाया। अलार्म 039 अभी भी सक्रिय है। इंसुलेशन की खराबी दूर होने तक उपकरण को दोबारा चालू न करें।",
+      "referenceText": "Battery SOC fell from 85% to 20%. The meter showed -2.5 kW during grid export. Alarm 039 is still active. Do not restart the equipment until the insulation fault is resolved.",
+      "outputText": "The battery's SOC dropped from 85 percent to 20 percent. The meter showed -2.5 kW when exporting power to the grid. Alarm 039 is still active. Do not restart the device until the insulation malfunction is removed.",
+      "coldLoad": false,
+      "loadMs": 0,
+      "inferenceMs": 1629.3,
+      "totalMs": 1629.4,
+      "warnings": [
+        "Protected value \"85%\" missing from translated output.",
+        "Protected value \"20%\" missing from translated output.",
+        "Structural integrity check failed."
+      ],
+      "semantic": {
+        "chrf": 62.4,
+        "chrfPlusPlus": 61.19,
+        "glossaryAccuracy": 66.67,
+        "glossaryMatched": 2,
+        "glossaryApplicable": 3
+      },
+      "structural": {
+        "passed": false,
+        "placeholderPreservation": 100,
+        "numericIntegrity": 60,
+        "signedUnitPreservation": 33.33,
+        "negationConsistent": true,
+        "energyFlowConsistent": true,
+        "missingItems": [
+          "85%",
+          "20%"
+        ],
+        "integrityFailures": [
+          "Missing values/IDs: 85%, 20%",
+          "Altered/missing signed units: 85%, 20%",
+          "Missing protectedTerms: 85%, 20%"
+        ]
+      }
+    },
+    {
+      "direction": "hi-en",
+      "sampleId": "T03",
+      "mode": "baseline",
+      "contextLabel": "context-off",
+      "domain": "none",
+      "engineFamily": "indictrans2",
+      "modelId": "indictrans2-indic-en-int8",
+      "sourceText": "सेवा शुल्क INR 12500 है। 7.5% की छूट सेवा के उप-योग पर लागू करें, कर की राशि पर नहीं। कोटेशन 31 January 2027 तक मान्य है। तय की गई सेवा आवृत्ति न बदलें।",
+      "referenceText": "The service charge is INR 12500. Apply the 7.5% discount to the service subtotal, not to the tax amount. The quotation is valid until 31 January 2027. Do not change the agreed service frequency.",
+      "outputText": "The service charge is INR 12500. Apply the 7.5% discount to the service's sub-sum, not the amount of tax. The quotation is valid until 31 January 2027. Do not change the service frequency that was set.",
+      "coldLoad": false,
+      "loadMs": 0,
+      "inferenceMs": 1567.6,
+      "totalMs": 1567.6,
+      "warnings": [],
+      "semantic": {
+        "chrf": 82.57,
+        "chrfPlusPlus": 82.19,
+        "glossaryAccuracy": null,
+        "glossaryMatched": 0,
+        "glossaryApplicable": 0
+      },
+      "structural": {
+        "passed": true,
+        "placeholderPreservation": 100,
+        "numericIntegrity": 100,
+        "signedUnitPreservation": 100,
+        "negationConsistent": true,
+        "energyFlowConsistent": true,
+        "missingItems": [],
+        "integrityFailures": []
+      }
+    },
+    {
+      "direction": "hi-en",
+      "sampleId": "T04",
+      "mode": "baseline",
+      "contextLabel": "context-off",
+      "domain": "none",
+      "engineFamily": "indictrans2",
+      "modelId": "indictrans2-indic-en-int8",
+      "sourceText": "सोलर स्ट्रिंग क्षतिग्रस्त है। आगे बढ़ने से पहले उसकी जाँच करें।",
+      "referenceText": "The string is damaged. Inspect it before continuing.",
+      "outputText": "The solar string is damaged. Check it before you proceed.",
+      "coldLoad": false,
+      "loadMs": 0,
+      "inferenceMs": 405.4,
+      "totalMs": 405.4,
+      "warnings": [
+        "Threshold comparison (\"above/greater than\") unverified in translated output."
+      ],
+      "semantic": {
+        "chrf": 50.51,
+        "chrfPlusPlus": 51.88,
+        "glossaryAccuracy": 0,
+        "glossaryMatched": 0,
+        "glossaryApplicable": 1
+      },
+      "structural": {
+        "passed": true,
+        "placeholderPreservation": 100,
+        "numericIntegrity": 100,
+        "signedUnitPreservation": 100,
+        "negationConsistent": true,
+        "energyFlowConsistent": true,
+        "missingItems": [],
+        "integrityFailures": []
+      }
+    },
+    {
+      "direction": "hi-en",
+      "sampleId": "T05",
+      "mode": "baseline",
+      "contextLabel": "context-off",
+      "domain": "none",
+      "engineFamily": "indictrans2",
+      "modelId": "indictrans2-indic-en-int8",
+      "sourceText": "यदि डिलीवरी 4:30 PM के बाद पहुँचे, तो सीलबंद पैकेट रिसेप्शन पर छोड़ दें। प्राप्तकर्ता की पुष्टि से पहले उसे न खोलें। प्राप्तकर्ता अगली सुबह उसे ले जाएगा।",
+      "referenceText": "If the delivery arrives after 4:30 PM, leave the sealed package with reception. Do not open it before the recipient confirms. The recipient will collect it the next morning.",
+      "outputText": "If delivery arrives after 4: 30 PM, leave the sealed packet at the reception. Don't open the recipient before they are confirmed. The recipient will take it the next morning.",
+      "coldLoad": false,
+      "loadMs": 0,
+      "inferenceMs": 1241.5,
+      "totalMs": 1241.6,
+      "warnings": [
+        "Protected value \"4:30 PM\" missing from translated output.",
+        "Structural integrity check failed."
+      ],
+      "semantic": {
+        "chrf": 75.66,
+        "chrfPlusPlus": 72.26,
+        "glossaryAccuracy": null,
+        "glossaryMatched": 0,
+        "glossaryApplicable": 0
+      },
+      "structural": {
+        "passed": false,
+        "placeholderPreservation": 100,
+        "numericIntegrity": 0,
+        "signedUnitPreservation": 100,
+        "negationConsistent": true,
+        "energyFlowConsistent": true,
+        "missingItems": [
+          "4:30 PM"
+        ],
+        "integrityFailures": [
+          "Missing values/IDs: 4:30 PM",
+          "Missing protectedTerms: 4:30 PM"
+        ]
+      }
+    },
+    {
+      "direction": "hi-en",
+      "sampleId": "T01",
+      "mode": "enhanced",
+      "contextLabel": "context-on",
+      "domain": "solar",
+      "engineFamily": "indictrans2",
+      "modelId": "indictrans2-indic-en-int8",
+      "sourceText": "इन्वर्टर INV-03 से आज बिजली का उत्पादन 20% क्यों घटा? संयंत्र ने अपेक्षा से 125.4 kWh कम ऊर्जा उत्पन्न की। जाँचें कि सोलर स्ट्रिंग में खराबी थी या इन्वर्टर ऑफलाइन था।",
+      "referenceText": "Why did electricity generation from inverter INV-03 decrease by 20% today? The plant generated 125.4 kWh less than expected. Check whether the solar string is faulty or the inverter was offline.",
+      "outputText": "Why did the power output from inverter INV-03 drop to 20% today? The plant generated 125.4 kWh less energy than expected. Check if the solar string was malfunctioning or the inverter was offline.",
+      "coldLoad": true,
+      "loadMs": 6915.1,
+      "inferenceMs": 1315,
+      "totalMs": 8230.2,
+      "warnings": [
+        "Check change amount (by) versus target (to) for 20% (change → target)."
+      ],
+      "disambiguations": [],
+      "appliedTerms": [],
+      "segmentedFallback": false,
+      "semantic": {
+        "chrf": 69.32,
+        "chrfPlusPlus": 69.2,
+        "glossaryAccuracy": 100,
+        "glossaryMatched": 3,
+        "glossaryApplicable": 3
+      },
+      "structural": {
+        "passed": true,
+        "placeholderPreservation": 100,
+        "numericIntegrity": 100,
+        "signedUnitPreservation": 100,
+        "negationConsistent": true,
+        "energyFlowConsistent": true,
+        "missingItems": [],
+        "integrityFailures": []
+      }
+    },
+    {
+      "direction": "hi-en",
+      "sampleId": "T02",
+      "mode": "enhanced",
+      "contextLabel": "context-on",
+      "domain": "battery_management",
+      "engineFamily": "indictrans2",
+      "modelId": "indictrans2-indic-en-int8",
+      "sourceText": "बैटरी का SOC 85% से घटकर 20% हो गया। ग्रिड में बिजली निर्यात करते समय मीटर ने -2.5 kW दिखाया। अलार्म 039 अभी भी सक्रिय है। इंसुलेशन की खराबी दूर होने तक उपकरण को दोबारा चालू न करें।",
+      "referenceText": "Battery SOC fell from 85% to 20%. The meter showed -2.5 kW during grid export. Alarm 039 is still active. Do not restart the equipment until the insulation fault is resolved.",
+      "outputText": "The battery's SOC was reduced from 85% to 20%. The meter showed -2.5 kW when exporting power to the grid. Alarm 039 is still active. Do not restart the device until the insulation malfunction is removed.",
+      "coldLoad": false,
+      "loadMs": 0,
+      "inferenceMs": 1468.3,
+      "totalMs": 1468.3,
+      "warnings": [],
+      "disambiguations": [],
+      "appliedTerms": [],
+      "segmentedFallback": false,
+      "semantic": {
+        "chrf": 67.75,
+        "chrfPlusPlus": 67.6,
+        "glossaryAccuracy": 66.67,
+        "glossaryMatched": 2,
+        "glossaryApplicable": 3
+      },
+      "structural": {
+        "passed": true,
+        "placeholderPreservation": 100,
+        "numericIntegrity": 100,
+        "signedUnitPreservation": 100,
+        "negationConsistent": true,
+        "energyFlowConsistent": true,
+        "missingItems": [],
+        "integrityFailures": []
+      }
+    },
+    {
+      "direction": "hi-en",
+      "sampleId": "T03",
+      "mode": "enhanced",
+      "contextLabel": "context-on",
+      "domain": "billing",
+      "engineFamily": "indictrans2",
+      "modelId": "indictrans2-indic-en-int8",
+      "sourceText": "सेवा शुल्क INR 12500 है। 7.5% की छूट सेवा के उप-योग पर लागू करें, कर की राशि पर नहीं। कोटेशन 31 January 2027 तक मान्य है। तय की गई सेवा आवृत्ति न बदलें।",
+      "referenceText": "The service charge is INR 12500. Apply the 7.5% discount to the service subtotal, not to the tax amount. The quotation is valid until 31 January 2027. Do not change the agreed service frequency.",
+      "outputText": "The service charge is INR 12500. Apply the 7.5% rebate to the sub-sum of the service, not the amount of the tax. The quotation is valid up to 31 January 2027. Do not change the service frequency that was set.",
+      "coldLoad": false,
+      "loadMs": 0,
+      "inferenceMs": 1535.4,
+      "totalMs": 1535.4,
+      "warnings": [],
+      "disambiguations": [],
+      "appliedTerms": [],
+      "segmentedFallback": false,
+      "semantic": {
+        "chrf": 73.58,
+        "chrfPlusPlus": 73.7,
+        "glossaryAccuracy": null,
+        "glossaryMatched": 0,
+        "glossaryApplicable": 0
+      },
+      "structural": {
+        "passed": true,
+        "placeholderPreservation": 100,
+        "numericIntegrity": 100,
+        "signedUnitPreservation": 100,
+        "negationConsistent": true,
+        "energyFlowConsistent": true,
+        "missingItems": [],
+        "integrityFailures": []
+      }
+    },
+    {
+      "direction": "hi-en",
+      "sampleId": "T04",
+      "mode": "enhanced",
+      "contextLabel": "context-on",
+      "domain": "solar",
+      "engineFamily": "indictrans2",
+      "modelId": "indictrans2-indic-en-int8",
+      "sourceText": "सोलर स्ट्रिंग क्षतिग्रस्त है। आगे बढ़ने से पहले उसकी जाँच करें।",
+      "referenceText": "The string is damaged. Inspect it before continuing.",
+      "outputText": "The solar string is damaged. Check it before you proceed.",
+      "coldLoad": false,
+      "loadMs": 0,
+      "inferenceMs": 438.9,
+      "totalMs": 438.9,
+      "warnings": [
+        "Threshold comparison (\"above/greater than\") unverified in translated output."
+      ],
+      "disambiguations": [],
+      "appliedTerms": [],
+      "segmentedFallback": false,
+      "semantic": {
+        "chrf": 50.51,
+        "chrfPlusPlus": 51.88,
+        "glossaryAccuracy": 0,
+        "glossaryMatched": 0,
+        "glossaryApplicable": 1
+      },
+      "structural": {
+        "passed": true,
+        "placeholderPreservation": 100,
+        "numericIntegrity": 100,
+        "signedUnitPreservation": 100,
+        "negationConsistent": true,
+        "energyFlowConsistent": true,
+        "missingItems": [],
+        "integrityFailures": []
+      }
+    },
+    {
+      "direction": "hi-en",
+      "sampleId": "T05",
+      "mode": "enhanced",
+      "contextLabel": "context-on",
+      "domain": "general",
+      "engineFamily": "indictrans2",
+      "modelId": "indictrans2-indic-en-int8",
+      "sourceText": "यदि डिलीवरी 4:30 PM के बाद पहुँचे, तो सीलबंद पैकेट रिसेप्शन पर छोड़ दें। प्राप्तकर्ता की पुष्टि से पहले उसे न खोलें। प्राप्तकर्ता अगली सुबह उसे ले जाएगा।",
+      "referenceText": "If the delivery arrives after 4:30 PM, leave the sealed package with reception. Do not open it before the recipient confirms. The recipient will collect it the next morning.",
+      "outputText": "If delivery arrives after 4:30 PM, leave the sealed packet at the reception. Don't open the recipient before they are confirmed. The recipient will take it the next morning.",
+      "coldLoad": false,
+      "loadMs": 0,
+      "inferenceMs": 1100.6,
+      "totalMs": 1100.6,
+      "warnings": [],
+      "disambiguations": [],
+      "appliedTerms": [],
+      "segmentedFallback": false,
+      "semantic": {
+        "chrf": 75.66,
+        "chrfPlusPlus": 72.26,
+        "glossaryAccuracy": null,
+        "glossaryMatched": 0,
+        "glossaryApplicable": 0
+      },
+      "structural": {
+        "passed": true,
+        "placeholderPreservation": 100,
+        "numericIntegrity": 100,
+        "signedUnitPreservation": 100,
+        "negationConsistent": true,
+        "energyFlowConsistent": true,
+        "missingItems": [],
+        "integrityFailures": []
+      }
+    },
+    {
+      "direction": "ml-hi",
+      "sampleId": "T01",
+      "mode": "baseline",
+      "contextLabel": "context-off",
+      "domain": "none",
+      "engineFamily": "indictrans2",
+      "modelId": "indictrans2-indic-indic-int8",
+      "sourceText": "INV-03 ഇൻവെർട്ടറിന്റെ വൈദ്യുതി ഉൽപ്പാദനം ഇന്ന് 20% കുറഞ്ഞത് എന്തുകൊണ്ടാണ്? പ്രതീക്ഷിച്ചതിനേക്കാൾ 125.4 kWh കുറവാണ് പ്ലാന്റ് ഉൽപ്പാദിപ്പിച്ചത്. സോളാർ സ്ട്രിംഗിൽ തകരാറുണ്ടോ അല്ലെങ്കിൽ ഇൻവെർട്ടർ ഓഫ്‌ലൈനായിരുന്നോ എന്ന് പരിശോധിക്കുക.",
+      "referenceText": "इन्वर्टर INV-03 से आज बिजली का उत्पादन 20% क्यों घटा? संयंत्र ने अपेक्षा से 125.4 kWh कम ऊर्जा उत्पन्न की। जाँचें कि सोलर स्ट्रिंग में खराबी थी या इन्वर्टर ऑफलाइन था।",
+      "outputText": "आई. एन. वी.-03 इनवर्टर की बिजली उत्पादन आज 20% कम क्यों हुई? संयंत्र ने उम्मीद से 125.4 किलोवाट कम उत्पादन किया। यह देखने के लिए कि क्या सौर तार खराब हो गया है या क्या इन्वर्टर ऑफ़लाइन था।",
+      "coldLoad": true,
+      "loadMs": 11225.8,
+      "inferenceMs": 3326.2,
+      "totalMs": 14552.1,
+      "warnings": [
+        "Protected value \"INV-03\" missing from translated output.",
+        "Protected value \"125.4 kWh\" missing from translated output.",
+        "Structural integrity check failed.",
+        "Check the value and unit for 125.4kWh.",
+        "Threshold comparison (\"below/less than\") unverified in translated output.",
+        "Conditional wording could not be verified. Check which circumstances apply."
+      ],
+      "semantic": {
+        "chrf": 37.47,
+        "chrfPlusPlus": 35.2,
+        "glossaryAccuracy": 33.33,
+        "glossaryMatched": 1,
+        "glossaryApplicable": 3
+      },
+      "structural": {
+        "passed": false,
+        "placeholderPreservation": 100,
+        "numericIntegrity": 33.33,
+        "signedUnitPreservation": 50,
+        "negationConsistent": true,
+        "energyFlowConsistent": true,
+        "missingItems": [
+          "INV-03",
+          "125.4 kWh"
+        ],
+        "integrityFailures": [
+          "Missing values/IDs: INV-03, 125.4 kWh",
+          "Altered/missing signed units: 125.4 kWh",
+          "Missing protectedTerms: INV-03, 125.4 kWh"
+        ]
+      }
+    },
+    {
+      "direction": "ml-hi",
+      "sampleId": "T02",
+      "mode": "baseline",
+      "contextLabel": "context-off",
+      "domain": "none",
+      "engineFamily": "indictrans2",
+      "modelId": "indictrans2-indic-indic-int8",
+      "sourceText": "ബാറ്ററിയുടെ SOC 85% ൽ നിന്ന് 20% ആയി കുറഞ്ഞു. ഗ്രിഡിലേക്ക് വൈദ്യുതി കയറ്റുമതി ചെയ്തപ്പോൾ മീറ്ററിൽ -2.5 kW രേഖപ്പെടുത്തി. അലാറം 039 ഇപ്പോഴും സജീവമാണ്. ഇൻസുലേഷൻ തകരാർ പരിഹരിക്കുന്നതുവരെ ഉപകരണം പുനരാരംഭിക്കരുത്.",
+      "referenceText": "बैटरी का SOC 85% से घटकर 20% हो गया। ग्रिड में बिजली निर्यात करते समय मीटर ने -2.5 kW दिखाया। अलार्म 039 अभी भी सक्रिय है। इंसुलेशन की खराबी दूर होने तक उपकरण को दोबारा चालू न करें।",
+      "outputText": "बैटरी का एसओसी 85% से घटकर 20% हो गया। जब बिजली ग्रिड में निर्यात की जाती है तो प्रति मीटर-2.5 किलोवाट दर्ज किया जाता है। अलार्म 039 अभी भी सक्रिय है। जब तक इन्सुलेशन की खराबी ठीक नहीं हो जाती, तब तक उपकरण को फिर से शुरू न करें।",
+      "coldLoad": false,
+      "loadMs": 0,
+      "inferenceMs": 2973.4,
+      "totalMs": 2973.5,
+      "warnings": [
+        "Protected value \"-2.5 kW\" missing from translated output.",
+        "Structural integrity check failed."
+      ],
+      "semantic": {
+        "chrf": 56.42,
+        "chrfPlusPlus": 55.18,
+        "glossaryAccuracy": 0,
+        "glossaryMatched": 0,
+        "glossaryApplicable": 3
+      },
+      "structural": {
+        "passed": false,
+        "placeholderPreservation": 100,
+        "numericIntegrity": 60,
+        "signedUnitPreservation": 66.67,
+        "negationConsistent": true,
+        "energyFlowConsistent": true,
+        "missingItems": [
+          "SOC",
+          "-2.5 kW"
+        ],
+        "integrityFailures": [
+          "Missing values/IDs: SOC, -2.5 kW",
+          "Altered/missing signed units: -2.5 kW",
+          "Missing protectedTerms: SOC, -2.5 kW"
+        ]
+      }
+    },
+    {
+      "direction": "ml-hi",
+      "sampleId": "T03",
+      "mode": "baseline",
+      "contextLabel": "context-off",
+      "domain": "none",
+      "engineFamily": "indictrans2",
+      "modelId": "indictrans2-indic-indic-int8",
+      "sourceText": "സേവന നിരക്ക് INR 12500 ആണ്. 7.5% കിഴിവ് സേവനങ്ങളുടെ ഉപമൊത്ത തുകയ്ക്ക് ബാധകമാക്കുക, നികുതി തുകയ്ക്കല്ല. ക്വട്ടേഷൻ 31 January 2027 വരെ സാധുവാണ്. സമ്മതിച്ച സേവന ഇടവേള മാറ്റരുത്.",
+      "referenceText": "सेवा शुल्क INR 12500 है। 7.5% की छूट सेवा के उप-योग पर लागू करें, कर की राशि पर नहीं। कोटेशन 31 January 2027 तक मान्य है। तय की गई सेवा आवृत्ति न बदलें।",
+      "outputText": "सेवा दर आई. एन. आर. 12500 है। 7. 5% की छूट सेवाओं की कुल राशि पर लागू करें, न कि कर राशि पर। उद्धरण 31 जनवरी 2027 तक वैध है। सहमत सेवा अंतराल को न बदलें।",
+      "coldLoad": false,
+      "loadMs": 0,
+      "inferenceMs": 2545.8,
+      "totalMs": 2545.8,
+      "warnings": [
+        "Protected value \"INR 12500\" missing from translated output.",
+        "Protected value \"7.5%\" missing from translated output.",
+        "Protected value \"31 January 2027\" missing from translated output.",
+        "Structural integrity check failed."
+      ],
+      "semantic": {
+        "chrf": 41.45,
+        "chrfPlusPlus": 42.46,
+        "glossaryAccuracy": null,
+        "glossaryMatched": 0,
+        "glossaryApplicable": 0
+      },
+      "structural": {
+        "passed": false,
+        "placeholderPreservation": 100,
+        "numericIntegrity": 0,
+        "signedUnitPreservation": 0,
+        "negationConsistent": true,
+        "energyFlowConsistent": true,
+        "missingItems": [
+          "INR 12500",
+          "7.5%",
+          "31 January 2027"
+        ],
+        "integrityFailures": [
+          "Missing values/IDs: INR 12500, 7.5%, 31 January 2027",
+          "Altered/missing signed units: 7.5%",
+          "Missing protectedTerms: 7.5%, INR 12500, 31 January 2027"
+        ]
+      }
+    },
+    {
+      "direction": "ml-hi",
+      "sampleId": "T04",
+      "mode": "baseline",
+      "contextLabel": "context-off",
+      "domain": "none",
+      "engineFamily": "indictrans2",
+      "modelId": "indictrans2-indic-indic-int8",
+      "sourceText": "സോളാർ സ്ട്രിംഗിൽ കേടുപാടുണ്ട്. തുടരുന്നതിന് മുമ്പ് അത് പരിശോധിക്കുക.",
+      "referenceText": "सोलर स्ट्रिंग क्षतिग्रस्त है। आगे बढ़ने से पहले उसकी जाँच करें।",
+      "outputText": "सौर तार में क्षति। आगे बढ़ने से पहले इसे देखें।",
+      "coldLoad": false,
+      "loadMs": 0,
+      "inferenceMs": 708.5,
+      "totalMs": 708.5,
+      "warnings": [],
+      "semantic": {
+        "chrf": 35.72,
+        "chrfPlusPlus": 35.25,
+        "glossaryAccuracy": null,
+        "glossaryMatched": 0,
+        "glossaryApplicable": 0
+      },
+      "structural": {
+        "passed": true,
+        "placeholderPreservation": 100,
+        "numericIntegrity": 100,
+        "signedUnitPreservation": 100,
+        "negationConsistent": true,
+        "energyFlowConsistent": true,
+        "missingItems": [],
+        "integrityFailures": []
+      }
+    },
+    {
+      "direction": "ml-hi",
+      "sampleId": "T05",
+      "mode": "baseline",
+      "contextLabel": "context-off",
+      "domain": "none",
+      "engineFamily": "indictrans2",
+      "modelId": "indictrans2-indic-indic-int8",
+      "sourceText": "ഡെലിവറി 4:30 PM കഴിഞ്ഞ് എത്തിയാൽ സീൽ ചെയ്ത പാക്കറ്റ് റിസപ്ഷനിൽ ഏൽപ്പിക്കുക. സ്വീകർത്താവ് സ്ഥിരീകരിക്കുന്നതിന് മുമ്പ് അത് തുറക്കരുത്. അടുത്ത ദിവസം രാവിലെ സ്വീകർത്താവ് അത് വാങ്ങും.",
+      "referenceText": "यदि डिलीवरी 4:30 PM के बाद पहुँचे, तो सीलबंद पैकेट रिसेप्शन पर छोड़ दें। प्राप्तकर्ता की पुष्टि से पहले उसे न खोलें। प्राप्तकर्ता अगली सुबह उसे ले जाएगा।",
+      "outputText": "डिलीवरी के बाद 4:30 बजे पहुँचते ही, मुहरबंद पैकेट को स्वागत के लिए सौंप दें। प्राप्तकर्ता द्वारा पुष्टि किए जाने से पहले इसे न खोलें। अगली सुबह प्राप्तकर्ता इसे खरीद लेगा।",
+      "coldLoad": false,
+      "loadMs": 0,
+      "inferenceMs": 1881.3,
+      "totalMs": 1881.3,
+      "warnings": [
+        "Protected value \"4:30 PM\" missing from translated output.",
+        "Structural integrity check failed.",
+        "Conditional wording could not be verified. Check which circumstances apply."
+      ],
+      "semantic": {
+        "chrf": 51.11,
+        "chrfPlusPlus": 47.71,
+        "glossaryAccuracy": null,
+        "glossaryMatched": 0,
+        "glossaryApplicable": 0
+      },
+      "structural": {
+        "passed": false,
+        "placeholderPreservation": 100,
+        "numericIntegrity": 0,
+        "signedUnitPreservation": 100,
+        "negationConsistent": true,
+        "energyFlowConsistent": true,
+        "missingItems": [
+          "4:30 PM"
+        ],
+        "integrityFailures": [
+          "Missing values/IDs: 4:30 PM",
+          "Missing protectedTerms: 4:30 PM"
+        ]
+      }
+    },
+    {
+      "direction": "ml-hi",
+      "sampleId": "T01",
+      "mode": "enhanced",
+      "contextLabel": "context-on",
+      "domain": "solar",
+      "engineFamily": "indictrans2",
+      "modelId": "indictrans2-indic-indic-int8",
+      "sourceText": "INV-03 ഇൻവെർട്ടറിന്റെ വൈദ്യുതി ഉൽപ്പാദനം ഇന്ന് 20% കുറഞ്ഞത് എന്തുകൊണ്ടാണ്? പ്രതീക്ഷിച്ചതിനേക്കാൾ 125.4 kWh കുറവാണ് പ്ലാന്റ് ഉൽപ്പാദിപ്പിച്ചത്. സോളാർ സ്ട്രിംഗിൽ തകരാറുണ്ടോ അല്ലെങ്കിൽ ഇൻവെർട്ടർ ഓഫ്‌ലൈനായിരുന്നോ എന്ന് പരിശോധിക്കുക.",
+      "referenceText": "इन्वर्टर INV-03 से आज बिजली का उत्पादन 20% क्यों घटा? संयंत्र ने अपेक्षा से 125.4 kWh कम ऊर्जा उत्पन्न की। जाँचें कि सोलर स्ट्रिंग में खराबी थी या इन्वर्टर ऑफलाइन था।",
+      "outputText": "INV-03 इन्वर्टर का बिजली उत्पादन आज 20% कम क्यों हुआ? संयंत्र ने उम्मीद से 125.4 kWh प्रतिशत कम उत्पादन किया। यह देखने के लिए कि क्या सौर तार खराब हो गया है या क्या इन्वर्टर ऑफ़लाइन था।",
+      "coldLoad": true,
+      "loadMs": 11682.5,
+      "inferenceMs": 2288.1,
+      "totalMs": 13970.6,
+      "warnings": [
+        "Conditional wording could not be verified. Check which circumstances apply."
+      ],
+      "disambiguations": [],
+      "appliedTerms": [],
+      "segmentedFallback": false,
+      "semantic": {
+        "chrf": 43.58,
+        "chrfPlusPlus": 41.39,
+        "glossaryAccuracy": 100,
+        "glossaryMatched": 3,
+        "glossaryApplicable": 3
+      },
+      "structural": {
+        "passed": true,
+        "placeholderPreservation": 100,
+        "numericIntegrity": 100,
+        "signedUnitPreservation": 100,
+        "negationConsistent": true,
+        "energyFlowConsistent": true,
+        "missingItems": [],
+        "integrityFailures": []
+      }
+    },
+    {
+      "direction": "ml-hi",
+      "sampleId": "T02",
+      "mode": "enhanced",
+      "contextLabel": "context-on",
+      "domain": "battery_management",
+      "engineFamily": "indictrans2",
+      "modelId": "indictrans2-indic-indic-int8",
+      "sourceText": "ബാറ്ററിയുടെ SOC 85% ൽ നിന്ന് 20% ആയി കുറഞ്ഞു. ഗ്രിഡിലേക്ക് വൈദ്യുതി കയറ്റുമതി ചെയ്തപ്പോൾ മീറ്ററിൽ -2.5 kW രേഖപ്പെടുത്തി. അലാറം 039 ഇപ്പോഴും സജീവമാണ്. ഇൻസുലേഷൻ തകരാർ പരിഹരിക്കുന്നതുവരെ ഉപകരണം പുനരാരംഭിക്കരുത്.",
+      "referenceText": "बैटरी का SOC 85% से घटकर 20% हो गया। ग्रिड में बिजली निर्यात करते समय मीटर ने -2.5 kW दिखाया। अलार्म 039 अभी भी सक्रिय है। इंसुलेशन की खराबी दूर होने तक उपकरण को दोबारा चालू न करें।",
+      "outputText": "बैटरी का SOC 85% से घटकर 20% हो गया। ग्रिड में बिजली का निर्यात किया गया था, जिसमें प्रति मीटर -2.5 kW दर्ज किया गया था। अलार्म 039 अभी भी सक्रिय है। जब तक इन्सुलेशन की खराबी ठीक नहीं हो जाती, तब तक उपकरण को फिर से शुरू न करें।",
+      "coldLoad": false,
+      "loadMs": 0,
+      "inferenceMs": 2900.7,
+      "totalMs": 2900.7,
+      "warnings": [
+        "Technical glossary term(s) unverified in output: insulation fault."
+      ],
+      "disambiguations": [],
+      "appliedTerms": [],
+      "segmentedFallback": false,
+      "semantic": {
+        "chrf": 66.28,
+        "chrfPlusPlus": 65.57,
+        "glossaryAccuracy": 66.67,
+        "glossaryMatched": 2,
+        "glossaryApplicable": 3
+      },
+      "structural": {
+        "passed": true,
+        "placeholderPreservation": 100,
+        "numericIntegrity": 100,
+        "signedUnitPreservation": 100,
+        "negationConsistent": true,
+        "energyFlowConsistent": true,
+        "missingItems": [],
+        "integrityFailures": []
+      }
+    },
+    {
+      "direction": "ml-hi",
+      "sampleId": "T03",
+      "mode": "enhanced",
+      "contextLabel": "context-on",
+      "domain": "billing",
+      "engineFamily": "indictrans2",
+      "modelId": "indictrans2-indic-indic-int8",
+      "sourceText": "സേവന നിരക്ക് INR 12500 ആണ്. 7.5% കിഴിവ് സേവനങ്ങളുടെ ഉപമൊത്ത തുകയ്ക്ക് ബാധകമാക്കുക, നികുതി തുകയ്ക്കല്ല. ക്വട്ടേഷൻ 31 January 2027 വരെ സാധുവാണ്. സമ്മതിച്ച സേവന ഇടവേള മാറ്റരുത്.",
+      "referenceText": "सेवा शुल्क INR 12500 है। 7.5% की छूट सेवा के उप-योग पर लागू करें, कर की राशि पर नहीं। कोटेशन 31 January 2027 तक मान्य है। तय की गई सेवा आवृत्ति न बदलें।",
+      "outputText": "सेवा दर INR 12500 है। 7.5% छूट सेवाओं की उप-राशि पर लागू की जाएगी, न कि कर राशि पर। उद्धरण 31 January 2027 तक वैध है। सहमत सेवा अंतराल को न बदलें।",
+      "coldLoad": false,
+      "loadMs": 0,
+      "inferenceMs": 1870.1,
+      "totalMs": 1870.1,
+      "warnings": [],
+      "disambiguations": [],
+      "appliedTerms": [],
+      "segmentedFallback": false,
+      "semantic": {
+        "chrf": 44.79,
+        "chrfPlusPlus": 45.54,
+        "glossaryAccuracy": null,
+        "glossaryMatched": 0,
+        "glossaryApplicable": 0
+      },
+      "structural": {
+        "passed": true,
+        "placeholderPreservation": 100,
+        "numericIntegrity": 100,
+        "signedUnitPreservation": 100,
+        "negationConsistent": true,
+        "energyFlowConsistent": true,
+        "missingItems": [],
+        "integrityFailures": []
+      }
+    },
+    {
+      "direction": "ml-hi",
+      "sampleId": "T04",
+      "mode": "enhanced",
+      "contextLabel": "context-on",
+      "domain": "solar",
+      "engineFamily": "indictrans2",
+      "modelId": "indictrans2-indic-indic-int8",
+      "sourceText": "സോളാർ സ്ട്രിംഗിൽ കേടുപാടുണ്ട്. തുടരുന്നതിന് മുമ്പ് അത് പരിശോധിക്കുക.",
+      "referenceText": "सोलर स्ट्रिंग क्षतिग्रस्त है। आगे बढ़ने से पहले उसकी जाँच करें।",
+      "outputText": "सौर तार में क्षति। आगे बढ़ने से पहले इसे देखें।",
+      "coldLoad": false,
+      "loadMs": 0,
+      "inferenceMs": 672.5,
+      "totalMs": 672.6,
+      "warnings": [],
+      "disambiguations": [],
+      "appliedTerms": [],
+      "segmentedFallback": false,
+      "semantic": {
+        "chrf": 35.72,
+        "chrfPlusPlus": 35.25,
+        "glossaryAccuracy": null,
+        "glossaryMatched": 0,
+        "glossaryApplicable": 0
+      },
+      "structural": {
+        "passed": true,
+        "placeholderPreservation": 100,
+        "numericIntegrity": 100,
+        "signedUnitPreservation": 100,
+        "negationConsistent": true,
+        "energyFlowConsistent": true,
+        "missingItems": [],
+        "integrityFailures": []
+      }
+    },
+    {
+      "direction": "ml-hi",
+      "sampleId": "T05",
+      "mode": "enhanced",
+      "contextLabel": "context-on",
+      "domain": "general",
+      "engineFamily": "indictrans2",
+      "modelId": "indictrans2-indic-indic-int8",
+      "sourceText": "ഡെലിവറി 4:30 PM കഴിഞ്ഞ് എത്തിയാൽ സീൽ ചെയ്ത പാക്കറ്റ് റിസപ്ഷനിൽ ഏൽപ്പിക്കുക. സ്വീകർത്താവ് സ്ഥിരീകരിക്കുന്നതിന് മുമ്പ് അത് തുറക്കരുത്. അടുത്ത ദിവസം രാവിലെ സ്വീകർത്താവ് അത് വാങ്ങും.",
+      "referenceText": "यदि डिलीवरी 4:30 PM के बाद पहुँचे, तो सीलबंद पैकेट रिसेप्शन पर छोड़ दें। प्राप्तकर्ता की पुष्टि से पहले उसे न खोलें। प्राप्तकर्ता अगली सुबह उसे ले जाएगा।",
+      "outputText": "यदि डिलीवरी 4:30 PM के बाद पहुँचते हैं तो सीलबंद पैकेट को स्वागत के लिए प्रस्तुत करें। प्राप्तकर्ता द्वारा पुष्टि किए जाने से पहले इसे न खोलें। अगली सुबह प्राप्तकर्ता इसे खरीद लेगा।",
+      "coldLoad": false,
+      "loadMs": 0,
+      "inferenceMs": 1990.5,
+      "totalMs": 1990.6,
+      "warnings": [],
+      "disambiguations": [],
+      "appliedTerms": [],
+      "segmentedFallback": false,
+      "semantic": {
+        "chrf": 62.38,
+        "chrfPlusPlus": 59.44,
+        "glossaryAccuracy": null,
+        "glossaryMatched": 0,
+        "glossaryApplicable": 0
+      },
+      "structural": {
+        "passed": true,
+        "placeholderPreservation": 100,
+        "numericIntegrity": 100,
+        "signedUnitPreservation": 100,
+        "negationConsistent": true,
+        "energyFlowConsistent": true,
+        "missingItems": [],
+        "integrityFailures": []
+      }
+    },
+    {
+      "direction": "hi-ml",
+      "sampleId": "T01",
+      "mode": "baseline",
+      "contextLabel": "context-off",
+      "domain": "none",
+      "engineFamily": "indictrans2",
+      "modelId": "indictrans2-indic-indic-int8",
+      "sourceText": "इन्वर्टर INV-03 से आज बिजली का उत्पादन 20% क्यों घटा? संयंत्र ने अपेक्षा से 125.4 kWh कम ऊर्जा उत्पन्न की। जाँचें कि सोलर स्ट्रिंग में खराबी थी या इन्वर्टर ऑफलाइन था।",
+      "referenceText": "INV-03 ഇൻവെർട്ടറിന്റെ വൈദ്യുതി ഉൽപ്പാദനം ഇന്ന് 20% കുറഞ്ഞത് എന്തുകൊണ്ടാണ്? പ്രതീക്ഷിച്ചതിനേക്കാൾ 125.4 kWh കുറവാണ് പ്ലാന്റ് ഉൽപ്പാദിപ്പിച്ചത്. സോളാർ സ്ട്രിംഗിൽ തകരാറുണ്ടോ അല്ലെങ്കിൽ ഇൻവെർട്ടർ ഓഫ്‌ലൈനായിരുന്നോ എന്ന് പരിശോധിക്കുക.",
+      "outputText": "ഇൻവെർട്ടർ ഐ. എൻ. വി-03 ഇന്ന് വൈദ്യുതി ഉൽപ്പാദനം 20% കുറച്ചത് എന്തുകൊണ്ട്? പ്രതീക്ഷിച്ചതിലും കുറഞ്ഞ ഊർജ്ജം 125.4 കിലോവാട്ട് ഉത്പാദിപ്പിക്കുന്നതാണ് പ്ലാന്റ്. സോളാർ സ്ട്രിംഗ് തകരാറിലാണോ അതോ ഇൻവെർട്ടർ ഓഫ്ലൈനിൽ ഉണ്ടോ എന്ന് പരിശോധിക്കുക.",
+      "coldLoad": true,
+      "loadMs": 11063.3,
+      "inferenceMs": 3233.8,
+      "totalMs": 14297.1,
+      "warnings": [
+        "Protected value \"INV-03\" missing from translated output.",
+        "Protected value \"125.4 kWh\" missing from translated output.",
+        "Structural integrity check failed.",
+        "Check the value and unit for 125.4kWh."
+      ],
+      "semantic": {
+        "chrf": 60.79,
+        "chrfPlusPlus": 53.02,
+        "glossaryAccuracy": 33.33,
+        "glossaryMatched": 1,
+        "glossaryApplicable": 3
+      },
+      "structural": {
+        "passed": false,
+        "placeholderPreservation": 100,
+        "numericIntegrity": 33.33,
+        "signedUnitPreservation": 50,
+        "negationConsistent": true,
+        "energyFlowConsistent": true,
+        "missingItems": [
+          "INV-03",
+          "125.4 kWh"
+        ],
+        "integrityFailures": [
+          "Missing values/IDs: INV-03, 125.4 kWh",
+          "Altered/missing signed units: 125.4 kWh",
+          "Missing protectedTerms: INV-03, 125.4 kWh"
+        ]
+      }
+    },
+    {
+      "direction": "hi-ml",
+      "sampleId": "T02",
+      "mode": "baseline",
+      "contextLabel": "context-off",
+      "domain": "none",
+      "engineFamily": "indictrans2",
+      "modelId": "indictrans2-indic-indic-int8",
+      "sourceText": "बैटरी का SOC 85% से घटकर 20% हो गया। ग्रिड में बिजली निर्यात करते समय मीटर ने -2.5 kW दिखाया। अलार्म 039 अभी भी सक्रिय है। इंसुलेशन की खराबी दूर होने तक उपकरण को दोबारा चालू न करें।",
+      "referenceText": "ബാറ്ററിയുടെ SOC 85% ൽ നിന്ന് 20% ആയി കുറഞ്ഞു. ഗ്രിഡിലേക്ക് വൈദ്യുതി കയറ്റുമതി ചെയ്തപ്പോൾ മീറ്ററിൽ -2.5 kW രേഖപ്പെടുത്തി. അലാറം 039 ഇപ്പോഴും സജീവമാണ്. ഇൻസുലേഷൻ തകരാർ പരിഹരിക്കുന്നതുവരെ ഉപകരണം പുനരാരംഭിക്കരുത്.",
+      "outputText": "ബാറ്ററി എസ്ഒസി 85% ൽ നിന്ന് 20% ആയി കുറഞ്ഞു. ഗ്രിഡിൽ വൈദ്യുതി കയറ്റുമതി ചെയ്യുമ്പോൾ മീറ്റർ-2.5 കിലോവാട്ട് കാണിച്ചു. അലർം 039 ഇപ്പോഴും സജീവമാണ്. ഇൻസുലേഷൻ തകരാർ പരിഹരിക്കുന്നതുവരെ ഉപകരണം വീണ്ടും ഓണാക്കരുത്.",
+      "coldLoad": false,
+      "loadMs": 0,
+      "inferenceMs": 2814.1,
+      "totalMs": 2814.2,
+      "warnings": [
+        "Protected value \"-2.5 kW\" missing from translated output.",
+        "Structural integrity check failed."
+      ],
+      "semantic": {
+        "chrf": 68.99,
+        "chrfPlusPlus": 65.44,
+        "glossaryAccuracy": 0,
+        "glossaryMatched": 0,
+        "glossaryApplicable": 3
+      },
+      "structural": {
+        "passed": false,
+        "placeholderPreservation": 100,
+        "numericIntegrity": 60,
+        "signedUnitPreservation": 66.67,
+        "negationConsistent": true,
+        "energyFlowConsistent": true,
+        "missingItems": [
+          "SOC",
+          "-2.5 kW"
+        ],
+        "integrityFailures": [
+          "Missing values/IDs: SOC, -2.5 kW",
+          "Altered/missing signed units: -2.5 kW",
+          "Missing protectedTerms: SOC, -2.5 kW"
+        ]
+      }
+    },
+    {
+      "direction": "hi-ml",
+      "sampleId": "T03",
+      "mode": "baseline",
+      "contextLabel": "context-off",
+      "domain": "none",
+      "engineFamily": "indictrans2",
+      "modelId": "indictrans2-indic-indic-int8",
+      "sourceText": "सेवा शुल्क INR 12500 है। 7.5% की छूट सेवा के उप-योग पर लागू करें, कर की राशि पर नहीं। कोटेशन 31 January 2027 तक मान्य है। तय की गई सेवा आवृत्ति न बदलें।",
+      "referenceText": "സേവന നിരക്ക് INR 12500 ആണ്. 7.5% കിഴിവ് സേവനങ്ങളുടെ ഉപമൊത്ത തുകയ്ക്ക് ബാധകമാക്കുക, നികുതി തുകയ്ക്കല്ല. ക്വട്ടേഷൻ 31 January 2027 വരെ സാധുവാണ്. സമ്മതിച്ച സേവന ഇടവേള മാറ്റരുത്.",
+      "outputText": "സേവന ഫീസ് 12500 രൂപയാണ്. സേവനത്തിന്റെ ഉപനിരക്കിലേക്ക് 7.5% കിഴിവ് പ്രയോഗിക്കുക, നികുതി തുകയ്ക്ക് അല്ല. 2027 ജനുവരി 31 വരെ ഉദ്ധരണികൾ സാധുതയുള്ളതാണ്. നിർദ്ദിഷ്ട സേവന ആവൃത്തി മാറ്റരുത്.",
+      "coldLoad": false,
+      "loadMs": 0,
+      "inferenceMs": 2131.7,
+      "totalMs": 2131.7,
+      "warnings": [
+        "Protected value \"INR 12500\" missing from translated output.",
+        "Protected value \"31 January 2027\" missing from translated output.",
+        "Structural integrity check failed."
+      ],
+      "semantic": {
+        "chrf": 41.08,
+        "chrfPlusPlus": 38.21,
+        "glossaryAccuracy": null,
+        "glossaryMatched": 0,
+        "glossaryApplicable": 0
+      },
+      "structural": {
+        "passed": false,
+        "placeholderPreservation": 100,
+        "numericIntegrity": 33.33,
+        "signedUnitPreservation": 100,
+        "negationConsistent": true,
+        "energyFlowConsistent": true,
+        "missingItems": [
+          "INR 12500",
+          "31 January 2027"
+        ],
+        "integrityFailures": [
+          "Missing values/IDs: INR 12500, 31 January 2027",
+          "Missing protectedTerms: INR 12500, 31 January 2027"
+        ]
+      }
+    },
+    {
+      "direction": "hi-ml",
+      "sampleId": "T04",
+      "mode": "baseline",
+      "contextLabel": "context-off",
+      "domain": "none",
+      "engineFamily": "indictrans2",
+      "modelId": "indictrans2-indic-indic-int8",
+      "sourceText": "सोलर स्ट्रिंग क्षतिग्रस्त है। आगे बढ़ने से पहले उसकी जाँच करें।",
+      "referenceText": "സോളാർ സ്ട്രിംഗിൽ കേടുപാടുണ്ട്. തുടരുന്നതിന് മുമ്പ് അത് പരിശോധിക്കുക.",
+      "outputText": "സോളാർ സ്ട്രിംഗ് കേടുപാടുകൾ സംഭവിച്ചു. മുന്നോട്ട് പോകുന്നതിനുമുമ്പ് അത് പരിശോധിക്കുക.",
+      "coldLoad": false,
+      "loadMs": 0,
+      "inferenceMs": 988.2,
+      "totalMs": 988.4,
+      "warnings": [
+        "Threshold comparison (\"above/greater than\") unverified in translated output."
+      ],
+      "semantic": {
+        "chrf": 66.85,
+        "chrfPlusPlus": 57.36,
+        "glossaryAccuracy": 0,
+        "glossaryMatched": 0,
+        "glossaryApplicable": 1
+      },
+      "structural": {
+        "passed": true,
+        "placeholderPreservation": 100,
+        "numericIntegrity": 100,
+        "signedUnitPreservation": 100,
+        "negationConsistent": true,
+        "energyFlowConsistent": true,
+        "missingItems": [],
+        "integrityFailures": []
+      }
+    },
+    {
+      "direction": "hi-ml",
+      "sampleId": "T05",
+      "mode": "baseline",
+      "contextLabel": "context-off",
+      "domain": "none",
+      "engineFamily": "indictrans2",
+      "modelId": "indictrans2-indic-indic-int8",
+      "sourceText": "यदि डिलीवरी 4:30 PM के बाद पहुँचे, तो सीलबंद पैकेट रिसेप्शन पर छोड़ दें। प्राप्तकर्ता की पुष्टि से पहले उसे न खोलें। प्राप्तकर्ता अगली सुबह उसे ले जाएगा।",
+      "referenceText": "ഡെലിവറി 4:30 PM കഴിഞ്ഞ് എത്തിയാൽ സീൽ ചെയ്ത പാക്കറ്റ് റിസപ്ഷനിൽ ഏൽപ്പിക്കുക. സ്വീകർത്താവ് സ്ഥിരീകരിക്കുന്നതിന് മുമ്പ് അത് തുറക്കരുത്. അടുത്ത ദിവസം രാവിലെ സ്വീകർത്താവ് അത് വാങ്ങും.",
+      "outputText": "ഡെലിവറി വൈകുന്നേരം 4:30 ന് ശേഷം എത്തുകയാണെങ്കിൽ, സീൽ ചെയ്ത പാക്കേജ് റിസപ്ഷനിൽ വയ്ക്കുക. സ്വീകർത്താവിനെ സ്ഥിരീകരിക്കുന്നതിനുമുമ്പ് അത് തുറക്കരുത്. സ്വീകർത്താവ് പിറ്റേന്ന് രാവിലെ അവളെ കൊണ്ടുപോകും.",
+      "coldLoad": false,
+      "loadMs": 0,
+      "inferenceMs": 2448.4,
+      "totalMs": 2448.5,
+      "warnings": [
+        "Protected value \"4:30 PM\" missing from translated output.",
+        "Structural integrity check failed."
+      ],
+      "semantic": {
+        "chrf": 59.52,
+        "chrfPlusPlus": 52.17,
+        "glossaryAccuracy": null,
+        "glossaryMatched": 0,
+        "glossaryApplicable": 0
+      },
+      "structural": {
+        "passed": false,
+        "placeholderPreservation": 100,
+        "numericIntegrity": 0,
+        "signedUnitPreservation": 100,
+        "negationConsistent": true,
+        "energyFlowConsistent": true,
+        "missingItems": [
+          "4:30 PM"
+        ],
+        "integrityFailures": [
+          "Missing values/IDs: 4:30 PM",
+          "Missing protectedTerms: 4:30 PM"
+        ]
+      }
+    },
+    {
+      "direction": "hi-ml",
+      "sampleId": "T01",
+      "mode": "enhanced",
+      "contextLabel": "context-on",
+      "domain": "solar",
+      "engineFamily": "indictrans2",
+      "modelId": "indictrans2-indic-indic-int8",
+      "sourceText": "इन्वर्टर INV-03 से आज बिजली का उत्पादन 20% क्यों घटा? संयंत्र ने अपेक्षा से 125.4 kWh कम ऊर्जा उत्पन्न की। जाँचें कि सोलर स्ट्रिंग में खराबी थी या इन्वर्टर ऑफलाइन था।",
+      "referenceText": "INV-03 ഇൻവെർട്ടറിന്റെ വൈദ്യുതി ഉൽപ്പാദനം ഇന്ന് 20% കുറഞ്ഞത് എന്തുകൊണ്ടാണ്? പ്രതീക്ഷിച്ചതിനേക്കാൾ 125.4 kWh കുറവാണ് പ്ലാന്റ് ഉൽപ്പാദിപ്പിച്ചത്. സോളാർ സ്ട്രിംഗിൽ തകരാറുണ്ടോ അല്ലെങ്കിൽ ഇൻവെർട്ടർ ഓഫ്‌ലൈനായിരുന്നോ എന്ന് പരിശോധിക്കുക.",
+      "outputText": "എന്തുകൊണ്ടാണ് ഇന്ന് ഇൻവെർട്ടർ INV-03 ൽ നിന്ന് വൈദ്യുതി ഉൽപ്പാദനം 20% ആയി കുറച്ചത്? പ്രതീക്ഷിച്ചതിലും 125.4 kWh ശതമാനം കുറവ് ഊർജ്ജം ഉൽപ്പാദിപ്പിക്കുന്നതാണ് പ്ലാന്റ്. സോളാർ സ്ട്രിംഗ് തകരാറിലാണോ അതോ ഇൻവെർട്ടർ ഓഫ്ലൈനിൽ ഉണ്ടോ എന്ന് പരിശോധിക്കുക.",
+      "coldLoad": true,
+      "loadMs": 9710.4,
+      "inferenceMs": 2986.6,
+      "totalMs": 12697,
+      "warnings": [
+        "Check change amount (by) versus target (to) for 20% (change → target)."
+      ],
+      "disambiguations": [],
+      "appliedTerms": [],
+      "segmentedFallback": false,
+      "semantic": {
+        "chrf": 63.29,
+        "chrfPlusPlus": 56.86,
+        "glossaryAccuracy": 100,
+        "glossaryMatched": 3,
+        "glossaryApplicable": 3
+      },
+      "structural": {
+        "passed": true,
+        "placeholderPreservation": 100,
+        "numericIntegrity": 100,
+        "signedUnitPreservation": 100,
+        "negationConsistent": true,
+        "energyFlowConsistent": true,
+        "missingItems": [],
+        "integrityFailures": []
+      }
+    },
+    {
+      "direction": "hi-ml",
+      "sampleId": "T02",
+      "mode": "enhanced",
+      "contextLabel": "context-on",
+      "domain": "battery_management",
+      "engineFamily": "indictrans2",
+      "modelId": "indictrans2-indic-indic-int8",
+      "sourceText": "बैटरी का SOC 85% से घटकर 20% हो गया। ग्रिड में बिजली निर्यात करते समय मीटर ने -2.5 kW दिखाया। अलार्म 039 अभी भी सक्रिय है। इंसुलेशन की खराबी दूर होने तक उपकरण को दोबारा चालू न करें।",
+      "referenceText": "ബാറ്ററിയുടെ SOC 85% ൽ നിന്ന് 20% ആയി കുറഞ്ഞു. ഗ്രിഡിലേക്ക് വൈദ്യുതി കയറ്റുമതി ചെയ്തപ്പോൾ മീറ്ററിൽ -2.5 kW രേഖപ്പെടുത്തി. അലാറം 039 ഇപ്പോഴും സജീവമാണ്. ഇൻസുലേഷൻ തകരാർ പരിഹരിക്കുന്നതുവരെ ഉപകരണം പുനരാരംഭിക്കരുത്.",
+      "outputText": "ബാറ്ററി SOC 85% ൽ നിന്ന് 20% ആയി കുറഞ്ഞു. ഗ്രിഡിൽ വൈദ്യുതി കയറ്റുമതി ചെയ്യുമ്പോൾ മീറ്റർ -2.5 kW കാണിച്ചു. അലർം 039 ഇപ്പോഴും സജീവമാണ്. ഇൻസുലേഷൻ തകരാർ പരിഹരിക്കുന്നതുവരെ ഉപകരണം വീണ്ടും ഓണാക്കരുത്.",
+      "coldLoad": false,
+      "loadMs": 0,
+      "inferenceMs": 2433.9,
+      "totalMs": 2434,
+      "warnings": [],
+      "disambiguations": [],
+      "appliedTerms": [],
+      "segmentedFallback": false,
+      "semantic": {
+        "chrf": 71.72,
+        "chrfPlusPlus": 70.3,
+        "glossaryAccuracy": 66.67,
+        "glossaryMatched": 2,
+        "glossaryApplicable": 3
+      },
+      "structural": {
+        "passed": true,
+        "placeholderPreservation": 100,
+        "numericIntegrity": 100,
+        "signedUnitPreservation": 100,
+        "negationConsistent": true,
+        "energyFlowConsistent": true,
+        "missingItems": [],
+        "integrityFailures": []
+      }
+    },
+    {
+      "direction": "hi-ml",
+      "sampleId": "T03",
+      "mode": "enhanced",
+      "contextLabel": "context-on",
+      "domain": "billing",
+      "engineFamily": "indictrans2",
+      "modelId": "indictrans2-indic-indic-int8",
+      "sourceText": "सेवा शुल्क INR 12500 है। 7.5% की छूट सेवा के उप-योग पर लागू करें, कर की राशि पर नहीं। कोटेशन 31 January 2027 तक मान्य है। तय की गई सेवा आवृत्ति न बदलें।",
+      "referenceText": "സേവന നിരക്ക് INR 12500 ആണ്. 7.5% കിഴിവ് സേവനങ്ങളുടെ ഉപമൊത്ത തുകയ്ക്ക് ബാധകമാക്കുക, നികുതി തുകയ്ക്കല്ല. ക്വട്ടേഷൻ 31 January 2027 വരെ സാധുവാണ്. സമ്മതിച്ച സേവന ഇടവേള മാറ്റരുത്.",
+      "outputText": "സേവന ഫീസ് INR 12500 ആണ്. 7.5% എന്ന കിഴിവ് സേവനത്തിന്റെ ഉപനിരക്കിലേക്ക് പ്രയോഗിക്കുക, നികുതി തുകയല്ല. 31 January 2027 വരെയുള്ള ഉദ്ധരണികൾ സാധുതയുള്ളതാണ്. നിർദ്ദിഷ്ട സേവന ആവൃത്തി മാറ്റരുത്.",
+      "coldLoad": false,
+      "loadMs": 0,
+      "inferenceMs": 1965.2,
+      "totalMs": 1965.3,
+      "warnings": [],
+      "disambiguations": [],
+      "appliedTerms": [],
+      "segmentedFallback": false,
+      "semantic": {
+        "chrf": 49.95,
+        "chrfPlusPlus": 47.49,
+        "glossaryAccuracy": null,
+        "glossaryMatched": 0,
+        "glossaryApplicable": 0
+      },
+      "structural": {
+        "passed": true,
+        "placeholderPreservation": 100,
+        "numericIntegrity": 100,
+        "signedUnitPreservation": 100,
+        "negationConsistent": true,
+        "energyFlowConsistent": true,
+        "missingItems": [],
+        "integrityFailures": []
+      }
+    },
+    {
+      "direction": "hi-ml",
+      "sampleId": "T04",
+      "mode": "enhanced",
+      "contextLabel": "context-on",
+      "domain": "solar",
+      "engineFamily": "indictrans2",
+      "modelId": "indictrans2-indic-indic-int8",
+      "sourceText": "सोलर स्ट्रिंग क्षतिग्रस्त है। आगे बढ़ने से पहले उसकी जाँच करें।",
+      "referenceText": "സോളാർ സ്ട്രിംഗിൽ കേടുപാടുണ്ട്. തുടരുന്നതിന് മുമ്പ് അത് പരിശോധിക്കുക.",
+      "outputText": "സോളാർ സ്ട്രിംഗ് കേടുപാടുകൾ സംഭവിച്ചു. മുന്നോട്ട് പോകുന്നതിനുമുമ്പ് അത് പരിശോധിക്കുക.",
+      "coldLoad": false,
+      "loadMs": 0,
+      "inferenceMs": 945.5,
+      "totalMs": 945.6,
+      "warnings": [
+        "Threshold comparison (\"above/greater than\") unverified in translated output."
+      ],
+      "disambiguations": [],
+      "appliedTerms": [],
+      "segmentedFallback": false,
+      "semantic": {
+        "chrf": 66.85,
+        "chrfPlusPlus": 57.36,
+        "glossaryAccuracy": 0,
+        "glossaryMatched": 0,
+        "glossaryApplicable": 1
+      },
+      "structural": {
+        "passed": true,
+        "placeholderPreservation": 100,
+        "numericIntegrity": 100,
+        "signedUnitPreservation": 100,
+        "negationConsistent": true,
+        "energyFlowConsistent": true,
+        "missingItems": [],
+        "integrityFailures": []
+      }
+    },
+    {
+      "direction": "hi-ml",
+      "sampleId": "T05",
+      "mode": "enhanced",
+      "contextLabel": "context-on",
+      "domain": "general",
+      "engineFamily": "indictrans2",
+      "modelId": "indictrans2-indic-indic-int8",
+      "sourceText": "यदि डिलीवरी 4:30 PM के बाद पहुँचे, तो सीलबंद पैकेट रिसेप्शन पर छोड़ दें। प्राप्तकर्ता की पुष्टि से पहले उसे न खोलें। प्राप्तकर्ता अगली सुबह उसे ले जाएगा।",
+      "referenceText": "ഡെലിവറി 4:30 PM കഴിഞ്ഞ് എത്തിയാൽ സീൽ ചെയ്ത പാക്കറ്റ് റിസപ്ഷനിൽ ഏൽപ്പിക്കുക. സ്വീകർത്താവ് സ്ഥിരീകരിക്കുന്നതിന് മുമ്പ് അത് തുറക്കരുത്. അടുത്ത ദിവസം രാവിലെ സ്വീകർത്താവ് അത് വാങ്ങും.",
+      "outputText": "ഡെലിവറി 4:30 PM ന് ശേഷം എത്തിയാൽ, സീൽ ചെയ്ത പാക്കറ്റ് റിസപ്ഷനിൽ ഉപേക്ഷിക്കുക. സ്വീകർത്താവിനെ സ്ഥിരീകരിക്കുന്നതിനുമുമ്പ് അത് തുറക്കരുത്. സ്വീകർത്താവ് പിറ്റേന്ന് രാവിലെ അവളെ കൊണ്ടുപോകും.",
+      "coldLoad": false,
+      "loadMs": 0,
+      "inferenceMs": 2376.4,
+      "totalMs": 2376.4,
+      "warnings": [],
+      "disambiguations": [],
+      "appliedTerms": [],
+      "segmentedFallback": false,
+      "semantic": {
+        "chrf": 67.96,
+        "chrfPlusPlus": 63.23,
+        "glossaryAccuracy": null,
+        "glossaryMatched": 0,
+        "glossaryApplicable": 0
+      },
+      "structural": {
+        "passed": true,
+        "placeholderPreservation": 100,
+        "numericIntegrity": 100,
+        "signedUnitPreservation": 100,
+        "negationConsistent": true,
+        "energyFlowConsistent": true,
+        "missingItems": [],
+        "integrityFailures": []
+      }
+    }
+  ],
+  "chunkResults": {
+    "en-ml": {
+      "sourceText": "INV-03 exported 125.4 kWh today. The meter showed -2.5 kW. Do not restart until the fault is resolved.",
+      "outputText": "INV-03 ഇന്ന് 125.4 kWh കയറ്റുമതി ചെയ്തു. മീറ്റർ -2.5 kW ആയിരുന്നു. തെറ്റ് പരിഹരിക്കപ്പെടുന്നതുവരെ പുനരാരംഭിക്കരുത്.",
+      "segmentCount": 3,
+      "firstSegmentMs": 11533.7,
+      "enginesUsed": [
+        "indictrans2"
+      ],
+      "coldLoad": true,
+      "loadMs": 11155.3,
+      "totalMs": 12365.5,
+      "warnings": [],
+      "semantic": {
+        "chrf": null,
+        "chrfPlusPlus": null,
+        "glossaryAccuracy": 100,
+        "glossaryMatched": 2,
+        "glossaryApplicable": 2
+      },
+      "structural": {
+        "passed": true,
+        "placeholderPreservation": 100,
+        "numericIntegrity": 100,
+        "signedUnitPreservation": 100,
+        "negationConsistent": true,
+        "energyFlowConsistent": true,
+        "missingItems": [],
+        "integrityFailures": []
+      },
+      "domain": "battery_management",
+      "generatedAt": "2026-12-13T11:37:13.395Z"
+    },
+    "en-hi": {
+      "sourceText": "INV-03 exported 125.4 kWh today. The meter showed -2.5 kW. Do not restart until the fault is resolved.",
+      "outputText": "INV-03 ने आज 125.4 kWh का निर्यात किया। मीटर -2.5 kW दिखा। जब तक गलती का समाधान नहीं हो जाता, तब तक फिर से शुरू न करें।",
+      "segmentCount": 3,
+      "firstSegmentMs": 403.2,
+      "enginesUsed": [
+        "indictrans2"
+      ],
+      "coldLoad": false,
+      "loadMs": 0,
+      "totalMs": 1460.1,
+      "warnings": [],
+      "semantic": {
+        "chrf": null,
+        "chrfPlusPlus": null,
+        "glossaryAccuracy": 100,
+        "glossaryMatched": 2,
+        "glossaryApplicable": 2
+      },
+      "structural": {
+        "passed": true,
+        "placeholderPreservation": 100,
+        "numericIntegrity": 100,
+        "signedUnitPreservation": 100,
+        "negationConsistent": true,
+        "energyFlowConsistent": true,
+        "missingItems": [],
+        "integrityFailures": []
+      },
+      "domain": "battery_management",
+      "generatedAt": "2026-12-13T11:37:14.855Z"
+    }
+  }
+}

@@ -1,21 +1,60 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>LocalLingo PoC — EN to ML</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102237">
+  <title>LocalLingo · Translator</title>
 </head>
 <body>
-  <main>
-    <h1>LocalLingo PoC (EN -&gt; ML)</h1>
-    <p id="status">Status: Idle (model not loaded)</p>
-    <label for="input-text">English input</label><br />
-    <textarea id="input-text" rows="4" cols="60">Clean the solar panels every month.</textarea><br />
-    <button id="translate-btn" type="button">Translate</button>
-    <p id="latency">Latency: -</p>
-    <h2>Malayalam output</h2>
-    <pre id="output-text"></pre>
-  </main>
+  <a class="skip" href="#app-main">Skip to workspace</a>
+  <aside id="sidebar">
+    <div class="brand">
+      <svg width="38" height="38" viewBox="0 0 40 40" aria-hidden="true">
+        <path d="M3 9Q3 4 8 4H25Q30 4 30 9V20Q30 25 25 25H13L5 31V24Q3 23 3 20Z" fill="#55e1ca"/>
+        <path d="M16 16Q16 12 20 12H33Q37 12 37 16V28Q37 32 33 32V37L26 32H20Q16 32 16 28Z" fill="white" stroke="#102237" stroke-width="2.3"/>
+        <path d="M23 17V26H30" stroke="#0c877e" stroke-width="3" fill="none"/>
+      </svg>LocalLingo
+    </div>
+    <nav aria-label="Workspaces">
+      <div class="eyebrow">Workspace</div>
+      <button class="nav-tab active" data-tab="translator" aria-current="page">Translator</button>
+      <button class="nav-tab" data-tab="proposals">Proposal Studio</button>
+      <button class="nav-tab" data-tab="glossary">Glossary &amp; Context</button>
+      <div class="eyebrow">Management</div>
+      <button class="nav-tab" data-tab="packs">Language Packs</button>
+      <button class="nav-tab" data-tab="evaluation">Evaluation Dashboard</button>
+    </nav>
+    <div class="landscape" aria-hidden="true">
+      <svg viewBox="0 0 244 170" fill="none" stroke="currentColor" stroke-width="1.2">
+        <circle cx="162" cy="68" r="24" fill="#244457" stroke="#569b9e"/>
+        <path d="M162 35V24M179 39L185 29M192 51L202 45M196 68H207M133 51L123 45M145 39L139 29M63 53h27m-39 9h20m135 24h27M0 91L55 73 102 95 160 71 244 107V170H0Z" fill="#102237"/>
+        <path d="M0 91L55 73 102 95 160 71 244 107M0 119L70 93 132 112 193 89 244 119"/>
+        <g stroke="#528f97" fill="#132b40"><path d="M0 114L112 94 151 143 0 169ZM127 95L209 110 244 157 165 143Z"/>
+        <path d="M9 113L43 161M44 106L80 155M79 100L116 149M0 132L125 110M0 151L138 126M139 111L220 125M152 127L233 141M155 100L192 148M182 105L219 153"/></g>
+      </svg>
+    </div>
+    <div class="org"><span data-icon="sun"></span><div>SolYield<small>Localization workspace</small></div></div>
+  </aside>
+  <button id="shade" hidden aria-label="Dismiss navigation"></button>
+  <div class="app-shell">
+    <header class="topbar">
+      <button id="menu" aria-label="Toggle navigation" aria-controls="sidebar" aria-expanded="false" data-icon="menu"></button>
+      <span class="crumb"><span data-icon="grid"></span> Workspace <span aria-hidden="true">/</span> <strong id="crumb">Translator</strong></span>
+      <span class="compact-brand">LocalLingo</span>
+      <span class="system-model"><span data-icon="chip"></span><span id="global-model">Checking models…</span></span>
+      <span class="badge" id="offline" role="status">Checking packs…</span>
+    </header>
+    <main id="app-main" tabindex="-1">
+      <div class="page-title"><h1 id="workspace">Translator</h1><p id="subtitle"></p></div>
+      <p id="startup" role="status">Checking local assets and restoring saved work…</p>
+      <section id="view-translator" class="view-panel"></section>
+      <section id="view-proposals" class="view-panel" hidden></section>
+      <section id="view-glossary" class="view-panel" hidden></section>
+      <section id="view-packs" class="view-panel" hidden></section>
+      <section id="view-evaluation" class="view-panel" hidden></section>
+    </main>
+  </div>
   <script type="module" src="/src/main.js"></script>
 </body>
 </html>

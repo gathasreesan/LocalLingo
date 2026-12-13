@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "DEMO-P-006",
+  "customerId": "DEMO-C-006",
+  "customerName": "Demo Customer 06",
+  "siteId": "DEMO-PV-1006",
+  "plantCapacityKWp": 250,
+  "plantCategory": "industrial",
+  "mountingType": "ground_mounted",
+  "serviceFrequency": "monthly",
+  "hasBattery": true,
+  "batteryCapacityKWh": 100,
+  "currency": "INR",
+  "discountPercent": 7.5,
+  "taxPercent": 18,
+  "validUntil": "2027-01-16",
+  "services": [
+    {
+      "serviceId": "panel_cleaning",
+      "quantity": 12,
+      "unitPrice": 8500
+    },
+    {
+      "serviceId": "inverter_inspection",
+      "quantity": 6,
+      "unitPrice": 3400
+    },
+    {
+      "serviceId": "electrical_test",
+      "quantity": 4,
+      "unitPrice": 2500
+    },
+    {
+      "serviceId": "battery_inspection",
+      "quantity": 2,
+      "unitPrice": 2000
+    },
+    {
+      "serviceId": "performance_review",
+      "quantity": 1,
+      "unitPrice": 1800
+    },
+    {
+      "serviceId": "monitoring",
+      "quantity": 12,
+      "unitPrice": 500
+    }
+  ]
+}

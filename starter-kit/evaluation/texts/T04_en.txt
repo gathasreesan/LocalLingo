@@ -1,0 +1,1 @@
+The string is damaged. Inspect it before continuing.

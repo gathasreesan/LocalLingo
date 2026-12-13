@@ -1,0 +1,1 @@
+Why did electricity generation from inverter INV-03 decrease by 20% today? The plant generated 125.4 kWh less than expected. Check whether the solar string is faulty or the inverter was offline.

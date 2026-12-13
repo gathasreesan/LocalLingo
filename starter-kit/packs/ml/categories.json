@@ -1,0 +1,11 @@
+{
+  "locale": "ml",
+  "translations": {
+    "plantCategory": {
+      "residential": "ഗാർഹിക",
+      "commercial": "വാണിജ്യ",
+      "industrial": "വ്യാവസായിക"
+    }
+  },
+  "note": "Illustrative seed; missing entries must be translated and reviewed."
+}

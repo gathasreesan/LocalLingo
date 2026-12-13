@@ -1,0 +1,75 @@
+{
+  "note": "Context definitions to guide selection of terminology. Add localized terms in the chosen pack; do not globally replace ambiguous words.",
+  "entries": [
+    {
+      "term": "string",
+      "domain": "solar",
+      "sense": "series-connected PV modules"
+    },
+    {
+      "term": "string",
+      "domain": "general",
+      "sense": "thread, cord or text depending on context"
+    },
+    {
+      "term": "plant",
+      "domain": "solar",
+      "sense": "power generation installation"
+    },
+    {
+      "term": "plant",
+      "domain": "general",
+      "sense": "living organism or factory depending on context"
+    },
+    {
+      "term": "charge",
+      "domain": "battery_management",
+      "sense": "battery charging or state of charge"
+    },
+    {
+      "term": "charge",
+      "domain": "billing",
+      "sense": "fee or financial amount"
+    },
+    {
+      "term": "export",
+      "domain": "solar",
+      "sense": "electricity supplied to grid"
+    },
+    {
+      "term": "export",
+      "domain": "general",
+      "sense": "transfer of goods or files"
+    },
+    {
+      "term": "trip",
+      "domain": "solar",
+      "sense": "protective electrical interruption"
+    },
+    {
+      "term": "trip",
+      "domain": "general",
+      "sense": "journey"
+    },
+    {
+      "term": "generation",
+      "domain": "solar",
+      "sense": "electrical energy production"
+    },
+    {
+      "term": "generation",
+      "domain": "general",
+      "sense": "group of people of similar age"
+    },
+    {
+      "term": "cell",
+      "domain": "battery_management",
+      "sense": "electrochemical unit"
+    },
+    {
+      "term": "cell",
+      "domain": "general",
+      "sense": "spreadsheet field or biological cell"
+    }
+  ]
+}

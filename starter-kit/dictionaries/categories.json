@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 1,
+  "sourceLocale": "en",
+  "translations": {
+    "en": {
+      "plantCategory": {
+        "residential": "Residential",
+        "commercial": "Commercial",
+        "industrial": "Industrial"
+      },
+      "mountingType": {
+        "rooftop": "Rooftop",
+        "ground_mounted": "Ground-mounted"
+      },
+      "serviceFrequency": {
+        "monthly": "Monthly",
+        "quarterly": "Quarterly",
+        "half_yearly": "Half-yearly",
+        "annual": "Annual"
+      },
+      "serviceId": {
+        "panel_cleaning": "Solar panel cleaning",
+        "inverter_inspection": "Inverter inspection",
+        "electrical_test": "Electrical safety testing",
+        "battery_inspection": "Battery inspection",
+        "performance_review": "Performance review",
+        "monitoring": "Remote monitoring"
+      }
+    },
+    "hi": {
+      "plantCategory": {
+        "residential": "आवासीय",
+        "commercial": "व्यावसायिक",
+        "industrial": "औद्योगिक"
+      }
+    },
+    "ml": {
+      "plantCategory": {
+        "residential": "ഗാർഹിക",
+        "commercial": "വാണിജ്യ",
+        "industrial": "വ്യാവസായിക"
+      }
+    },
+    "ta": {
+      "plantCategory": {
+        "residential": "குடியிருப்பு",
+        "commercial": "வணிக",
+        "industrial": "தொழில்துறை"
+      }
+    },
+    "sw": {
+      "plantCategory": {
+        "residential": "Makazi",
+        "commercial": "Biashara",
+        "industrial": "Viwanda"
+      }
+    }
+  },
+  "note": "Regional entries are illustrative seed translations, not authoritative. Missing entries may be generated locally, edited and saved. Context-specific wording is allowed."
+}

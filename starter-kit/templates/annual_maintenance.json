@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "templateId": "annual_maintenance",
+  "sourceLocale": "en",
+  "title": "Annual solar maintenance proposal",
+  "variables": {
+    "customerName": {
+      "type": "literal",
+      "source": "customerName"
+    },
+    "proposalId": {
+      "type": "literal",
+      "source": "proposalId"
+    },
+    "siteId": {
+      "type": "literal",
+      "source": "siteId"
+    },
+    "capacity": {
+      "type": "number",
+      "source": "plantCapacityKWp"
+    },
+    "category": {
+      "type": "enum",
+      "source": "plantCategory",
+      "dictionary": "plantCategory"
+    },
+    "mounting": {
+      "type": "enum",
+      "source": "mountingType",
+      "dictionary": "mountingType"
+    },
+    "frequency": {
+      "type": "enum",
+      "source": "serviceFrequency",
+      "dictionary": "serviceFrequency"
+    },
+    "batteryCapacity": {
+      "type": "number",
+      "source": "batteryCapacityKWh"
+    },
+    "validUntil": {
+      "type": "date",
+      "source": "validUntil"
+    },
+    "discount": {
+      "type": "number",
+      "source": "discountPercent"
+    }
+  },
+  "blocks": [
+    {
+      "id": "recipient",
+      "type": "text",
+      "sourceText": "Prepared for {{customerName}}. Proposal reference: {{proposalId}}."
+    },
+    {
+      "id": "intro",
+      "type": "text",
+      "sourceText": "We propose scheduled maintenance for the {{capacity}} kWp {{category}} solar plant at site {{siteId}}."
+    },
+    {
+      "id": "schedule",
+      "type": "text",
+      "sourceText": "Service frequency: {{frequency}}."
+    },
+    {
+      "id": "battery",
+      "type": "conditionalText",
+      "sourceText": "Battery inspection is included for the {{batteryCapacity}} kWh storage system.",
+      "visibleWhen": {
+        "field": "hasBattery",
+        "equals": true
+      }
+    },
+    {
+      "id": "services",
+      "type": "serviceTable",
+      "sourceText": "Proposed services",
+      "repeatFrom": "services",
+      "columns": [
+        {
+          "id": "serviceId",
+          "sourceText": "Service",
+          "type": "enum",
+          "dictionary": "serviceId"
+        },
+        {
+          "id": "quantity",
+          "sourceText": "Quantity",
+          "type": "number"
+        },
+        {
+          "id": "unitPrice",
+          "sourceText": "Unit price",
+          "type": "currency"
+        },
+        {
+          "id": "lineTotal",
+          "sourceText": "Line total",
+          "type": "currency",
+          "calculated": true
+        }
+      ]
+    },
+    {
+      "id": "totals",
+      "type": "totals",
+      "labels": {
+        "subtotal": "Subtotal",
+        "discount": "Discount",
+        "tax": "Tax",
+        "total": "Total proposal value"
+      }
+    },
+    {
+      "id": "validity",
+      "type": "text",
+      "sourceText": "This offer is valid until {{validUntil}}."
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "locale": "hi",
+  "translations": {
+    "plantCategory": {
+      "residential": "आवासीय",
+      "commercial": "व्यावसायिक",
+      "industrial": "औद्योगिक"
+    }
+  },
+  "note": "Illustrative seed; missing entries must be translated and reviewed."
+}

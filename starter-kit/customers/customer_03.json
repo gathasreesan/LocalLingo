@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "DEMO-P-003",
+  "customerId": "DEMO-C-003",
+  "customerName": "Demo Customer 03",
+  "siteId": "DEMO-PV-1003",
+  "plantCapacityKWp": 150,
+  "plantCategory": "industrial",
+  "mountingType": "rooftop",
+  "serviceFrequency": "monthly",
+  "hasBattery": false,
+  "batteryCapacityKWh": 0,
+  "currency": "INR",
+  "discountPercent": 10,
+  "taxPercent": 18,
+  "validUntil": "2027-01-13",
+  "services": [
+    {
+      "serviceId": "panel_cleaning",
+      "quantity": 12,
+      "unitPrice": 5500
+    },
+    {
+      "serviceId": "inverter_inspection",
+      "quantity": 4,
+      "unitPrice": 3000
+    },
+    {
+      "serviceId": "electrical_test",
+      "quantity": 2,
+      "unitPrice": 2400
+    }
+  ]
+}

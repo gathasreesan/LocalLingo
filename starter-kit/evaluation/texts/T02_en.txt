@@ -1,0 +1,1 @@
+Battery SOC fell from 85% to 20%. The meter showed -2.5 kW during grid export. Alarm 039 is still active. Do not restart the equipment until the insulation fault is resolved.

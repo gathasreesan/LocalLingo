@@ -10,6 +10,8 @@ dist-ssr/
 # Large model & runtime binaries
 *.onnx
 *.onnx_data
+*.onnx.data
+experiments/*/model/
 *.bin
 *.safetensors
 *.gguf
@@ -39,3 +41,11 @@ npm-debug.log*
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Submission archive & large downloadable tokenizer JSONs (restored by scripts/download-models.ps1)
+Source_Code.zip
+public/models/**/tokenizer_src.json
+public/models/**/tokenizer_tgt.json
+public/models/opus-mt-ml-en/tokenizer.json
+public/models/opus-mt-en-hi/tokenizer.json
+public/models/opus-mt-hi-en/tokenizer.json

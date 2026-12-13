@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "note": "Illustrative logical registry, not installed models. Complete artifact paths, licenses, versions, SHA-256 and sizes in the submission. Validate both directions and mobile support.",
+  "packs": [
+    {
+      "locale": "ml",
+      "version": "0.1-example",
+      "directions": [
+        "en-ml",
+        "ml-en"
+      ],
+      "dependencies": [
+        "indic-en",
+        "en-indic"
+      ],
+      "categories": "ml/categories.json",
+      "glossary": "ml/glossary.json"
+    },
+    {
+      "locale": "hi",
+      "version": "0.1-example",
+      "directions": [
+        "en-hi",
+        "hi-en"
+      ],
+      "dependencies": [
+        "indic-en",
+        "en-indic"
+      ],
+      "categories": "hi/categories.json",
+      "glossary": "hi/glossary.json"
+    },
+    {
+      "locale": "ta",
+      "version": "0.1-example",
+      "directions": [
+        "en-ta",
+        "ta-en"
+      ],
+      "dependencies": [
+        "indic-en",
+        "en-indic"
+      ],
+      "categories": "ta/categories.json",
+      "glossary": "ta/glossary.json"
+    },
+    {
+      "locale": "sw",
+      "version": "0.1-example",
+      "directions": [
+        "en-sw",
+        "sw-en"
+      ],
+      "dependencies": [
+        "en-sw",
+        "sw-en"
+      ],
+      "categories": "sw/categories.json",
+      "glossary": "sw/glossary.json"
+    }
+  ],
+  "assets": [
+    {
+      "id": "indic-en",
+      "candidate": "IndicTrans2",
+      "status": "not_supplied"
+    },
+    {
+      "id": "en-indic",
+      "candidate": "IndicTrans2",
+      "status": "not_supplied"
+    },
+    {
+      "id": "en-sw",
+      "candidate": "OPUS-MT/Marian (verify exact checkpoint)",
+      "status": "not_supplied"
+    },
+    {
+      "id": "sw-en",
+      "candidate": "OPUS-MT/Marian (verify exact checkpoint)",
+      "status": "not_supplied"
+    }
+  ]
+}

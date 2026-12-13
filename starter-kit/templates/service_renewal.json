@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "templateId": "service_renewal",
+  "sourceLocale": "en",
+  "title": "Solar service renewal proposal",
+  "variables": {
+    "customerName": {
+      "type": "literal",
+      "source": "customerName"
+    },
+    "proposalId": {
+      "type": "literal",
+      "source": "proposalId"
+    },
+    "siteId": {
+      "type": "literal",
+      "source": "siteId"
+    },
+    "capacity": {
+      "type": "number",
+      "source": "plantCapacityKWp"
+    },
+    "category": {
+      "type": "enum",
+      "source": "plantCategory",
+      "dictionary": "plantCategory"
+    },
+    "mounting": {
+      "type": "enum",
+      "source": "mountingType",
+      "dictionary": "mountingType"
+    },
+    "frequency": {
+      "type": "enum",
+      "source": "serviceFrequency",
+      "dictionary": "serviceFrequency"
+    },
+    "batteryCapacity": {
+      "type": "number",
+      "source": "batteryCapacityKWh"
+    },
+    "validUntil": {
+      "type": "date",
+      "source": "validUntil"
+    },
+    "discount": {
+      "type": "number",
+      "source": "discountPercent"
+    }
+  },
+  "blocks": [
+    {
+      "id": "recipient",
+      "type": "text",
+      "sourceText": "Prepared for {{customerName}}. Proposal reference: {{proposalId}}."
+    },
+    {
+      "id": "intro",
+      "type": "text",
+      "sourceText": "Dear {{customerName}}, we are pleased to offer renewal of maintenance services for your {{category}} solar plant."
+    },
+    {
+      "id": "frequency",
+      "type": "text",
+      "sourceText": "The proposed service frequency is {{frequency}}."
+    },
+    {
+      "id": "discount",
+      "type": "text",
+      "sourceText": "The proposed discount is {{discount}}% of the subtotal."
+    },
+    {
+      "id": "services",
+      "type": "serviceTable",
+      "sourceText": "Proposed services",
+      "repeatFrom": "services",
+      "columns": [
+        {
+          "id": "serviceId",
+          "sourceText": "Service",
+          "type": "enum",
+          "dictionary": "serviceId"
+        },
+        {
+          "id": "quantity",
+          "sourceText": "Quantity",
+          "type": "number"
+        },
+        {
+          "id": "unitPrice",
+          "sourceText": "Unit price",
+          "type": "currency"
+        },
+        {
+          "id": "lineTotal",
+          "sourceText": "Line total",
+          "type": "currency",
+          "calculated": true
+        }
+      ]
+    },
+    {
+      "id": "totals",
+      "type": "totals",
+      "labels": {
+        "subtotal": "Subtotal",
+        "discount": "Discount",
+        "tax": "Tax",
+        "total": "Total proposal value"
+      }
+    },
+    {
+      "id": "battery",
+      "type": "conditionalText",
+      "sourceText": "Battery maintenance is included in the proposed scope.",
+      "visibleWhen": {
+        "field": "hasBattery",
+        "equals": true
+      }
+    },
+    {
+      "id": "validity",
+      "type": "text",
+      "sourceText": "This offer is valid until {{validUntil}}."
+    }
+  ]
+}

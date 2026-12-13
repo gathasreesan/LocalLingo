@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>IndicTrans2 ml-&gt;en Isolated WASM PoC</title>
+</head>
+<body>
+  <h1>IndicTrans2 200M INT8 WASM PoC (ml -&gt; en)</h1>
+  <textarea id="input" rows="4" cols="70">ഇൻവെർട്ടർ INV-03 ഗ്രിഡ് കയറ്റുമതി സമയത്ത് ബന്ധം വിച്ഛേദിക്കരുത്.</textarea>
+  <br />
+  <button id="runBtn" type="button">Translate (ml -&gt; en)</button>
+  <pre id="status">Idle</pre>
+  <pre id="output"></pre>
+  <script type="module">
+    import { loadIndicTrans2Model, translateWithIndicTrans2 } from './indictransEngine.js';
+
+    window.__indicTransPoc = {
+      loadModel: loadIndicTrans2Model,
+      translate: translateWithIndicTrans2,
+    };
+
+    const statusEl = document.getElementById('status');
+    const outputEl = document.getElementById('output');
+    document.getElementById('runBtn').addEventListener('click', async () => {
+      statusEl.textContent = 'Running...';
+      try {
+        const res = await translateWithIndicTrans2(document.getElementById('input').value);
+        statusEl.textContent = JSON.stringify(res.metrics);
+        outputEl.textContent = JSON.stringify(res, null, 2);
+      } catch (err) {
+        statusEl.textContent = `ERROR: ${err?.message || err}`;
+      }
+    });
+  </script>
+</body>
+</html>

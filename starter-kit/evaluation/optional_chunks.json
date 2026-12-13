@@ -1,0 +1,23 @@
+{
+  "note": "Optional chunk-mode test; no agent or audio. Feed fragments in order; buffer incomplete expressions and emit meaningful translated segments.",
+  "sourceLanguage": "en",
+  "targetLanguage": "any installed regional language",
+  "context": {
+    "domain": "battery_management",
+    "protectedTerms": [
+      "125.4 kWh",
+      "-2.5 kW",
+      "INV-03"
+    ]
+  },
+  "chunks": [
+    "INV-",
+    "03 exported 125.",
+    "4 kWh today. ",
+    "The meter showed -",
+    "2.5 kW. ",
+    "Do not restart until the fault is resolved."
+  ],
+  "intervalMs": 400,
+  "endOfInput": true
+}

@@ -1,0 +1,209 @@
+{
+  "timestamp": "2026-12-13T05:21:25.733Z",
+  "modelSizes": {
+    "marianMlEnBytes": 146658332,
+    "marianMlEnMiB": 139.86,
+    "indicTrans2IndicEnInt8Bytes": 261721223,
+    "indicTrans2IndicEnInt8MiB": 249.6
+  },
+  "indicTrans2ColdLoad": {
+    "loadMs": 3302.5,
+    "onnxBytes": 233935349,
+    "numLayers": 18,
+    "srcDictSize": 122706,
+    "tgtDictSize": 32296
+  },
+  "marianColdLoadMs": 5571.4,
+  "blockedExternalRequests": [],
+  "consoleErrors": [],
+  "comparisons": [
+    {
+      "id": "C01_general_cold",
+      "category": "general",
+      "src": "കനത്ത മഴയെ തുടർന്ന് ഉച്ചയ്ക്ക് ശേഷം എല്ലാ ക്ലാസുകളും നിർത്തിവച്ചു.",
+      "expectedMeaning": "Due to heavy rain, all classes were suspended after noon.",
+      "marianBaseline": "After the heavy rain, all classes were stopped.",
+      "marianBaselineMs": 243.1,
+      "marianEnhanced": "After the heavy rain, all classes were stopped.",
+      "marianEnhancedMs": 191.9,
+      "marianEnhancedReview": false,
+      "marianCheck": {
+        "structuralPass": true,
+        "semanticHintsOk": true,
+        "issues": []
+      },
+      "indicTrans2": "All classes were suspended after noon due to heavy rain.",
+      "indicTrans2Ms": 463.3,
+      "indicTrans2TtftMs": 98.5,
+      "indicTrans2Check": {
+        "structuralPass": true,
+        "semanticHintsOk": true,
+        "issues": []
+      }
+    },
+    {
+      "id": "C02_general_warm",
+      "category": "general",
+      "src": "അറ്റകുറ്റപ്പണികൾക്കായി നാളെ രാവിലെ ഒമ്പത് മണിക്ക് ഓഫീസ് തുറക്കും.",
+      "expectedMeaning": "The office will open tomorrow morning at nine for maintenance.",
+      "marianBaseline": "Tomorrow morning at nine tomorrow morning at the end of the line.",
+      "marianBaselineMs": 231.7,
+      "marianEnhanced": "Tomorrow morning at nine tomorrow morning at the end of the line.",
+      "marianEnhancedMs": 248.2,
+      "marianEnhancedReview": false,
+      "marianCheck": {
+        "structuralPass": true,
+        "semanticHintsOk": true,
+        "issues": []
+      },
+      "indicTrans2": "The office will be open at 9 am tomorrow for repairs.",
+      "indicTrans2Ms": 565.6,
+      "indicTrans2TtftMs": 104.6,
+      "indicTrans2Check": {
+        "structuralPass": true,
+        "semanticHintsOk": true,
+        "issues": []
+      }
+    },
+    {
+      "id": "C03_solar_export_temp",
+      "category": "solar_negation_threshold",
+      "src": "ഗ്രിഡ് കയറ്റുമതി സജീവമായിരിക്കുമ്പോൾ ഇൻവെർട്ടറിന്റെ താപനില 65 ഡിഗ്രി കവിയരുത്.",
+      "expectedMeaning": "The inverter temperature must not exceed 65 degrees while grid export is active.",
+      "marianBaseline": "When the track is active, the temperature of the insurance supply should not be over 65 degrees.",
+      "marianBaselineMs": 351.1,
+      "marianEnhanced": "The temperature of the indator when the frame is active 65 Don't get a degree.",
+      "marianEnhancedMs": 892.8,
+      "marianEnhancedReview": true,
+      "marianCheck": {
+        "structuralPass": true,
+        "semanticHintsOk": false,
+        "issues": [
+          "missing_term:grid export",
+          "missing_term:inverter"
+        ]
+      },
+      "indicTrans2": "The temperature of the inverter should not exceed 65 degrees when the grid export is active.",
+      "indicTrans2Ms": 575.7,
+      "indicTrans2TtftMs": 116.3,
+      "indicTrans2Check": {
+        "structuralPass": true,
+        "semanticHintsOk": true,
+        "issues": []
+      }
+    },
+    {
+      "id": "C04_negated_disconnect_id_signed",
+      "category": "negation_disconnect_id_unit",
+      "src": "ബാറ്ററി ചാർജ് -2.5 kW ആയിരിക്കുമ്പോൾ ഇൻവെർട്ടർ INV-03 ബന്ധം വിച്ഛേദിക്കരുത്.",
+      "expectedMeaning": "Do not disconnect inverter INV-03 when battery charge is -2.5 kW.",
+      "marianBaseline": "When battery is responsible for -  but not to cut off the connection when it is in effect, the insurance company should not be broken.",
+      "marianBaselineMs": 502.1,
+      "marianEnhanced": "battery charge -2.5 kW When initter INV-03 Don't break your relationship.",
+      "marianEnhancedMs": 551.7,
+      "marianEnhancedReview": true,
+      "marianCheck": {
+        "structuralPass": true,
+        "semanticHintsOk": false,
+        "issues": [
+          "missing_disconnect_verb",
+          "missing_term:inverter"
+        ]
+      },
+      "indicTrans2": "Do not disconnect the inverter INV-03 when the battery charge is 2.5 kW.",
+      "indicTrans2Ms": 653.2,
+      "indicTrans2TtftMs": 130.6,
+      "indicTrans2Check": {
+        "structuralPass": false,
+        "semanticHintsOk": false,
+        "issues": [
+          "missing_signed_unit:-2.5 kW"
+        ]
+      }
+    },
+    {
+      "id": "C05_connect_threshold_pct",
+      "category": "connect_threshold",
+      "src": "വോൾട്ടേജ് 20% നു താഴെയാണെങ്കിൽ മാത്രം ബാക്കപ്പ് ചാർജർ ബന്ധിപ്പിക്കുക.",
+      "expectedMeaning": "Connect the backup charger only if the voltage is below 20%.",
+      "marianBaseline": "If the card is under 20%, connect the bus to the busator only.",
+      "marianBaselineMs": 335.1,
+      "marianEnhanced": "_Controm 20% If you are under, connect to the BPD.",
+      "marianEnhancedMs": 713.6,
+      "marianEnhancedReview": true,
+      "marianCheck": {
+        "structuralPass": true,
+        "semanticHintsOk": true,
+        "issues": []
+      },
+      "indicTrans2": "Only connect the backup charger if the voltage is below 20 percent.",
+      "indicTrans2Ms": 443.8,
+      "indicTrans2TtftMs": 113.5,
+      "indicTrans2Check": {
+        "structuralPass": false,
+        "semanticHintsOk": false,
+        "issues": [
+          "missing_num:20%"
+        ]
+      }
+    },
+    {
+      "id": "C06_disconnect_date_solar",
+      "category": "disconnect_date",
+      "src": "തകരാർ കണ്ടാൽ 2026-08-15 മുൻപായി സോളാർ പാനൽ ശൃംഖലയിൽ നിന്ന് വേർപെടുത്തുക.",
+      "expectedMeaning": "If a fault is seen, disconnect the solar panel from the grid before 2026-08-15.",
+      "marianBaseline": "When you see the brokener, separate from the Sombult network before 206.",
+      "marianBaselineMs": 418.6,
+      "marianEnhanced": "If you see a broken guy, 2026-08-15 Clear the old-subt network from before.",
+      "marianEnhancedMs": 754.2,
+      "marianEnhancedReview": true,
+      "marianCheck": {
+        "structuralPass": true,
+        "semanticHintsOk": false,
+        "issues": [
+          "missing_disconnect_verb",
+          "missing_term:solar panel"
+        ]
+      },
+      "indicTrans2": "If you see a fault, disconnect the solar panel from the network before 2026 / 08 / 15.",
+      "indicTrans2Ms": 702.1,
+      "indicTrans2TtftMs": 128,
+      "indicTrans2Check": {
+        "structuralPass": false,
+        "semanticHintsOk": false,
+        "issues": [
+          "missing_date:2026-08-15"
+        ]
+      }
+    },
+    {
+      "id": "C07_import_direction_pct",
+      "category": "import_direction",
+      "src": "സൗര പാനൽ കാര്യക്ഷമത 85% എത്തുമ്പോൾ ഗ്രിഡ് ഇറക്കുമതി കുറയ്ക്കുക.",
+      "expectedMeaning": "Reduce grid import when solar panel efficiency reaches 85%.",
+      "marianBaseline": "When the sun-to-do process is over, reduce the supply when it is up to 85%.",
+      "marianBaselineMs": 433,
+      "marianEnhanced": "The sun's setting is a matter of time. 85% When you arrive, reduce the supply.",
+      "marianEnhancedMs": 728.1,
+      "marianEnhancedReview": true,
+      "marianCheck": {
+        "structuralPass": true,
+        "semanticHintsOk": false,
+        "issues": [
+          "missing_term:grid import",
+          "missing_term:solar panel"
+        ]
+      },
+      "indicTrans2": "Reduce grid imports when solar panel efficiency reaches 85 percent.",
+      "indicTrans2Ms": 418.4,
+      "indicTrans2TtftMs": 94.1,
+      "indicTrans2Check": {
+        "structuralPass": false,
+        "semanticHintsOk": false,
+        "issues": [
+          "missing_num:85%"
+        ]
+      }
+    }
+  ]
+}

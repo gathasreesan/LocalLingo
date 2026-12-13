@@ -1,0 +1,240 @@
+[
+  {
+    "id": "indictrans2-en-indic-int8",
+    "type": "model",
+    "engineFamily": "indictrans2",
+    "shared": true,
+    "directions": [
+      "en-ml",
+      "en-hi"
+    ],
+    "version": "a444d6e-int8",
+    "sourceRepo": "hari31416/indictrans2-en-indic-dist-200M-ONNX-int8",
+    "upstreamRepo": "ai4bharat/indictrans2-en-indic-dist-200M",
+    "license": "MIT",
+    "files": [
+      {
+        "path": "/models/indictrans2-en-indic-int8/README.md",
+        "size": 8342,
+        "sha256": "026492b5e577c36de7f30ec0fbca5058934ff448cd85c3f17a6dc71f28af951d"
+      },
+      {
+        "path": "/models/indictrans2-en-indic-int8/config.json",
+        "size": 1371,
+        "sha256": "1429519f3b36f8bab631ed632b328a3422c19c4225c825dcde27c545746f475e"
+      },
+      {
+        "path": "/models/indictrans2-en-indic-int8/decoder_model.onnx",
+        "size": 2037502,
+        "sha256": "58c0fafb7ba0f343acba8643a386fab08143d49ef24472cefaecc87080f44e75"
+      },
+      {
+        "path": "/models/indictrans2-en-indic-int8/decoder_shared.onnx.data",
+        "size": 203048944,
+        "sha256": "902314746ac629ae2ff584709c03eecdb0b3f7be4fb70ce0ff1bfbe66f14e574"
+      },
+      {
+        "path": "/models/indictrans2-en-indic-int8/decoder_with_past_model.onnx",
+        "size": 1850479,
+        "sha256": "a2e9a87ff7563f5fc87fe8102188be37fb66771cf30970e649ca67be7f895497"
+      },
+      {
+        "path": "/models/indictrans2-en-indic-int8/encoder_model.onnx",
+        "size": 831399,
+        "sha256": "87c3d6c6fbc48d9d7081927f3bd59915d5443a06cb63460e0d3705bae74de5a9"
+      },
+      {
+        "path": "/models/indictrans2-en-indic-int8/encoder_model.onnx.data",
+        "size": 73791488,
+        "sha256": "71a4d119514411a3cb3f9d76d2d88d5c4eac7c8e907397d62d5b29e2468a0c16"
+      },
+      {
+        "path": "/models/indictrans2-en-indic-int8/generation_config.json",
+        "size": 163,
+        "sha256": "6c8b29ae72e680d5a2d9e849567f6f556d3f4e9bbd42434964a646f49b556972"
+      },
+      {
+        "path": "/models/indictrans2-en-indic-int8/special_tokens_map.json",
+        "size": 96,
+        "sha256": "9046da57c270c8e74d0f38832b4adce269c9d914ef21d2a0925e7772152dd793"
+      },
+      {
+        "path": "/models/indictrans2-en-indic-int8/tokenizer_config.json",
+        "size": 1106,
+        "sha256": "283f76ffdd7e553ec7f108ad8eeb0124052db4bdadd924b3c291c591c8dd6625"
+      },
+      {
+        "path": "/models/indictrans2-en-indic-int8/tokenizer_meta.json",
+        "size": 70,
+        "sha256": "9f18574a040d815695f98ac53e7d8ca18ae38b90a339eb59301690fccfc62437"
+      },
+      {
+        "path": "/models/indictrans2-en-indic-int8/tokenizer_src.json",
+        "size": 3906621,
+        "sha256": "ac1930c411028ba3a7929f35bc7f62d2e5e837ca24150b661de4f4606469eeca"
+      },
+      {
+        "path": "/models/indictrans2-en-indic-int8/tokenizer_tgt.json",
+        "size": 23869629,
+        "sha256": "51b05cd37636765e158146534d54452be558df32c6ab06ba4caeecdd0266a580"
+      }
+    ]
+  },
+  {
+    "id": "indictrans2-indic-en-int8",
+    "type": "model",
+    "engineFamily": "indictrans2",
+    "shared": true,
+    "directions": [
+      "ml-en",
+      "hi-en"
+    ],
+    "version": "a7ecdc0-int8",
+    "sourceRepo": "hari31416/indictrans2-indic-en-dist-200M-ONNX-int8",
+    "upstreamRepo": "ai4bharat/indictrans2-indic-en-dist-200M",
+    "license": "MIT",
+    "files": [
+      {
+        "path": "/models/indictrans2-indic-en-int8/README.md",
+        "size": 6788,
+        "sha256": "99bb2de620785621f2d9e5cc5b940244e14d9de99c1d96d6f41a86a0c762e44b"
+      },
+      {
+        "path": "/models/indictrans2-indic-en-int8/config.json",
+        "size": 1370,
+        "sha256": "7268e8cc0fb12d2791d5380595eb44039d03a2066c995f99a1bcc9da8d1100a6"
+      },
+      {
+        "path": "/models/indictrans2-indic-en-int8/decoder_model.onnx",
+        "size": 1585382,
+        "sha256": "845cdbaf0ee97d3c8ddff249a2e2d6e475d7ae1781157fcc6d0d651405bb8dd6"
+      },
+      {
+        "path": "/models/indictrans2-indic-en-int8/decoder_shared.onnx.data",
+        "size": 110052040,
+        "sha256": "abe939ce4d60bcbb9744790640188686c8af084083eb50d63bdbb7266a325d9a"
+      },
+      {
+        "path": "/models/indictrans2-indic-en-int8/decoder_with_past_model.onnx",
+        "size": 1398395,
+        "sha256": "bcc818db56bc681fab2d50ca31b99dbcb5f82abbce4dccc92946edf5906fa86e"
+      },
+      {
+        "path": "/models/indictrans2-indic-en-int8/encoder_model.onnx",
+        "size": 831436,
+        "sha256": "79dd1c3d9f90f8bbd48effcc2d150616ac3a97525c8081481f14cd5095567ca6"
+      },
+      {
+        "path": "/models/indictrans2-indic-en-int8/encoder_model.onnx.data",
+        "size": 120068096,
+        "sha256": "6c402df00dfc45a69607e0231e1e5fd884508b19ca664836c94dd61bfa1ba137"
+      },
+      {
+        "path": "/models/indictrans2-indic-en-int8/generation_config.json",
+        "size": 163,
+        "sha256": "6c8b29ae72e680d5a2d9e849567f6f556d3f4e9bbd42434964a646f49b556972"
+      },
+      {
+        "path": "/models/indictrans2-indic-en-int8/tokenizer_config.json",
+        "size": 1105,
+        "sha256": "b0c7ac8aeb57d54d079494ce726563cc37398e698086104bd06b5aa5b69a775d"
+      },
+      {
+        "path": "/models/indictrans2-indic-en-int8/tokenizer_meta.json",
+        "size": 70,
+        "sha256": "3e4a3e3131ae95cfd8a84d0de5ca1b00a06752fcebae44b3e641c909166d7d1d"
+      },
+      {
+        "path": "/models/indictrans2-indic-en-int8/tokenizer_src.json",
+        "size": 23876630,
+        "sha256": "d15ba1265a61b3b66122aab74e888442093a2c711f51b0f9896108661e1d346c"
+      },
+      {
+        "path": "/models/indictrans2-indic-en-int8/tokenizer_tgt.json",
+        "size": 3899748,
+        "sha256": "053e948b03403ad9adc43a08e7e5c5d83854fffeddf1aae85e3ca82258698575"
+      }
+    ]
+  },
+  {
+    "id": "indictrans2-indic-indic-int8",
+    "type": "model",
+    "engineFamily": "indictrans2",
+    "shared": true,
+    "directions": [
+      "ml-hi",
+      "hi-ml"
+    ],
+    "version": "main-int8",
+    "sourceRepo": "hari31416/indictrans2-indic-indic-dist-320M-ONNX-int8",
+    "upstreamRepo": "ai4bharat/indictrans2-indic-indic-dist-320M",
+    "license": "MIT",
+    "files": [
+      {
+        "path": "/models/indictrans2-indic-indic-int8/README.md",
+        "size": 8907,
+        "sha256": "e413bda06d1614913f6525dcabe2b2c73f8d4adcdb741448285d879fb0ded3be"
+      },
+      {
+        "path": "/models/indictrans2-indic-indic-int8/config.json",
+        "size": 1382,
+        "sha256": "26b4ea9e28ec600085f3b872506c31e61edac3b0523158806cf61c41332d6323"
+      },
+      {
+        "path": "/models/indictrans2-indic-indic-int8/decoder_model.onnx",
+        "size": 2037642,
+        "sha256": "33f6dd13aff20d67cb659cc534b918f947c75691c7ee54a5494406f757923092"
+      },
+      {
+        "path": "/models/indictrans2-indic-indic-int8/decoder_shared.onnx.data",
+        "size": 203048944,
+        "sha256": "5b35423deb71577d1bb95d7abb702042bdf5724846e8b21a8cb9f6757c54dfd7"
+      },
+      {
+        "path": "/models/indictrans2-indic-indic-int8/decoder_with_past_model.onnx",
+        "size": 1850619,
+        "sha256": "0f1f620993308f01f23460a60d534e3bd92e73d8d6e74141bcdb7ecbaaf86abb"
+      },
+      {
+        "path": "/models/indictrans2-indic-indic-int8/encoder_model.onnx",
+        "size": 831435,
+        "sha256": "0b965dfef8d5ba16603a9fbcc9d326acf6438e2768c52f6816004d9956e15810"
+      },
+      {
+        "path": "/models/indictrans2-indic-indic-int8/encoder_model.onnx.data",
+        "size": 120068096,
+        "sha256": "914b82d0a08240d8cc133034a0958733ffc4d98b13a69111029ed8a85a9c159b"
+      },
+      {
+        "path": "/models/indictrans2-indic-indic-int8/generation_config.json",
+        "size": 168,
+        "sha256": "8eed3ca41af1a8bcfc433db9444d8967d3fdf500239ad70adda780b701d2f3b2"
+      },
+      {
+        "path": "/models/indictrans2-indic-indic-int8/special_tokens_map.json",
+        "size": 96,
+        "sha256": "9046da57c270c8e74d0f38832b4adce269c9d914ef21d2a0925e7772152dd793"
+      },
+      {
+        "path": "/models/indictrans2-indic-indic-int8/tokenizer_config.json",
+        "size": 1109,
+        "sha256": "a6bccdb273564be33d9a648af19e89e44b7011716f72c45071b0e93a012f518b"
+      },
+      {
+        "path": "/models/indictrans2-indic-indic-int8/tokenizer_meta.json",
+        "size": 71,
+        "sha256": "6835ed2487318967fcc5669e153e5fcf138e3b73026130c8921fe59b7e3597c1"
+      },
+      {
+        "path": "/models/indictrans2-indic-indic-int8/tokenizer_src.json",
+        "size": 23876630,
+        "sha256": "d15ba1265a61b3b66122aab74e888442093a2c711f51b0f9896108661e1d346c"
+      },
+      {
+        "path": "/models/indictrans2-indic-indic-int8/tokenizer_tgt.json",
+        "size": 23869629,
+        "sha256": "51b05cd37636765e158146534d54452be558df32c6ab06ba4caeecdd0266a580"
+      }
+    ]
+  }
+]

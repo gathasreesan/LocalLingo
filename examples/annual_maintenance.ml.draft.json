@@ -1,0 +1,209 @@
+{
+  "exportKind": "locallingo-template-variant-draft",
+  "note": "Unapproved offline IndicTrans2 draft exported directly from Proposal Studio; human review/approval intentionally left unapproved (not fabricated).",
+  "variant": {
+    "schemaVersion": 1,
+    "templateId": "annual_maintenance",
+    "sourceLocale": "en",
+    "locale": "ml",
+    "status": "draft",
+    "sourceTitle": "Annual solar maintenance proposal",
+    "translatedTitle": "സൗരോർജ നിലയത്തിന്റെ വാർഷിക പരിപാലന നിർദേശം",
+    "variables": {
+      "customerName": {
+        "type": "literal",
+        "source": "customerName"
+      },
+      "proposalId": {
+        "type": "literal",
+        "source": "proposalId"
+      },
+      "siteId": {
+        "type": "literal",
+        "source": "siteId"
+      },
+      "capacity": {
+        "type": "number",
+        "source": "plantCapacityKWp"
+      },
+      "category": {
+        "type": "enum",
+        "source": "plantCategory",
+        "dictionary": "plantCategory"
+      },
+      "mounting": {
+        "type": "enum",
+        "source": "mountingType",
+        "dictionary": "mountingType"
+      },
+      "frequency": {
+        "type": "enum",
+        "source": "serviceFrequency",
+        "dictionary": "serviceFrequency"
+      },
+      "batteryCapacity": {
+        "type": "number",
+        "source": "batteryCapacityKWh"
+      },
+      "validUntil": {
+        "type": "date",
+        "source": "validUntil"
+      },
+      "discount": {
+        "type": "number",
+        "source": "discountPercent"
+      }
+    },
+    "blocks": [
+      {
+        "id": "recipient",
+        "type": "text",
+        "sourceText": "Prepared for {{customerName}}. Proposal reference: {{proposalId}}.",
+        "translatedText": "സ്വീകർത്താവ്: {{customerName}}. സേവന നിർദേശത്തിന്റെ റഫറൻസ് നമ്പർ: {{proposalId}}."
+      },
+      {
+        "id": "intro",
+        "type": "text",
+        "sourceText": "We propose scheduled maintenance for the {{capacity}} kWp {{category}} solar plant at site {{siteId}}.",
+        "translatedText": "{{siteId}}-ാം സൈറ്റിലെ {{capacity}} kWp {{category}} സൌരോർജ്ജ നിലയത്തിന്റെ നിശ്ചിത അറ്റകുറ്റപ്പണികൾ ഞങ്ങൾ നിർദ്ദേശിക്കുന്നു."
+      },
+      {
+        "id": "schedule",
+        "type": "text",
+        "sourceText": "Service frequency: {{frequency}}.",
+        "translatedText": "സേവന ഇടവേള: {{frequency}}."
+      },
+      {
+        "id": "battery",
+        "type": "conditionalText",
+        "sourceText": "Battery inspection is included for the {{batteryCapacity}} kWh storage system.",
+        "visibleWhen": {
+          "field": "hasBattery",
+          "equals": true
+        },
+        "translatedText": "{{batteryCapacity}} kWh സ്റ്റോറേജ് സിസ്റ്റത്തിനായി ബാറ്ററി പരിശോധന ഉൾപ്പെടുത്തിയിട്ടുണ്ട്."
+      },
+      {
+        "id": "services",
+        "type": "serviceTable",
+        "sourceText": "Proposed services",
+        "repeatFrom": "services",
+        "columns": [
+          {
+            "id": "serviceId",
+            "sourceText": "Service",
+            "type": "enum",
+            "dictionary": "serviceId",
+            "translatedText": "സേവനം"
+          },
+          {
+            "id": "quantity",
+            "sourceText": "Quantity",
+            "type": "number",
+            "translatedText": "എണ്ണം"
+          },
+          {
+            "id": "unitPrice",
+            "sourceText": "Unit price",
+            "type": "currency",
+            "translatedText": "യൂണിറ്റ് നിരക്ക്"
+          },
+          {
+            "id": "lineTotal",
+            "sourceText": "Line total",
+            "type": "currency",
+            "calculated": true,
+            "translatedText": "സേവനത്തിന്റെ ആകെ തുക"
+          }
+        ],
+        "translatedText": "നിർദേശിക്കുന്ന സേവനങ്ങൾ"
+      },
+      {
+        "id": "totals",
+        "type": "totals",
+        "labels": {
+          "subtotal": "Subtotal",
+          "discount": "Discount",
+          "tax": "Tax",
+          "total": "Total proposal value"
+        },
+        "translatedLabels": {
+          "subtotal": "കിഴിവിനും നികുതിക്കും മുമ്പുള്ള തുക",
+          "discount": "കിഴിവ്",
+          "tax": "നികുതി",
+          "total": "ആകെ നൽകേണ്ട തുക"
+        }
+      },
+      {
+        "id": "validity",
+        "type": "text",
+        "sourceText": "This offer is valid until {{validUntil}}.",
+        "translatedText": "ഈ ഓഫർ {{validUntil}} വരെ സാധുതയുള്ളതാണ്."
+      }
+    ],
+    "manualEdits": {},
+    "generatedTexts": {
+      "title": "സൗരോർജ നിലയത്തിന്റെ വാർഷിക പരിപാലന നിർദേശം",
+      "blocks.recipient.translatedText": "സ്വീകർത്താവ്: {{customerName}}. സേവന നിർദേശത്തിന്റെ റഫറൻസ് നമ്പർ: {{proposalId}}.",
+      "blocks.intro.translatedText": "{{siteId}}-ാം സൈറ്റിലെ {{capacity}} kWp {{category}} സൌരോർജ്ജ നിലയത്തിന്റെ നിശ്ചിത അറ്റകുറ്റപ്പണികൾ ഞങ്ങൾ നിർദ്ദേശിക്കുന്നു.",
+      "blocks.schedule.translatedText": "സേവന ഇടവേള: {{frequency}}.",
+      "blocks.battery.translatedText": "{{batteryCapacity}} kWh സ്റ്റോറേജ് സിസ്റ്റത്തിനായി ബാറ്ററി പരിശോധന ഉൾപ്പെടുത്തിയിട്ടുണ്ട്.",
+      "blocks.services.translatedText": "നിർദേശിക്കുന്ന സേവനങ്ങൾ",
+      "blocks.services.columns.serviceId": "സേവനം",
+      "blocks.services.columns.quantity": "എണ്ണം",
+      "blocks.services.columns.unitPrice": "യൂണിറ്റ് നിരക്ക്",
+      "blocks.services.columns.lineTotal": "സേവനത്തിന്റെ ആകെ തുക",
+      "blocks.totals.labels.subtotal": "കിഴിവിനും നികുതിക്കും മുമ്പുള്ള തുക",
+      "blocks.totals.labels.discount": "കിഴിവ്",
+      "blocks.totals.labels.tax": "നികുതി",
+      "blocks.totals.labels.total": "ആകെ നൽകേണ്ട തുക",
+      "blocks.validity.translatedText": "ഈ ഓഫർ {{validUntil}} വരെ സാധുതയുള്ളതാണ്."
+    },
+    "enginesUsed": [
+      "indictrans2"
+    ],
+    "segmentedFallback": false,
+    "preserveExactTerms": [
+      "MPPT",
+      "kWp",
+      "kWh",
+      "SOC",
+      "kW",
+      "DC",
+      "AC"
+    ],
+    "context": {
+      "enabled": true,
+      "domain": "service"
+    },
+    "warnings": [],
+    "riskAssessment": {
+      "semanticRisk": "low",
+      "requiresReview": true,
+      "highRiskFields": [],
+      "reviewReasons": [],
+      "reviewed": false,
+      "reviewedAt": null,
+      "reviewedBy": null
+    },
+    "updatedAt": "2026-12-13T11:45:57.661Z",
+    "approvedAt": null,
+    "approvedBy": null,
+    "generatedRisk": {
+      "semanticRisk": "low",
+      "requiresReview": true,
+      "highRiskFields": [],
+      "reviewReasons": [],
+      "reviewed": false,
+      "reviewedAt": null,
+      "reviewedBy": null
+    },
+    "validation": {
+      "valid": true,
+      "findings": [],
+      "errors": [],
+      "missingPlaceholders": [],
+      "extraPlaceholders": []
+    }
+  }
+}

@@ -1,0 +1,381 @@
+{
+  "schemaVersion": 1,
+  "locale": "ml",
+  "dictionaryApprovals": {},
+  "categories": {
+    "schemaVersion": 1,
+    "locale": "ml",
+    "translations": {
+      "plantCategory": {
+        "residential": "ഗാർഹിക",
+        "commercial": "വാണിജ്യ",
+        "industrial": "വ്യാവസായിക"
+      },
+      "mountingType": {
+        "rooftop": "മേൽക്കൂരയിൽ സ്ഥാപിച്ചത്",
+        "ground_mounted": "നിലത്ത് സ്ഥാപിച്ചത്"
+      },
+      "serviceFrequency": {
+        "monthly": "മാസത്തിലൊരിക്കൽ",
+        "quarterly": "മൂന്ന് മാസത്തിലൊരിക്കൽ",
+        "half_yearly": "ആറ് മാസത്തിലൊരിക്കൽ",
+        "annual": "വർഷത്തിലൊരിക്കൽ"
+      },
+      "serviceId": {
+        "panel_cleaning": "സോളാർ പാനൽ ശുചീകരണം",
+        "inverter_inspection": "ഇൻവെർട്ടർ പരിശോധന",
+        "electrical_test": "വൈദ്യുത സുരക്ഷാ പരിശോധന",
+        "battery_inspection": "ബാറ്ററി പരിശോധന",
+        "performance_review": "പ്രവർത്തനക്ഷമതാ വിലയിരുത്തൽ",
+        "monitoring": "വിദൂര നിരീക്ഷണം"
+      }
+    }
+  },
+  "glossary": [
+    {
+      "term": "inverter",
+      "definition": "Electrical power conversion equipment",
+      "preserveExact": false,
+      "domains": [
+        "solar",
+        "battery_management",
+        "service"
+      ],
+      "preferredTranslation": "ഇൻവെർട്ടർ"
+    },
+    {
+      "term": "solar string",
+      "definition": "Series-connected photovoltaic modules",
+      "preserveExact": false,
+      "domains": [
+        "solar",
+        "battery_management",
+        "service"
+      ],
+      "preferredTranslation": "സോളാർ പാനലുകളുടെ ശ്രേണി"
+    },
+    {
+      "term": "grid import",
+      "definition": "Energy received from the electricity grid",
+      "preserveExact": false,
+      "domains": [
+        "solar",
+        "battery_management",
+        "service"
+      ],
+      "preferredTranslation": "ഗ്രിഡിൽ നിന്ന് സ്വീകരിക്കുന്ന വൈദ്യുതി"
+    },
+    {
+      "term": "grid export",
+      "definition": "Energy supplied to the electricity grid",
+      "preserveExact": false,
+      "domains": [
+        "solar",
+        "battery_management",
+        "service"
+      ],
+      "preferredTranslation": "ഗ്രിഡിലേക്ക് നൽകുന്ന വൈദ്യുതി"
+    },
+    {
+      "term": "kW",
+      "definition": "Power in kilowatts",
+      "preserveExact": true,
+      "domains": [
+        "solar",
+        "battery_management",
+        "service",
+        "billing",
+        "general"
+      ],
+      "preferredTranslation": "kW"
+    },
+    {
+      "term": "kWp",
+      "definition": "Rated peak PV power in kilowatt-peak",
+      "preserveExact": true,
+      "domains": [
+        "solar",
+        "battery_management",
+        "service",
+        "billing",
+        "general"
+      ],
+      "preferredTranslation": "kWp"
+    },
+    {
+      "term": "kWh",
+      "definition": "Energy in kilowatt-hours",
+      "preserveExact": true,
+      "domains": [
+        "solar",
+        "battery_management",
+        "service",
+        "billing",
+        "general"
+      ],
+      "preferredTranslation": "kWh"
+    },
+    {
+      "term": "SOC",
+      "definition": "Battery state of charge",
+      "preserveExact": true,
+      "domains": [
+        "solar",
+        "battery_management",
+        "service",
+        "billing",
+        "general"
+      ],
+      "preferredTranslation": "SOC"
+    },
+    {
+      "term": "MPPT",
+      "definition": "Maximum power point tracking",
+      "preserveExact": true,
+      "domains": [
+        "solar",
+        "battery_management",
+        "service",
+        "billing",
+        "general"
+      ],
+      "preferredTranslation": "MPPT"
+    },
+    {
+      "term": "soiling",
+      "definition": "Dust or dirt accumulation on modules",
+      "preserveExact": false,
+      "domains": [
+        "solar",
+        "battery_management",
+        "service"
+      ],
+      "preferredTranslation": "പാനലുകളിൽ പൊടിയും അഴുക്കും അടിയുന്നത്"
+    },
+    {
+      "term": "curtailment",
+      "definition": "Intentional restriction of generation",
+      "preserveExact": false,
+      "domains": [
+        "solar",
+        "battery_management",
+        "service"
+      ],
+      "preferredTranslation": "വൈദ്യുതോൽപാദന നിയന്ത്രണം"
+    },
+    {
+      "term": "irradiance",
+      "definition": "Solar radiation power per unit area",
+      "preserveExact": false,
+      "domains": [
+        "solar",
+        "battery_management",
+        "service"
+      ],
+      "preferredTranslation": "സൗരവികിരണ തീവ്രത"
+    },
+    {
+      "term": "insulation fault",
+      "definition": "Electrical insulation failure",
+      "preserveExact": false,
+      "domains": [
+        "solar",
+        "battery_management",
+        "service"
+      ],
+      "preferredTranslation": "ഇൻസുലേഷൻ തകരാർ"
+    },
+    {
+      "term": "earthing",
+      "definition": "Connection to earth for electrical safety",
+      "preserveExact": false,
+      "domains": [
+        "solar",
+        "battery_management",
+        "service"
+      ],
+      "preferredTranslation": "എർത്തിങ്"
+    },
+    {
+      "term": "performance ratio",
+      "definition": "PV performance indicator",
+      "preserveExact": false,
+      "domains": [
+        "solar",
+        "battery_management",
+        "service"
+      ],
+      "preferredTranslation": "പ്രകടന അനുപാതം"
+    },
+    {
+      "term": "temperature derating",
+      "definition": "Reduced output caused by temperature",
+      "preserveExact": false,
+      "domains": [
+        "solar",
+        "battery_management",
+        "service"
+      ],
+      "preferredTranslation": "താപനില ഉയരുമ്പോഴുള്ള ശേഷിക്കുറവ്"
+    },
+    {
+      "term": "commissioning",
+      "definition": "Verification and activation of an installed system",
+      "preserveExact": false,
+      "domains": [
+        "solar",
+        "battery_management",
+        "service"
+      ],
+      "preferredTranslation": "പരിശോധിച്ച് പ്രവർത്തനക്ഷമമാക്കൽ"
+    },
+    {
+      "term": "preventive maintenance",
+      "definition": "Planned work to reduce faults",
+      "preserveExact": false,
+      "domains": [
+        "solar",
+        "battery_management",
+        "service"
+      ],
+      "preferredTranslation": "തകരാറുകൾ തടയാനുള്ള പരിപാലനം"
+    },
+    {
+      "term": "reactive maintenance",
+      "definition": "Work responding to faults",
+      "preserveExact": false,
+      "domains": [
+        "solar",
+        "battery_management",
+        "service"
+      ],
+      "preferredTranslation": "തകരാറിനു ശേഷമുള്ള അറ്റകുറ്റപ്പണി"
+    },
+    {
+      "term": "battery capacity",
+      "definition": "Energy storage capacity",
+      "preserveExact": false,
+      "domains": [
+        "solar",
+        "battery_management",
+        "service"
+      ],
+      "preferredTranslation": "ബാറ്ററിയുടെ സംഭരണശേഷി"
+    },
+    {
+      "term": "DC",
+      "definition": "Direct current",
+      "preserveExact": true,
+      "domains": [
+        "solar",
+        "battery_management",
+        "service",
+        "billing",
+        "general"
+      ],
+      "preferredTranslation": "DC"
+    },
+    {
+      "term": "AC",
+      "definition": "Alternating current",
+      "preserveExact": true,
+      "domains": [
+        "solar",
+        "battery_management",
+        "service",
+        "billing",
+        "general"
+      ],
+      "preferredTranslation": "AC"
+    },
+    {
+      "term": "power factor",
+      "definition": "Ratio of real power to apparent power",
+      "preserveExact": false,
+      "domains": [
+        "solar",
+        "battery_management",
+        "service"
+      ],
+      "preferredTranslation": "പവർ ഫാക്ടർ"
+    },
+    {
+      "term": "overvoltage",
+      "definition": "Voltage above permitted level",
+      "preserveExact": false,
+      "domains": [
+        "solar",
+        "battery_management",
+        "service"
+      ],
+      "preferredTranslation": "അമിത വോൾട്ടേജ്"
+    },
+    {
+      "term": "circuit breaker",
+      "definition": "Protective switching device",
+      "preserveExact": false,
+      "domains": [
+        "solar",
+        "battery_management",
+        "service"
+      ],
+      "preferredTranslation": "സർക്യൂട്ട് ബ്രേക്കർ"
+    },
+    {
+      "term": "generation loss",
+      "definition": "Reduction in produced energy",
+      "preserveExact": false,
+      "domains": [
+        "solar",
+        "battery_management",
+        "service"
+      ],
+      "preferredTranslation": "വൈദ്യുതോൽപാദനത്തിലെ നഷ്ടം"
+    },
+    {
+      "term": "validity",
+      "definition": "Period during which an offer remains valid",
+      "preserveExact": false,
+      "domains": [
+        "solar",
+        "battery_management",
+        "service"
+      ],
+      "preferredTranslation": "കാലാവധി"
+    },
+    {
+      "term": "unit price",
+      "definition": "Price per unit of service",
+      "preserveExact": false,
+      "domains": [
+        "solar",
+        "battery_management",
+        "service"
+      ],
+      "preferredTranslation": "യൂണിറ്റ് നിരക്ക്"
+    },
+    {
+      "term": "discount",
+      "definition": "Reduction in price",
+      "preserveExact": false,
+      "domains": [
+        "solar",
+        "battery_management",
+        "service"
+      ],
+      "preferredTranslation": "കിഴിവ്"
+    },
+    {
+      "term": "tax",
+      "definition": "Statutory charge applied to a transaction",
+      "preserveExact": false,
+      "domains": [
+        "solar",
+        "battery_management",
+        "service"
+      ],
+      "preferredTranslation": "നികുതി"
+    }
+  ],
+  "note": "Generated from starter-kit/dictionaries + starter-kit/packs/ml + local Malayalam regional drafts. Requires explicit human approval in Glossary & Context before production use."
+}

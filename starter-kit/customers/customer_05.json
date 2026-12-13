@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "proposalId": "DEMO-P-005",
+  "customerId": "DEMO-C-005",
+  "customerName": "Demo Customer 05",
+  "siteId": "DEMO-PV-1005",
+  "plantCapacityKWp": 86.25,
+  "plantCategory": "commercial",
+  "mountingType": "ground_mounted",
+  "serviceFrequency": "quarterly",
+  "hasBattery": false,
+  "batteryCapacityKWh": 0,
+  "currency": "AUD",
+  "discountPercent": 3,
+  "taxPercent": 10,
+  "validUntil": "2027-01-15",
+  "services": [
+    {
+      "serviceId": "panel_cleaning",
+      "quantity": 4,
+      "unitPrice": 450
+    },
+    {
+      "serviceId": "inverter_inspection",
+      "quantity": 2,
+      "unitPrice": 275.5
+    },
+    {
+      "serviceId": "electrical_test",
+      "quantity": 1,
+      "unitPrice": 180
+    },
+    {
+      "serviceId": "performance_review",
+      "quantity": 1,
+      "unitPrice": 110
+    }
+  ]
+}

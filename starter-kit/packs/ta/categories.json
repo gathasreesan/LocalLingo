@@ -1,0 +1,11 @@
+{
+  "locale": "ta",
+  "translations": {
+    "plantCategory": {
+      "residential": "குடியிருப்பு",
+      "commercial": "வணிக",
+      "industrial": "தொழில்துறை"
+    }
+  },
+  "note": "Illustrative seed; missing entries must be translated and reviewed."
+}

@@ -1,0 +1,395 @@
+{
+  "sourceLocale": "en",
+  "terms": [
+    {
+      "term": "inverter",
+      "definition": "Electrical power conversion equipment",
+      "preferredTranslations": {},
+      "preserveExact": false,
+      "domains": [
+        "solar",
+        "battery_management",
+        "service"
+      ]
+    },
+    {
+      "term": "solar string",
+      "definition": "Series-connected photovoltaic modules",
+      "preferredTranslations": {},
+      "preserveExact": false,
+      "domains": [
+        "solar",
+        "battery_management",
+        "service"
+      ]
+    },
+    {
+      "term": "grid import",
+      "definition": "Energy received from the electricity grid",
+      "preferredTranslations": {},
+      "preserveExact": false,
+      "domains": [
+        "solar",
+        "battery_management",
+        "service"
+      ]
+    },
+    {
+      "term": "grid export",
+      "definition": "Energy supplied to the electricity grid",
+      "preferredTranslations": {},
+      "preserveExact": false,
+      "domains": [
+        "solar",
+        "battery_management",
+        "service"
+      ]
+    },
+    {
+      "term": "kW",
+      "definition": "Power in kilowatts",
+      "preferredTranslations": {},
+      "preserveExact": true,
+      "domains": [
+        "solar",
+        "battery_management",
+        "service",
+        "billing",
+        "general"
+      ]
+    },
+    {
+      "term": "kWp",
+      "definition": "Rated peak PV power in kilowatt-peak",
+      "preferredTranslations": {},
+      "preserveExact": true,
+      "domains": [
+        "solar",
+        "battery_management",
+        "service",
+        "billing",
+        "general"
+      ]
+    },
+    {
+      "term": "kWh",
+      "definition": "Energy in kilowatt-hours",
+      "preferredTranslations": {},
+      "preserveExact": true,
+      "domains": [
+        "solar",
+        "battery_management",
+        "service",
+        "billing",
+        "general"
+      ]
+    },
+    {
+      "term": "SOC",
+      "definition": "Battery state of charge",
+      "preferredTranslations": {},
+      "preserveExact": true,
+      "domains": [
+        "solar",
+        "battery_management",
+        "service",
+        "billing",
+        "general"
+      ]
+    },
+    {
+      "term": "MPPT",
+      "definition": "Maximum power point tracking",
+      "preferredTranslations": {},
+      "preserveExact": true,
+      "domains": [
+        "solar",
+        "battery_management",
+        "service",
+        "billing",
+        "general"
+      ]
+    },
+    {
+      "term": "soiling",
+      "definition": "Dust or dirt accumulation on modules",
+      "preferredTranslations": {},
+      "preserveExact": false,
+      "domains": [
+        "solar",
+        "battery_management",
+        "service"
+      ]
+    },
+    {
+      "term": "curtailment",
+      "definition": "Intentional restriction of generation",
+      "preferredTranslations": {},
+      "preserveExact": false,
+      "domains": [
+        "solar",
+        "battery_management",
+        "service"
+      ]
+    },
+    {
+      "term": "irradiance",
+      "definition": "Solar radiation power per unit area",
+      "preferredTranslations": {},
+      "preserveExact": false,
+      "domains": [
+        "solar",
+        "battery_management",
+        "service"
+      ]
+    },
+    {
+      "term": "insulation fault",
+      "definition": "Electrical insulation failure",
+      "preferredTranslations": {},
+      "preserveExact": false,
+      "domains": [
+        "solar",
+        "battery_management",
+        "service"
+      ]
+    },
+    {
+      "term": "earthing",
+      "definition": "Connection to earth for electrical safety",
+      "preferredTranslations": {},
+      "preserveExact": false,
+      "domains": [
+        "solar",
+        "battery_management",
+        "service"
+      ]
+    },
+    {
+      "term": "performance ratio",
+      "definition": "PV performance indicator",
+      "preferredTranslations": {},
+      "preserveExact": false,
+      "domains": [
+        "solar",
+        "battery_management",
+        "service"
+      ]
+    },
+    {
+      "term": "temperature derating",
+      "definition": "Reduced output caused by temperature",
+      "preferredTranslations": {},
+      "preserveExact": false,
+      "domains": [
+        "solar",
+        "battery_management",
+        "service"
+      ]
+    },
+    {
+      "term": "commissioning",
+      "definition": "Verification and activation of an installed system",
+      "preferredTranslations": {},
+      "preserveExact": false,
+      "domains": [
+        "solar",
+        "battery_management",
+        "service"
+      ]
+    },
+    {
+      "term": "preventive maintenance",
+      "definition": "Planned work to reduce faults",
+      "preferredTranslations": {},
+      "preserveExact": false,
+      "domains": [
+        "solar",
+        "battery_management",
+        "service"
+      ]
+    },
+    {
+      "term": "reactive maintenance",
+      "definition": "Work responding to faults",
+      "preferredTranslations": {},
+      "preserveExact": false,
+      "domains": [
+        "solar",
+        "battery_management",
+        "service"
+      ]
+    },
+    {
+      "term": "battery capacity",
+      "definition": "Energy storage capacity",
+      "preferredTranslations": {},
+      "preserveExact": false,
+      "domains": [
+        "solar",
+        "battery_management",
+        "service"
+      ]
+    },
+    {
+      "term": "DC",
+      "definition": "Direct current",
+      "preferredTranslations": {},
+      "preserveExact": true,
+      "domains": [
+        "solar",
+        "battery_management",
+        "service",
+        "billing",
+        "general"
+      ]
+    },
+    {
+      "term": "AC",
+      "definition": "Alternating current",
+      "preferredTranslations": {},
+      "preserveExact": true,
+      "domains": [
+        "solar",
+        "battery_management",
+        "service",
+        "billing",
+        "general"
+      ]
+    },
+    {
+      "term": "power factor",
+      "definition": "Ratio of real power to apparent power",
+      "preferredTranslations": {},
+      "preserveExact": false,
+      "domains": [
+        "solar",
+        "battery_management",
+        "service"
+      ]
+    },
+    {
+      "term": "overvoltage",
+      "definition": "Voltage above permitted level",
+      "preferredTranslations": {},
+      "preserveExact": false,
+      "domains": [
+        "solar",
+        "battery_management",
+        "service"
+      ]
+    },
+    {
+      "term": "circuit breaker",
+      "definition": "Protective switching device",
+      "preferredTranslations": {},
+      "preserveExact": false,
+      "domains": [
+        "solar",
+        "battery_management",
+        "service"
+      ]
+    },
+    {
+      "term": "generation loss",
+      "definition": "Reduction in produced energy",
+      "preferredTranslations": {},
+      "preserveExact": false,
+      "domains": [
+        "solar",
+        "battery_management",
+        "service"
+      ]
+    },
+    {
+      "term": "validity",
+      "definition": "Period during which an offer remains valid",
+      "preferredTranslations": {},
+      "preserveExact": false,
+      "domains": [
+        "solar",
+        "battery_management",
+        "service"
+      ]
+    },
+    {
+      "term": "unit price",
+      "definition": "Price per unit of service",
+      "preferredTranslations": {},
+      "preserveExact": false,
+      "domains": [
+        "solar",
+        "battery_management",
+        "service"
+      ]
+    },
+    {
+      "term": "discount",
+      "definition": "Reduction in price",
+      "preferredTranslations": {},
+      "preserveExact": false,
+      "domains": [
+        "solar",
+        "battery_management",
+        "service"
+      ]
+    },
+    {
+      "term": "tax",
+      "definition": "Statutory charge applied to a transaction",
+      "preferredTranslations": {},
+      "preserveExact": false,
+      "domains": [
+        "solar",
+        "battery_management",
+        "service"
+      ]
+    }
+  ],
+  "note": "Domain tags are suggested context metadata. Preferred translations may be entered locally and reviewed. Do not blindly replace ambiguous terms.",
+  "contextExamples": [
+    {
+      "term": "string",
+      "senses": {
+        "solar": "PV module circuit",
+        "general/sewing": "thread or cord",
+        "general/software": "sequence of characters"
+      }
+    },
+    {
+      "term": "charge",
+      "senses": {
+        "battery_management": "electrical charging",
+        "billing": "fee"
+      }
+    },
+    {
+      "term": "plant",
+      "senses": {
+        "solar": "power installation",
+        "general": "living plant"
+      }
+    },
+    {
+      "term": "cell",
+      "senses": {
+        "battery_management": "electrochemical cell",
+        "general/spreadsheet": "table cell"
+      }
+    },
+    {
+      "term": "trip",
+      "senses": {
+        "solar": "protective interruption",
+        "general": "journey"
+      }
+    },
+    {
+      "term": "export",
+      "senses": {
+        "solar": "electricity delivered to grid",
+        "general": "send or save data outside application"
+      }
+    }
+  ]
+}
