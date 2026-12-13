@@ -1,0 +1,39 @@
+# Dependencies
+node_modules/
+
+# Build & cache outputs
+dist/
+dist-ssr/
+.vite/
+.cache/
+
+# Large model binaries
+*.onnx
+*.onnx_data
+*.bin
+*.safetensors
+*.gguf
+*.pt
+*.pth
+*.pb
+*.ckpt
+*.ot
+*.msgpack
+*.h5
+
+# Logs & temporary files
+*.log
+npm-debug.log*
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# Environment & OS files
+.env
+.env.local
+.env.*.local
+.DS_Store
+Thumbs.db
+desktop.ini
