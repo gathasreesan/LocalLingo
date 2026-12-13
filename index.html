@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LocalLingo PoC — EN to ML</title>
+</head>
+<body>
+  <main>
+    <h1>LocalLingo PoC (EN -&gt; ML)</h1>
+    <p id="status">Status: Idle (model not loaded)</p>
+    <label for="input-text">English input</label><br />
+    <textarea id="input-text" rows="4" cols="60">Clean the solar panels every month.</textarea><br />
+    <button id="translate-btn" type="button">Translate</button>
+    <p id="latency">Latency: -</p>
+    <h2>Malayalam output</h2>
+    <pre id="output-text"></pre>
+  </main>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

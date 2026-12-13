@@ -7,7 +7,7 @@ dist-ssr/
 .vite/
 .cache/
 
-# Large model binaries
+# Large model & runtime binaries
 *.onnx
 *.onnx_data
 *.bin
@@ -20,6 +20,8 @@ dist-ssr/
 *.ot
 *.msgpack
 *.h5
+*.wasm
+public/ort/
 
 # Logs & temporary files
 *.log
